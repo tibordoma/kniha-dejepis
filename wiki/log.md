@@ -19,9 +19,13 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 
 **Otvorené**
 
-- Autor má určiť etalónové kapitoly a schváliť [[styl/hlas]].
 - `typst/kapitoly/priloha-a.typ` patrí do inej knihy (otázky k teórii riadenia) a do tejto sa nesadzí.
 - Ďalšie súbory, ktoré do knihy nevstupujú: `typst/main povodny.typ` (vzor šablóny), `typst/predhovor.typ` (staršia verzia predhovoru), `typst/obrazky/ch04/literatura.bib` (čiastočná kópia literatúry), `typst/obrazky/ch24/24-08-nagasaki.jpg`.
-- Synchronoptické tabuľky a predhovor: pozri [[kapitoly/predhovor]].
 - Licencie na doriešenie: [[obrazky/licencie]].
 - Pôvodný archív (`dejepis typst.zip`, `.z01` až `.z03`) zostal v koreni repozitára.
+
+## [2026-12-24] úprava | Etalón a predhovor
+
+- Autor určil etalónové kapitoly 1 a 41. V [[styl/hlas]] zostali len úryvky z nich.
+- Predhovor: veta o synchronoptickej tabuľke spresnená, lebo kapitoly 4, 6, 7 a 8 majú tabuľku spoločnú s kapitolami 5 a 9.
+- Otvorené: „potom, čo“ v kapitole 15 (časť o asasínoch) a v kapitole 27 (narodenie Napoleona) odporuje [[styl/jazyk]], čaká na súhlas autora.

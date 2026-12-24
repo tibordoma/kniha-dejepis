@@ -1,6 +1,7 @@
 # Kapitola 41: Pád komunizmu a vznik Slovenska (1985 – 1993)
 
 - **Súbor:** `typst/kapitoly/ch41.typ` · **Časť:** VI. 20. storočie a súčasnosť
+- **Etalón:** áno (autor, 24. 12. 2026)
 - **Stav:** napísaná (prevzatá z archívu 24. 12. 2026)
 - **Úvodná scéna:** Sviečková manifestácia (1988)
 

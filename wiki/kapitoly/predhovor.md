@@ -9,7 +9,8 @@ Keď sa v knihe zmení niektorá z týchto vecí, treba upraviť aj predhovor.
 - čítanie v pokoji, aj pred spaním, bez písomiek; nie odborná monografia
 - 42 kapitol v šiestich častiach, koniec na jeseň roku 2026
 - každá kapitola sa začína scénou; prehľad všetkých druhov rámčekov s ukážkami
-- kapitolu uzatvára synchronoptická tabuľka, „Na cestách“, „Na zamyslenie“ a „Zhrnutie“
+- výklad uzatvára synchronoptická tabuľka; India s Čínou ju majú spoločnú v kapitole 5, Grécko s Rímom v kapitole 9, preto kapitoly 4, 6, 7 a 8 vlastnú nemajú
+- na konci každej kapitoly sú „Na cestách“, „Na zamyslenie“ a „Zhrnutie“
 - vracajúca sa téma sa podrobne rozpráva raz, inde sa na ňu odkáže
 - pravidlá prepisu mien a letopočtov (pozri [[styl/jazyk]])
 - ako kniha vznikla: s pomocou AI, s kontrolou po častiach a na konci celej knihy
@@ -20,4 +21,4 @@ Keď sa v knihe zmení niektorá z týchto vecí, treba upraviť aj predhovor.
 
 ## Otvorené otázky
 
-- Predhovor sľubuje synchronoptickú tabuľku v každej kapitole. Kapitoly 4, 6, 7 a 8 vlastnú nemajú: Indiu pokrýva spoločná tabuľka v kapitole 5, Grécko a Rím tabuľka v kapitole 9. Buď je to zámer a stačí doplniť vetu do predhovoru, alebo tabuľky chýbajú.
+- (zatiaľ nič)

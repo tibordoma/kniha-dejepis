@@ -1,6 +1,6 @@
 # Hlas knihy v ukážkach
 
-Úryvky, na ktorých vidno, ako kniha znie, keď sa jej darí. Nie sú to vzory na kopírovanie ani pravidlá. **Návrh modelu, čaká na schválenie autora** spolu s výberom etalónu (pozri [[rozhodnutia]]).
+Úryvky z etalónových kapitol 1 a 41, na ktorých vidno, ako kniha znie, keď sa jej darí. Nie sú to vzory na kopírovanie ani pravidlá. Kapitoly určil autor, úryvky z nich vybral model.
 
 Ukážky nenahrádzajú čítanie celých etalónových kapitol.
 
@@ -9,12 +9,6 @@ Ukážky nenahrádzajú čítanie celých etalónových kapitol.
 > Usúdili, že tu zahynul pred niekoľkými rokmi, možno desaťročiami. Mýlili sa približne o päťtisíc rokov.
 
 (kapitola 1) Scéna ide s ľuďmi, ktorí ešte nevedia, čo našli. Čitateľ sa to dozvie jednou krátkou vetou na konci a chce čítať ďalej.
-
-## Scéna, ktorá nechá ticho
-
-> Ľútosť nad vojnou si mohli prečítať všade, len nie tam, kde žili pozostalí.
-
-(kapitola 4) Nič sa nehodnotí ani nevysvetľuje. Fakt, kde nápis chýba, povie o Ašokovi viac ako odsek úvah.
 
 ## Myšlienka vysvetlená cez obraz
 
@@ -27,12 +21,6 @@ Ukážky nenahrádzajú čítanie celých etalónových kapitol.
 > Nikto sa ráno 5. septembra 476 nezobudil s pocitom, že sa práve skončil starovek.
 
 (kapitola 1) Veta uzatvára vecný výklad o hraniciach období. Vtip je zároveň argument, nie ozdoba.
-
-## Prečo je kapitola zaujímavá
-
-> Je to akoby druhý pokus ľudstva, ktorý ukazuje, čo je na našich dejinách nevyhnutné a čo len náhoda.
-
-(kapitola 10) Odsek o význame neohlasuje, že téma je dôležitá. Dá čitateľovi otázku, s ktorou bude čítať celú kapitolu.
 
 ## Veľká udalosť cez drobnosť
 
@@ -52,14 +40,20 @@ Ukážky nenahrádzajú čítanie celých etalónových kapitol.
 
 (kapitola 41) Záver kapitoly o vzniku štátu nie je slávnostný. Zostane vec, ktorú mal každý v peňaženke.
 
-## Záver s poučením, ale bez kázania
+## Scéna sa otočí proti silnejšiemu
 
-> demokratická obec odsúdila na smrť muža, ktorý sa jej len pýtal.
+> Režim, ktorý dvadsať rokov vládol pomocou strachu, sa po prvý raz ukázal ako ten, kto sa bojí.
 
-(kapitola 6) Kapitola o zrode demokracie sa končí jej zlyhaním a záver nechá na čitateľovi.
+(kapitola 41) Po obuškoch a vodných delách príde pokojná veta, ktorá prevráti, kto je tu vlastne slabý.
 
-## Most na ďalšiu kapitolu
+## Prečo je kapitola zaujímavá
 
-> Najprv však vedie nasledujúca kapitola do Anglicka, kde sa v tých istých rokoch odohrávala iná, tichšia revolúcia, ktorá zmenila svet viac ako všetky Napoleonove bitky.
+> Nikto z jeho súčasníkov nám o ňom nič neodkázal, a napriek tomu o ňom vieme viac než o mnohých ľuďoch, ktorí žili o tisícky rokov neskôr a ktorých mená sú zapísané v kronikách.
 
-(kapitola 27) Most nesľubuje len tému, ale prekvapenie: niečo tiché bolo väčšie ako to, čo sme práve dočítali.
+(kapitola 1) Význam témy sa neohlasuje, vyplynie z paradoxu. Až potom kapitola povie, o čom bude.
+
+## Rámček, ktorý sa usmeje
+
+> Oslavy na prelome rokov 1999 a 2000 boli teda o rok predčasné – čo, pravda, nikomu neprekážalo.
+
+(kapitola 1) Rámček opraví omyl a čitateľa pritom nepoučuje.

@@ -52,7 +52,7 @@ Výklad dopĺňajú farebné rámčeky. Každý typ má svoju úlohu:
   Pojmy, ktoré sa v knihe opakujú a ktoré sa oplatí poznať presne.
 ]
 
-Kapitolu uzatvára synchronoptická tabuľka, ktorá v jednom pohľade ukazuje, čo sa v rovnakom čase dialo v rôznych častiach sveta, a tri krátke rámčeky:
+Výklad uzatvára synchronoptická tabuľka, ktorá v jednom pohľade ukazuje, čo sa v rovnakom čase dialo v rôznych častiach sveta. V staroveku majú spoločnú tabuľku India s Čínou a Grécko s Rímom. Na konci každej kapitoly sú potom tri krátke rámčeky:
 
 #na-cestach[
   Čo sa z danej doby dá vidieť dnes: múzeá, pamiatky a miesta, ktoré stojí za to navštíviť, doma aj vo svete.

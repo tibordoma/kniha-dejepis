@@ -1,6 +1,7 @@
 # Kapitola 1: Ako poznáme minulosť
 
 - **Súbor:** `typst/kapitoly/ch01.typ` · **Časť:** I. Úvod a pravek
+- **Etalón:** áno (autor, 24. 12. 2026)
 - **Stav:** napísaná (prevzatá z archívu 24. 12. 2026)
 - **Úvodná scéna:** Ötzi, muž z ľadovca (1991)
 
