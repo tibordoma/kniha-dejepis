@@ -6,7 +6,7 @@
 #uvodna-scena[
   V pondelok 16. apríla 1917 neskoro večer zastal na Fínskej stanici v Petrohrade vlak zo severu. Na nástupišti čakali tisíce robotníkov, vojakov a námorníkov s červenými zástavami, hudba hrala Marseillaisu a reflektory obrneného auta osvetľovali dav. Z vagóna vystúpil podsaditý plešatý muž s ryšavou bradičkou, ktorý takmer desať rokov žil v exile, naposledy vo Švajčiarsku. Volal sa Vladimir Iľjič Uľjanov, no celý svet ho poznal pod menom Lenin.
 
-  Domov sa dostal nezvyčajne. Nemecká vláda, ktorá viedla s Ruskom vojnu, mu a jeho tridsiatim spoločníkom dovolila prejsť cez Nemecko v zapečatenom vagóne, ktorý počas cesty nikto nesmel kontrolovať. Nemci dúfali, že Lenin v Rusku rozpúta chaos a vyradí ho z vojny. Mali pravdu viac, ako si dokázali predstaviť.
+  Domov sa dostal nezvyčajne. Nemecká vláda, ktorá viedla s Ruskom vojnu, jemu a jeho tridsiatim spoločníkom dovolila prejsť cez Nemecko v zapečatenom vagóne, ktorý počas cesty nikto nesmel kontrolovať. Nemci dúfali, že Lenin v Rusku rozpúta chaos a vyradí ho z vojny. Mali pravdu viac, ako si dokázali predstaviť.
 
   Predseda petrohradskej rady, ktorý ho prišiel privítať, vyzval Lenina, aby bránil revolúciu, ktorá sa práve odohrala, a spolupracoval so všetkými. Lenin sa od neho odvrátil k davu, vyliezol na obrnené auto a vykrikoval, že táto revolúcia nestačí. Treba zvrhnúť aj novú vládu, skončiť vojnu a odovzdať všetku moc radám robotníkov a vojakov. Mnohí z jeho vlastných stúpencov si mysleli, že sa v exile zbláznil. O pol roka neskôr vládol Rusku.
 ]
@@ -170,7 +170,7 @@ Nemecko sa po páde cisárstva stalo republikou, ktorej ústavu prijalo národn�
 Najťažší rok republiky sa začal v januári 1923 a jeho príčinou boli práve reparácie: Nemecko s nimi meškalo, a preto Francúzi a Belgičania obsadili Porúrie, priemyselné srdce Nemecka. Nemecká vláda vyzvala robotníkov na pasívny odpor a štrajkujúcim platila mzdy z peňazí, ktoré nemala, a tak ich dala tlačiť. Marka strácala hodnotu už predtým, teraz sa však zrútila úplne (obrázok~@fig:hyperinflacia). Peniaze, ktoré mali pomôcť robotníkom v Porúrí, pripravili o úspory milióny ľudí.
 
 #pojem-box("hyperinflácia")[
-  Inflácia je rast cien, pri ktorom peniaze strácajú hodnotu. Mierna inflácia, pri ktorej ceny rastú o niekoľko percent ročne, je v hospodárstve bežná. Hyperinfláciou ekonómovia nazývajú infláciu, pri ktorej ceny stúpnu o viac ako polovicu za jediný mesiac. Vzniká najčastejšie vtedy, keď štát, ktorý nemá z čoho platiť svoje výdavky, dá tlačiť stále viac peňazí. Ľudia stratia dôveru v peniaze a snažia sa ich čo najrýchlejšie zbaviť, čím rast cien ešte urýchlia. V 20. storočí postihla hyperinflácia okrem Nemecka a Rakúska napríklad aj Maďarsko v roku 1946, kde ceny rástli rýchlejšie ako kedykoľvek inde v dejinách.
+  Inflácia je rast cien, pri ktorom peniaze strácajú hodnotu. Mierna inflácia, pri ktorej ceny rastú o niekoľko percent ročne, je v hospodárstve bežná. Hyperinfláciou ekonómovia nazývajú infláciu, pri ktorej ceny stúpnu o viac ako polovicu za jediný mesiac. Vzniká najčastejšie vtedy, keď štát, ktorý nemá z čoho platiť svoje výdavky, dá tlačiť stále viac peňazí. Ľudia stratia dôveru v peniaze a snažia sa ich čo najrýchlejšie zbaviť, čím rast cien ešte urýchlia. V 20. storočí postihla hyperinflácia okrem Nemecka a Rakúska napríklad aj Maďarsko v roku 1946, kde ceny rástli rýchlejšie ako kdekoľvek inde v dejinách.
 ]
 
 #ako-to-fungovalo[

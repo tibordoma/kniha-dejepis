@@ -248,7 +248,7 @@ Pirátske lode mali na tú dobu prekvapivo demokratické poriadky: posádka si v
 ]
 
 #vedeli-ste[
-  Videohra _Assassin's Creed IV: Black Flag_ z roku 2013 sa odohráva práve v rokoch 1715 až 1722 v Karibiku. Jej hrdina, waleský pirát Edward Kenway, je vymyslený, no stretáva sa s mnohými skutočnými postavami: s Čiernobradým, Charlesom Vaneom, Benjaminom Hornigoldom, Anne Bonnyovou, Mary Readovou, Calico Jackom, Bartholomewom Robertsom aj guvernérom Woodesom Rogersom. Hra verne zachytáva pirátsku republiku v Nassau, koniec Čiernobradého pri Ocracoke aj osud Mary Readovej vo väzení na Jamajke. Bojové schopnosti jednej lode, ktorá potápa celé flotily, sú, prirodzene, prehnané a tajný boj asasínov a templárov je výmysel autorov celej série.
+  Videohra _Assassin's Creed IV: Black Flag_ z roku 2013 sa odohráva práve v rokoch 1715 až 1722 v Karibiku. Jej hrdina, waleský pirát Edward Kenway, je vymyslený, no stretáva sa s mnohými skutočnými postavami: s Čiernobradým, Charlesom Vanom, Benjaminom Hornigoldom, Anne Bonnyovou, Mary Readovou, Calico Jackom, Bartholomewom Robertsom aj guvernérom Woodesom Rogersom. Hra verne zachytáva pirátsku republiku v Nassau, koniec Čiernobradého pri Ocracoke aj osud Mary Readovej vo väzení na Jamajke. Bojové schopnosti jednej lode, ktorá potápa celé flotily, sú, prirodzene, prehnané a tajný boj asasínov a templárov je výmysel autorov celej série.
 ]
 
 #figure(

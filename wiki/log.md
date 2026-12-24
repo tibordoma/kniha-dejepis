@@ -84,3 +84,10 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 ## [2026-12-24] úprava | Vek Venuše z Moravian
 
 - Na pokyn autora kniha uvádza oba údaje, 23 000 aj 27 000 rokov, a vysvetľuje, prečo sa líšia. V zdrojoch sa objavuje 22 800 BP (najčastejšie), 23 až 25 tisíc (praveke-venuse.cz) aj 27 000 rokov (donsmaps.com). Meranie: mamutie kosti z Moravian-Podkovice, 22 680 ± 400 BP (Ľ. Kaminská, SAV). Prepočet krivkou IntCal20: 26 100 – 27 700 rokov, vlastný výpočet, preto SPORNÉ.
+
+## [2026-12-24] kontrola | Korektúra a zhoda medzi kapitolami
+
+- Celá kniha prečítaná slovo za slovom (agenti na pokyn autora, návrhy posúdil a zapísal model). Opravené len zjavné chyby, asi 170 miest: pády, väzby, zhoda, vypadnuté slová, zámená, ktoré odkazovali na nesprávnu osobu, bohemizmy. Štýl sa nemenil.
+- Zjednotené v celej knihe: zložené číslovky spolu (dvestotridsať), rozpätia so spojovníkom (päť- až desaťtisíc), 2. pád Konštantínopola, okľuka, kamikadze.
+- Čiarka pred „a“ ako pauza v rozprávaní zostala, patrí k hlasu knihy. „Žiadny“ zostalo, ako bolo.
+- Porovnaných asi 4300 údajov medzi kapitolami, tabuľky a životné dáta aj strojovo. Jediný vecný rozdiel: príchod ľudí do Ameriky (kapitola 2: pred viac ako 15 000 rokmi, zhrnutie kapitoly 10: pred 14 000), zjednotené na 15 000.

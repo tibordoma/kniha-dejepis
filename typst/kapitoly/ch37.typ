@@ -56,7 +56,7 @@ Z parku vyšli do ulíc tisíce ľudí s kórejskými zástavami a volali „Man
 #figure(
   image("../obrazky/ch37/37-05-samil.jpg", width: 100%),
   placement: auto,
-  caption: [Obrovský sprievod kórejských demonštrantov volá „Manse!“ potom, ako v marci 1919 odovzdali vyhlásenie nezávislosti americkému konzulátu v Soule. Budova konzulátu je v pozadí. Voľné dielo],
+  caption: [Obrovský sprievod kórejských demonštrantov volá „Manse!“ po tom, ako v marci 1919 odovzdali vyhlásenie nezávislosti americkému konzulátu v Soule. Budova konzulátu je v pozadí. Voľné dielo],
 ) <fig:samil>
 
 #figure(

@@ -5,7 +5,7 @@ Len to, čo autor výslovne určil. Ide o spisovnosť a prepis, nie o štýl.
 ## Určené autorom (24. 12. 2026)
 
 - „napadlo mi“, nie „napadlo ma“
-- „nijaký“ v zápore
+- „žiadny“ aj „nijaký“ sú v poriadku; čo je v texte, sa neprepisuje (spresnené autorom 24. 12. 2026: „Žiadny prameň“ nemusí byť „Nijaký prameň“)
 - nie „u“ v zmysle „pri“
 - nie „potom, čo“
 - pri písaní po slovensky kontrolovať bohemizmy
