@@ -1,0 +1,76 @@
+# Kapitola 1: Ako poznáme minulosť
+
+- **Súbor:** `typst/kapitoly/ch01.typ` · **Časť:** I. Úvod a pravek
+- **Stav:** napísaná (prevzatá z archívu 24. 12. 2026)
+- **Úvodná scéna:** Ötzi, muž z ľadovca (1991)
+
+## Hlavná myšlienka
+
+Minulosť je nenávratne preč, dejiny sú jej rekonštrukcia zo stôp. Kapitola čitateľa naučí pýtať sa „kto to hovorí a prečo“, vysvetlí datovanie, kalendáre a periodizáciu. Neskoršie kapitoly z nej ťažia pri každom rámčeku „Ako to vieme?“.
+
+## Stavba
+
+- Minulosť a dejiny: čo sa stalo a čo o tom vieme
+- Historické pramene: komu a prečo veriť
+- Pomocné vedy historické: od pečatí po DNA
+- Datovanie: ako sa určuje vek nálezov
+- Kalendáre a letopočty: ako ľudia počítali čas
+- Periodizácia: ako delíme dejiny na obdobia
+
+## Mosty
+
+- Kapitola 1 sa otvára: „Popoludní 19. septembra 1991 sa manželia Erika a Helmut Simonovci z Norimbergu vracali z výstupu v Ötztalských Alpách.“
+- Kapitola 1 končí: „Ukazujú, že dejiny nemajú jeden stred, z ktorého sa dajú celé prehľadne rozdeliť, ale že každá civilizácia ich prežívala zo svojho miesta a vo svojom rytme.“
+- **Von** – kapitola 2 sa otvára: „V nedeľu 18. decembra 1994 sa trojica jaskyniarov na čele s Jeanom-Mariom Chauvetom prechádzala po vápencových skalách nad riekou Ardèche na juhu Francúzska.“
+- Most na ďalšiu kapitolu: nie je – text končí vlastnou pointou alebo faktom
+
+## Odkazy medzi kapitolami
+
+Táto kapitola odkazuje na:
+
+- [[kapitoly/kap-05-staroveka-cina]] (z časti „Historické pramene: komu a prečo veriť“)
+- [[kapitoly/kap-09-rimska-risa]] (z časti „Historické pramene: komu a prečo veriť“)
+- [[kapitoly/kap-12-frankovia-a-slovania]] (z časti „Historické pramene: komu a prečo veriť“)
+- [[kapitoly/kap-13-velka-morava-a-uhorsko]] (z časti „Pomocné vedy historické: od pečatí po DNA“)
+- [[kapitoly/kap-20-reformacia]] (z časti „Kalendáre a letopočty: ako ľudia počítali čas“)
+
+Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
+
+- (žiadny výslovný odkaz)
+
+## Rámčeky
+
+- Pojmy: [[pojmy/historiografia]], [[pojmy/historicky-pramen]], [[pojmy/pomocne-vedy-historicke]]
+- Mýtus a skutočnosť: Rádiouhlíkom sa nedá datovať všetko; Tretie tisícročie sa nezačalo 1. januára 2000, ale až 1. januára 2001
+- Z prameňa: Herodotos, Dejiny I, úvod, vlastný preklad
+- Osobnosť: S'-ma Čchien (asi 145 – asi 86 pred n. l.)
+
+## Osoby so stránkou
+
+[[osoby/herodotos]], [[osoby/s-ma-cchien]], [[osoby/konstantin-velky]], [[osoby/caesar]], [[osoby/mohamed]], [[osoby/kolumbus]], [[osoby/cicero]], [[osoby/budha]]
+
+## Miesta so stránkou
+
+[[miesta/rim-mesto]], [[miesta/tokio]], [[miesta/mekka]], [[miesta/nitra]], [[miesta/konstantinopol]], [[miesta/kjoto]], [[miesta/bratislava]], [[miesta/angkor]]
+
+## Udalosti so stránkou
+
+[[udalosti/gregorianska-reforma]], [[udalosti/pad-zapadnej-rise-476]], [[udalosti/konstantinova-donacia]], [[udalosti/pad-konstantinopolu-1453]], [[udalosti/jar-narodov-1848]], [[udalosti/francuzska-revolucia-1789]]
+
+## Pramene
+
+- `spindler1993` – Pri tele ležala sekera s čepeľou z takmer čistej medi a Spindler odhadol, že jej majiteľ musí byť starý najmenej štyritisíc rokov
+- `godley1920` – ukážka: Herodotos, Dejiny I, úvod, vlastný preklad
+- `carr1961` – Už samotný výber toho, čo považujeme za dôležité, je rozhodnutie a každý historik ho robí zo svojej doby a so svojimi otázkami
+- `valla1440` – V roku 1440 taliansky humanista Lorenzo Valla podľa jej latinčiny dokázal, že ide o falzifikát
+- `watson1993` – S'-ma Čchien (司馬遷) zdedil po otcovi úrad dvorného astrológa a archivára dynastie Chan (v pinyine Han) a s ním aj nedokončené dejiny celého známeho sveta, Záznamy historika (Š'-ťi, v pinyine Shiji), ktoré sa stali vzorom …
+
+Podrobnosti: [[pramene/prehlad]]
+
+## Obrázky
+
+[[obrazky/kap-01]]
+
+## Otvorené otázky
+
+- Kapitola obsahuje údaje viazané na rok 2026 (tabuľka kalendárov, Reiwa 8, rok ohnivého koňa). Pri novom vydaní ich treba prepočítať.

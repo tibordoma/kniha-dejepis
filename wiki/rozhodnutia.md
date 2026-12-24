@@ -1,0 +1,29 @@
+# Rozhodnutia autora
+
+Číta sa na začiatku každej relácie. Bez autora sa nemení.
+
+| Dátum | Rozhodnutie | Dôvod |
+|---|---|---|
+| 24. 12. 2026 | Kniha sa vedie spôsobom LLM Wiki (raw → wiki → krátky CLAUDE.md) | aby sa dala neskôr upravovať a nestrácali sa fakty, mená a rozhodnutia |
+| 24. 12. 2026 | Je to kniha na čítanie, aj pred spaním, nie učebnica; má sa čítať dobre a pútavo | podľa predhovoru |
+| 24. 12. 2026 | Hlas sa drží podľa etalónových kapitol a ukážok, bez pevných štýlových pravidiel a čísel | pravidlá spôsobujú tiky a schematickosť |
+| 24. 12. 2026 | Narativné prvky (úvodná scéna, nadväznosť, odsek o význame, poučný záver, most) a rámčeky sa nevyhadzujú, kde sa hodia; nie sú povinné | bez nich sa text zvrhne na kroniku |
+| 24. 12. 2026 | `drift.md` sa číta až po napísaní | aby vopred nenaviedol na tie isté obraty |
+| 24. 12. 2026 | Ku každej kapitole najprv plán na schválenie | – |
+| 24. 12. 2026 | Autorovi sa posielajú len zmenené súbory | – |
+| 24. 12. 2026 | Lint a kontroly agentmi len na pokyn, kontroly po veľkých častiach | – |
+| 24. 12. 2026 | Fotografie z Wikimedie najviac 1000 px na šírku, AI obrázky od autora v origináli | – |
+| 24. 12. 2026 | Licencie najprv overí model na zdroji; autor dostane len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, dostane presný odkaz | – |
+| 24. 12. 2026 | AI ilustrácie generuje autor podľa anglického promptu | – |
+
+## Dané knihou (predhovor)
+
+- Chronologické poradie podľa európskeho delenia, šesť častí, 42 kapitol. Ázia, Blízky východ a Amerika majú vlastné kapitoly, nie dodatok.
+- Slovensko je súčasťou výkladu, nie rámček na okraji.
+- Dve témy navyše oproti učebniciam: technika a náboženstvá s filozofiou.
+- Téma, ktorá sa vracia, sa podrobne rozpráva raz, inde sa na ňu slovne odkáže („kapitola o…“, bez čísla kapitoly).
+- Ukážky z prameňov sú väčšinou vlastné preklady; slovenské texty zostávajú v pôvodnom znení.
+
+## Čaká na rozhodnutie
+
+- **Etalónové kapitoly.** Návrh: kapitola 1 (výklad, ktorý premýšľa nahlas) a kapitola 41 (udalosti rozprávané ako príbeh). Kým autor nerozhodne, úryvky v [[styl/hlas]] sú len návrh.
