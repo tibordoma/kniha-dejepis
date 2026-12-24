@@ -57,4 +57,12 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 
 - Prázdne miesto pred synchronoptickými tabuľkami a zhrnutím na konci kapitol: tabuľka aj zhrnutie sa nedelia.
 - Čínske, kórejské a hebrejské znaky sa sadzia náhradným písmom podľa počítača, na ktorom sa kniha prekladá.
-- Mapa 08-03: rozsah rímskych ziskov vo východnej Anatólii k roku 44 pred n. l. je NEOVERENÝ (časť boli klientske kráľovstvá).
+- Mapa 08-03: rozsah rímskych ziskov vo východnej Anatólii k roku 44 pred n. l. je NEOVERENÝ (časť boli klientske kráľovstvá). Vyriešené v nasledujúcom zázname.
+
+## [2026-12-24] oprava | Mapa 8.2: Rím na Východe
+
+- Overené v prameňoch a odbornej literatúre, podklady sú v [[pramene/mapa-rim-vychod-44]].
+- Z rímskeho územia vypadli Galácia, vnútorná Paflagónia, Kappadókia, Malá Arménia, Kommagéné, Judsko, slobodná Lykia a rodoská pevnina. Rovnako aj kusy Arménie a Mezopotámie, ktoré Rím nikdy nemal.
+- Drsná Kilíkia je presunutá zo ziskov do roku 100 k ziskom do roku 44.
+- Popis mapy vysvetľuje, že na východe sú vyfarbené len provincie.
+- Neoverené ostalo postavenie Cypru po roku 48 pred n. l.

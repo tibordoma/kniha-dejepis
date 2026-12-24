@@ -319,6 +319,7 @@ Miesta, ktoré sa v knihe vracajú.
 ## Pramene
 
 - [[pramene/prehlad]] – všetky položky literatúry a kapitoly, ktoré ich citujú
+- [[pramene/mapa-rim-vychod-44]] – čo na Východe patrilo Rímu k roku 44 pred n. l. (mapa 8.2)
 
 ## Obrázky
 

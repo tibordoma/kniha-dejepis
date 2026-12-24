@@ -13,3 +13,5 @@ Kapitola: [[kapitoly/kap-08-rim-republika]]. Licencie sú opísané z popisov v 
 | `ch08/08-08-most-cez-ryn.svg` | – | vlastná kresba | SVG | Jedno jarmo Caesarovho mosta cez Rýn podľa jeho opisu, pohľad z brehu. Dve dvojice šikmých kolov sa opierajú … |
 | `ch08/08-05-alesia.svg` | – | vlastná kresba | SVG | Zjednodušená schéma obliehania Alésie v roku 52 pred n. l. Caesarovo vojsko sa opevnilo medzi dvoma … |
 | `ch08/08-06-denar-idy.jpg` | – | podľa popisu: Voľné dielo | 500×233 | Denár, ktorý dal raziť Marcus Brutus v roku 42 pred n. l. Na líci je jeho portrét, na rube čiapka … |
+
+Mapa `08-03` bola 24. 12. 2026 opravená v Galii, Afrike a na Východe. Podklady k Východu: [[pramene/mapa-rim-vychod-44]].

@@ -170,7 +170,7 @@ Teraz stál Rím tvárou v tvár Kartágu, najbohatšej mocnosti západného Str
 
 #mapa(
   image("../obrazky/ch08/08-03-mapa-rozsirovanie-rima.svg", width: 100%),
-  [Rozširovanie rímskej moci od ovládnutia Itálie po Caesarovu smrť a Hannibalova cesta do Itálie. Hranice sú len približné],
+  [Rozširovanie rímskej moci od ovládnutia Itálie po Caesarovu smrť a Hannibalova cesta do Itálie. Na východe sú vyfarbené len provincie, nie kráľovstvá závislé od Ríma, napríklad Galácia a~Kappadókia. Hranice sú len približné],
 ) <map:rim>
 
 #ako-to-fungovalo[
