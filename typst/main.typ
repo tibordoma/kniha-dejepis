@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.2": *
 #import "sk-lokalizacia.typ": sk
 #import "styl.typ": *
 
@@ -30,7 +30,7 @@
   ),
   title-page: {
     set par(first-line-indent: 0pt, justify: false)
-    set text(hyphenate: false)
+    set text(lang: "sk", hyphenate: false)
     book-title-page(
       subtitle: [Od praveku po súčasnosť],
       series: "Európa · Slovensko · Ázia · Blízky východ",
@@ -48,13 +48,16 @@
 )
 
 // ---- Slovenčina a štýl -------------------------------------------------
+// Bookly 5.3.2 pri jazyku, ktorý nemá v zozname (slovenčina v ňom nie
+// je), prepne celý text na angličtinu vrátane delenia slov. Preto sa slovenčina
+// nastavuje znova tu a pri titulnej strane vyššie.
+#set text(lang: "sk")
 #states.localization.update(sk)
 #show: popisy-sk
 #show: predlozky-sk
 #show: cislovanie-styl
 #show heading.where(level: 1): set text(hyphenate: false)
-// Šablóna bookly pridáva za každý vzorec medzeru; pri vzorcoch v texte
-// by sa potom vysádzala medzera pred bodkou či čiarkou („a³ .“).
+// Vzorec v texte sa nesmie rozdeliť na konci riadka („1000 mm : | 50 mm“).
 #show math.equation.where(block: false): it => box(it)
 // -----------------------------------------------------------------------
 

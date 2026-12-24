@@ -1,7 +1,7 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../styl.typ": *
 
-= Revolúcie a nové štáty (1917 – 1929)
+= Revolúcie a nové štáty (1917 ⁠–⁠ 1929)
 
 #uvodna-scena[
   V pondelok 16. apríla 1917 neskoro večer zastal na Fínskej stanici v Petrohrade vlak zo severu. Na nástupišti čakali tisíce robotníkov, vojakov a námorníkov s červenými zástavami, hudba hrala Marseillaisu a reflektory obrneného auta osvetľovali dav. Z vagóna vystúpil podsaditý plešatý muž s ryšavou bradičkou, ktorý takmer desať rokov žil v exile, naposledy vo Švajčiarsku. Volal sa Vladimir Iľjič Uľjanov, no celý svet ho poznal pod menom Lenin.

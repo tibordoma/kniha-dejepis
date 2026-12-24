@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../styl.typ": *
 
 = Totalitné režimy a cesta k vojne (1929 ⁠–⁠ 1939)

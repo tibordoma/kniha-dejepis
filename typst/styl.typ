@@ -1,5 +1,5 @@
-#import "@preview/bookly:5.1.1": *
-#import "@preview/bookly:5.1.1": minitoc as bookly-minitoc
+#import "@preview/bookly:5.3.2": *
+#import "@preview/bookly:5.3.2": minitoc as bookly-minitoc
 
 // Obsah kapitoly sa nesmie rozdeliť na dve strany.
 #let minitoc = block(breakable: false, width: 100%, bookly-minitoc)

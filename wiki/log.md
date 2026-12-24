@@ -32,3 +32,9 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 ## [2026-12-24] úprava | Zmazanie archívu
 
 - Pôvodný archív zmazaný na pokyn autora. Pred zmazaním overené, že všetkých 578 súborov je v `typst/` (commit f03d670).
+
+## [2026-12-24] úprava | Bookly 5.1.1 → 5.3.2
+
+- Bookly 5.3.2 (oproti 5.1.1) prepne neznámy jazyk na angličtinu aj s delením slov. V `typst/main.typ` sa preto slovenčina nastavuje znova: za `bookly.with` a na titulnej strane. **Pri ďalšom povýšení skontrolovať**, či je to ešte treba.
+- Overené s písmami Lato a Lete Sans Math: delenie slov je rovnaké ako pred povýšením, kniha má 1087 strán (predtým 1085).
+- Názov kapitoly sa v novej verzii láme pri 80 % šírky. V kapitolách 29 a 35 sú preto roky zviazané nezalomiteľne, ako už boli v 36 a 41.

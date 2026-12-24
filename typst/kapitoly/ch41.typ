@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../styl.typ": *
 
 = Pád komunizmu a vznik Slovenska (1985 ⁠–⁠ 1993)

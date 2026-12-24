@@ -1,7 +1,7 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../styl.typ": *
 
-= Národy sa prebúdzajú (1815 – 1849)
+= Národy sa prebúdzajú (1815 ⁠–⁠ 1849)
 
 #uvodna-scena[
   V nedeľu 24. apríla 1836 ráno vyšla z Bratislavy po prašnej ceste pozdĺž Dunaja skupina mladých mužov. Boli to študenti evanjelického lýcea, členovia jeho Spoločnosti česko-slovanskej, a viedol ich dvadsaťročný Ľudovít Štúr, ktorý na lýceu zastupoval profesora a študenti ho obdivovali. Kráčali na Devín, k zrúcanine hradu nad sútokom Dunaja a Moravy, ktorú pred dvadsiatimi siedmimi rokmi vyhodili do vzduchu Napoleonovi vojaci. Pre nich to však nebola len zrúcanina. Verili, že tu stálo jedno zo sídiel Veľkej Moravy, ríše kniežat Rastislava a Svätopluka, kam prišli z Byzancie Konštantín a Metod.

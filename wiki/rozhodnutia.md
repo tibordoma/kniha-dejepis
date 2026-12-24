@@ -16,6 +16,7 @@
 | 24. 12. 2026 | Licencie najprv overí model na zdroji; autor dostane len tie, ktoré sa overiť nedajú. Keď sa obrázok nedá stiahnuť, dostane presný odkaz | – |
 | 24. 12. 2026 | AI ilustrácie generuje autor podľa anglického promptu | – |
 | 24. 12. 2026 | „Potom, čo“ v kapitolách 15 a 27 zostáva | autor ho nechce opravovať |
+| 24. 12. 2026 | Šablóna bookly 5.3.2, delenie slov musí ostať slovenské | autor chce najnovšiu verziu |
 | 24. 12. 2026 | **Etalónové kapitoly sú 1 a 41** | vybral autor |
 
 ## Dané knihou (predhovor)

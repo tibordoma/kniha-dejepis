@@ -1,4 +1,4 @@
-#import "@preview/bookly:5.1.1": *
+#import "@preview/bookly:5.3.2": *
 #import "../styl.typ": *
 
 = Ázia a svet po vojne (1945 – 1990)
