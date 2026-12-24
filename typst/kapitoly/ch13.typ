@@ -178,9 +178,9 @@ Veľká Morava a raný stredovek tak zanechali na našom území vrstvy, ktoré 
 
 #zhrnutie[
   - Po páde Avarov vznikli na strednom Dunaji slovanské kniežatstvá. *Pribina* v Nitre dal okolo roku *828* vysvätiť kostol, *Mojmír~I.* ho okolo roku *833* vyhnal a zjednotil *Veľkú Moravu*.
-  - *Rastislav* (846 – 870) si vyžiadal misiu z Byzancie. *Konštantín (Cyril) a Metod* prišli v roku *863*, vytvorili *hlaholiku* a *staroslovienčinu*, prvý spisovný jazyk Slovanov.
+  - *Rastislav* (846 – 870) si vyžiadal misiu z Byzancie. *Konštantín (Cyril) a Metod* prišli v roku *863*, vytvorili *hlaholiku* a~*staroslovienčinu*, prvý spisovný jazyk Slovanov.
   - *Svätopluk* (871 – 894) rozšíril ríšu na Čechy, Vislanov a Panóniu. Pápež v roku *880* povolil slovanskú bohoslužbu a zriadil *nitrianske biskupstvo*. Po Metodovej smrti (885) odišli jeho žiaci do Bulharska, kde vznikla *cyrilika*.
-  - Hradiská chránili hradby z drevených komôr vyplnených zeminou s kamenným čelom. Remeselníci vyrábali meče a šperky s *filigránom a granuláciou*.
-  - *Maďari* prišli do Karpatskej kotliny okolo roku *895*. Veľká Morava zanikla okolo roku *906*, v roku *907* je prvá zmienka o *Bratislave* (Brezalauspurc).
+  - Hradiská chránili hradby z drevených komôr vyplnených zeminou s kamenným čelom. Remeselníci vyrábali meče a šperky s~*filigránom a granuláciou*.
+  - *Maďari* prišli do Karpatskej kotliny okolo roku *895*. Veľká Morava zanikla okolo roku *906*, v roku *907* je prvá zmienka o~*Bratislave* (Brezalauspurc).
   - *Štefan~I.* bol korunovaný okolo roku *1000* a vybudoval *Uhorské kráľovstvo* so župami a biskupstvami. Územie Slovenska bolo jeho súčasťou až do roku 1918.
 ]

@@ -136,7 +136,7 @@ V roku 1000 bola väčšina Európanov roľníkmi, ktorí nikdy nevideli mesto v
 
 Remeselníci v mestách sa združovali do cechov. Cech určoval, kto smie remeslo vykonávať, koľko učňov a tovarišov môže majster mať, akú kvalitu musí mať výrobok a za akú cenu sa smie predávať. Učeň sa u majstra učil niekoľko rokov, potom ako tovariš putoval po cudzích mestách, aby získal skúsenosti, a ak chcel byť majstrom, musel vyrobiť skúšobný kus, majstrovské dielo. Cechy chránili svojich členov pred konkurenciou a zaručovali kvalitu, no zároveň bránili novinkám a zvyšovali ceny.
 
-Obchod sa sústreďoval do dvoch veľkých oblastí. Na juhu ovládali obchod so Stredomorím a Levantou talianske mestá, najmä Benátky a Janov. Ich obchodníci vymysleli väčšinu nástrojov moderného obchodu: zmenku, ktorá umožňovala platiť v cudzom meste bez prevážania mincí, obchodné spoločnosti, poistenie lodí a podvojné účtovníctvo. Slovo banka pochádza z talianskeho _banca_, lavica, na ktorej sedeli zmenárnici, a bankrot z _banca rotta_, rozbitá lavica, ktorú vraj rozbili tomu, kto nemohol platiť. Na severe sa nemecké obchodné mestá na čele s Lübeckom spojili do Hanzy, zväzu, ktorý v 14. storočí zahŕňal takmer dvesto miest a obchodoval od Londýna po Novgorod. Hanzoví obchodníci vozili po Baltskom a Severnom mori obilie, drevo, kožušiny, vosk, med, soľ, sledy, súkno a pivo a mali svoje dvory v Londýne, Bruggách, Bergene a Novgorode. Severný a južný obchod sa stretávali na veľkých trhoch v Champagne vo Francúzsku a neskôr v Bruggách (obrázok~@fig:hanza).
+Obchod sa sústreďoval do dvoch veľkých oblastí. Na juhu ovládali obchod so Stredomorím a Levantou talianske mestá, najmä Benátky a Janov. Ich obchodníci vymysleli väčšinu nástrojov moderného obchodu: zmenku, ktorá umožňovala platiť v cudzom meste bez prevážania mincí, obchodné spoločnosti, poistenie lodí a podvojné účtovníctvo. Slovo banka pochádza z talianskeho _banca_, lavica, na ktorej sedeli zmenárnici, a bankrot z~_banca rotta_, rozbitá lavica, ktorú vraj rozbili tomu, kto nemohol platiť. Na severe sa nemecké obchodné mestá na čele s Lübeckom spojili do Hanzy, zväzu, ktorý v 14. storočí zahŕňal takmer dvesto miest a obchodoval od Londýna po Novgorod. Hanzoví obchodníci vozili po Baltskom a Severnom mori obilie, drevo, kožušiny, vosk, med, soľ, sledy, súkno a pivo a mali svoje dvory v Londýne, Bruggách, Bergene a Novgorode. Severný a južný obchod sa stretávali na veľkých trhoch v Champagne vo Francúzsku a neskôr v Bruggách (obrázok~@fig:hanza).
 
 #figure(
   image("../obrazky/ch15/15-05-hanza.jpg", width: 100%),
@@ -276,10 +276,10 @@ Na konci 13. storočia vznikol v Európe vynález, ktorý postupne zmenil vníma
 ]
 
 #zhrnutie[
-  - Vo *vrcholnom stredoveku* (asi 1000 – 1300) sa počet obyvateľov Európy približne zdvojnásobil. Umožnili to *ťažký pluh*, *chomút*, *trojpoľný systém* a *vodné a veterné mlyny*.
+  - Vo *vrcholnom stredoveku* (asi 1000 – 1300) sa počet obyvateľov Európy približne zdvojnásobil. Umožnili to *ťažký pluh*, *chomút*, *trojpoľný systém* a~*vodné a veterné mlyny*.
   - *Spor o investitúru* (Canossa 1077, Worms 1122) oddelil duchovnú a svetskú moc. V roku *1054* sa cirkev rozdelila na katolícku a pravoslávnu.
   - *Krížové výpravy* (1096 – 1291) dobyli Jeruzalem (*1099*), ktorý Saladin znovu získal (*1187*). Štvrtá výprava vyplienila Konštantínopol (*1204*). V Sýrii a Perzii pôsobili *asasíni*, nizárijskí ismáíliti.
-  - Vyrástli *mestá* s vlastnými právami a cechmi, obchod ovládli talianske mestá a *Hanza*. Vznikli *univerzity* (Bologna, Paríž, Oxford).
+  - Vyrástli *mestá* s vlastnými právami a cechmi, obchod ovládli talianske mestá a~*Hanza*. Vznikli *univerzity* (Bologna, Paríž, Oxford).
   - *Románsky* sloh vystriedala *gotika* s lomeným oblúkom, rebrovou klenbou a opornými oblúkmi.
   - Anglicko dobyli Normani pri *Hastingse* (*1066*). *Magna charta* (*1215*) obmedzila moc kráľa zákonom.
   - Koncom 13. storočia vznikli *mechanické hodiny* s lopatkovým krokom.

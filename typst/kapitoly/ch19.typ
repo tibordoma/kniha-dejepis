@@ -53,7 +53,7 @@ Keď sa Kolumbus vrátil z prvej plavby, španielski panovníci sa obávali, že
   [Najdôležitejšie zámorské plavby v rokoch 1487 až 1522 a deliaca čiara podľa zmluvy z Tordesillas],
 ) <map:objavy>
 
-Kolumbus podnikol do roku 1504 ešte tri plavby, na ktorých preskúmal Karibské ostrovy a pobrežie Strednej Ameriky a Venezuely, no zlato ani bohaté mestá, ktoré sľuboval, nenašiel. Ako miestodržiteľ ostrova Hispaniola vládol tak kruto a zle, že ho v roku 1500 poslali späť do Španielska v reťaziach. Zomrel v roku 1506 a zrejme až do smrti veril, že doplával do Ázie. Florentský obchodník Amerigo Vespucci, ktorý sa plavil pozdĺž pobrežia Južnej Ameriky, naproti tomu v listoch, ktoré vyšli tlačou a čítala ich celá Európa, napísal, že ide o _Mundus Novus_, Nový svet. Nemecký kartograf Martin Waldseemüller preto v roku 1507 na svojej mape sveta nazval nový svetadiel na Vespucciho počesť Amerikou (obrázok~@fig:waldseemuller). Mapa vyšla asi v tisíc výtlačkoch, no zachoval sa z nich jediný. Našli ho v roku 1901 v knižnici zámku Wolfegg na juhu Nemecka a v roku 2003 ho za desať miliónov dolárov kúpila Kongresová knižnica vo Washingtone, kde ho vystavujú ako „rodný list Ameriky“. Že za novým svetadielom leží ďalšie more, zistil v roku 1513 španielsky dobrodruh Vasco Núñez de Balboa: prešiel cez Panamskú šiju a ako prvý Európan uvidel z hôr Tichý oceán, ktorý nazval Južným morom.
+Kolumbus podnikol do roku 1504 ešte tri plavby, na ktorých preskúmal Karibské ostrovy a pobrežie Strednej Ameriky a Venezuely, no zlato ani bohaté mestá, ktoré sľuboval, nenašiel. Ako miestodržiteľ ostrova Hispaniola vládol tak kruto a zle, že ho v roku 1500 poslali späť do Španielska v reťaziach. Zomrel v roku 1506 a zrejme až do smrti veril, že doplával do Ázie. Florentský obchodník Amerigo Vespucci, ktorý sa plavil pozdĺž pobrežia Južnej Ameriky, naproti tomu v listoch, ktoré vyšli tlačou a čítala ich celá Európa, napísal, že ide o~_Mundus Novus_, Nový svet. Nemecký kartograf Martin Waldseemüller preto v roku 1507 na svojej mape sveta nazval nový svetadiel na Vespucciho počesť Amerikou (obrázok~@fig:waldseemuller). Mapa vyšla asi v tisíc výtlačkoch, no zachoval sa z nich jediný. Našli ho v roku 1901 v knižnici zámku Wolfegg na juhu Nemecka a v roku 2003 ho za desať miliónov dolárov kúpila Kongresová knižnica vo Washingtone, kde ho vystavujú ako „rodný list Ameriky“. Že za novým svetadielom leží ďalšie more, zistil v roku 1513 španielsky dobrodruh Vasco Núñez de Balboa: prešiel cez Panamskú šiju a ako prvý Európan uvidel z hôr Tichý oceán, ktorý nazval Južným morom.
 
 #figure(
   image("../obrazky/ch19/19-10-waldseemuller.jpg", width: 100%),
@@ -172,6 +172,7 @@ Medzi Montesinovými poslucháčmi bol aj kolonista a kňaz Bartolomé de las Ca
 
 #figure(
   image("../obrazky/ch19/19-11-las-casas.jpg", width: 45%),
+  placement: auto,
   caption: [Bartolomé de las Casas v dominikánskom habite s biskupským krížom na prsiach. Olejomaľbu signoval Virgilio Mattoni v roku 1886, je to teda predstava maliara z 19. storočia, lebo spoľahlivý portrét z Las Casasových čias sa nezachoval. Habit a kríž zodpovedajú tomu, čím Las Casas v druhej polovici života bol: dominikánom od roku 1522 a od roku 1544 biskupom v Chiape. Foto: Jl~FilpoC, CC~BY-SA~4.0],
 ) <fig:lascasas>
 
@@ -257,11 +258,11 @@ Objavy a dobytie Ameriky zmenili rovnováhu sveta. Na začiatku 16. storočia bo
 
 #zhrnutie[
   - *Vasco da Gama* doplával v roku *1498* okolo Afriky do *Indie*. Portugalci vybudovali sieť prístavov od Mozambiku po Makao a ovládli obchod s korením.
-  - Zmluva z *Tordesillas* (*1494*) rozdelila svet medzi Španielsko a Portugalsko. *Cabral* objavil v roku *1500* Brazíliu.
-  - Výprava *Magellana* a *Elcana* (*1519 – 1522*) ako prvá oboplávala Zem. Kormidelníci určovali polohu odhadom podľa kompasu a logy, *Mercator* navrhol v roku *1569* mapu pre námorníkov.
+  - Zmluva z~*Tordesillas* (*1494*) rozdelila svet medzi Španielsko a Portugalsko. *Cabral* objavil v roku *1500* Brazíliu.
+  - Výprava *Magellana* a~*Elcana* (*1519 – 1522*) ako prvá oboplávala Zem. Kormidelníci určovali polohu odhadom podľa kompasu a logy, *Mercator* navrhol v roku *1569* mapu pre námorníkov.
   - *Hernán Cortés* dobyl v rokoch *1519 – 1521* s pomocou tisícov indiánskych spojencov a epidémie kiahní *Tenochtitlan*.
-  - *Francisco Pizarro* zajal v roku *1532* v *Cajamarke* inkského panovníka *Atahualpu*, vzal výkupné a dal ho popraviť.
+  - *Francisco Pizarro* zajal v roku *1532* v~*Cajamarke* inkského panovníka *Atahualpu*, vzal výkupné a dal ho popraviť.
   - Indiánov nútila pracovať pre kolonistov *encomienda*. Za ich práva bojoval *Bartolomé de las Casas*. *Nové zákony* (*1542*) mali encomiendy obmedziť a vo *Valladolide* (*1550 – 1551*) sa viedol prvý veľký spor o to, či si Európania smú podrobiť iné národy.
-  - *Kolumbovská výmena* priniesla do Starého sveta *zemiaky*, *kukuricu*, *paradajky* a *kakao*, do Ameriky kone, dobytok a choroby, ktoré zabili väčšinu jej obyvateľov.
-  - Striebro z *Potosí*, získavané *amalgamáciou* s ortuťou, sa ako *peso* stalo prvou svetovou menou, prúdilo cez *manilské galeóny* do Číny a v Európe vyvolalo *cenovú revolúciu*.
+  - *Kolumbovská výmena* priniesla do Starého sveta *zemiaky*, *kukuricu*, *paradajky* a~*kakao*, do Ameriky kone, dobytok a choroby, ktoré zabili väčšinu jej obyvateľov.
+  - Striebro z~*Potosí*, získavané *amalgamáciou* s ortuťou, sa ako *peso* stalo prvou svetovou menou, prúdilo cez *manilské galeóny* do Číny a v Európe vyvolalo *cenovú revolúciu*.
 ]

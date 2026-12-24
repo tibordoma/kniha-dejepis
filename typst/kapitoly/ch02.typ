@@ -11,6 +11,7 @@ Boli pravé. Rádiouhlíkové datovanie uhlíkových čiar a kostí ukázalo, ž
 
 #figure(
   image("../obrazky/ch02/02-03-chauvet-kone.jpg", width: 68%),
+  placement: auto,
   caption: [Kone, pratury a nosorožce z jaskyne Chauvet na verne zhotovenej replike v pavilóne Anthropos v Brne. Originálne kresby uhlíkom vznikli pred viac ako 30~000 rokmi. Foto: Thomas T., CC~BY-SA~2.0],
 ) <fig:chauvet>
 
@@ -70,7 +71,7 @@ Prečo sa práve nášmu druhu podarilo to, čo sa nepodarilo iným ľuďom, s i
 Najdlhšie obdobie ľudských dejín nazývame *dobou kamennou*, pretože z neho sa okrem kostí zachovali najmä kamenné nástroje. Nástroje z dreva, kože, rastlinných vlákien či kostí ľudia určite používali tiež, a zrejme oveľa častejšie, no tie sa až na výnimky rozložili. Archeológovia preto delia dobu kamennú podľa spôsobu, akým sa kameň opracúval, a podľa toho, ako ľudia žili.
 
 #pojem-box("doba kamenná a jej delenie")[
-  Najstaršie obdobie praveku, v ktorom ľudia vyrábali nástroje najmä z kameňa. Delí sa na *paleolit* (staršia doba kamenná, od prvých nástrojov pred viac ako 2,5 milióna rokov po koniec doby ľadovej asi pred 11~700 rokmi), *mezolit* (stredná doba kamenná, posledné tisícročia lovcov a zberačov) a *neolit* (mladšia doba kamenná, prví roľníci a chovatelia). Hranice medzi nimi pripadajú v rôznych častiach sveta na rôzne obdobia.
+  Najstaršie obdobie praveku, v ktorom ľudia vyrábali nástroje najmä z kameňa. Delí sa na *paleolit* (staršia doba kamenná, od prvých nástrojov pred viac ako 2,5 milióna rokov po koniec doby ľadovej asi pred 11~700 rokmi), *mezolit* (stredná doba kamenná, posledné tisícročia lovcov a zberačov) a~*neolit* (mladšia doba kamenná, prví roľníci a chovatelia). Hranice medzi nimi pripadajú v rôznych častiach sveta na rôzne obdobia.
 ]
 
 Paleolit trval viac ako dva milióny rokov a počas celého tohto obdobia ľudia žili ako lovci a zberači. Nežili na jednom mieste. Putovali v malých skupinách, zvyčajne po niekoľkých desiatkach príbuzných, a presúvali sa po krajine podľa toho, kde sa práve dalo nájsť jedlo. Na jar a v lete sa zdržiavali tam, kde dozrievali plody a kadiaľ tiahli stáda zveri, na zimu sa uťahovali do chránených miest. Vopred si plánovali, kam pôjdu, poznali do detailov každú rastlinu, stopu a zmenu počasia a odovzdávali si tieto znalosti z generácie na generáciu. Predstava pravekého človeka ako primitívneho tvora, ktorý sa sotva udrží pri živote, je ďaleko od pravdy. Lovci a zberači museli o svojom prostredí vedieť viac, než vie väčšina z nás o tom svojom.
@@ -93,6 +94,7 @@ Svoju venušu má aj Slovensko. Pri Moravanoch nad Váhom neďaleko Piešťan sa
 
 #figure(
   image("../obrazky/ch02/02-04-venusa-moravany.jpg", height: 7cm),
+  placement: auto,
   caption: [Venuša z Moravian nad Váhom, vyrezaná z mamutieho kla pred asi 23~000 rokmi. Foto: Martin Hlauka (Pescan)],
 ) <fig:venusa>
 
@@ -144,6 +146,7 @@ Zvláštnu cestu prešlo Japonsko. Ľudia kultúry Džómon tam boli lovci, ryb�
 
 #figure(
   image("../obrazky/ch02/02-07-jomon-nadoba.jpg", height: 7.5cm),
+  placement: auto,
   caption: [Nádoba kultúry Džómon so zdobením pripomínajúcim plamene. Japonskí lovci a zberači vyrábali keramiku tisícročia pred príchodom poľnohospodárstva. Foto: Netherzone, CC BY-SA 4.0],
 ) <fig:jomon>
 
@@ -169,7 +172,7 @@ Poľnohospodárstvo uživilo oveľa viac ľudí, než dovtedy dokázal uživiť 
 Ötziho sekera, o ktorej rozpráva úvodná kapitola, mala čepeľ z takmer čistej medi. Keď ju vedci v roku 2017 podrobili chemickému rozboru, zistili, že meď nepochádzala z Álp, kde Ötzi žil, ale z Toskánska, z dnešného stredného Talianska. Už pred piatimi tisícročiami teda putovali kovy cez hory na stovky kilometrov a sekera, ktorú si niekto nosil za pásom, bola dôkazom bohatstva a postavenia. Kov priniesol do pravekého sveta nielen nový materiál, ale aj obchod na veľké vzdialenosti, odborníkov, ktorí s ním vedeli zaobchádzať, a nové rozdiely medzi tými, ktorí kov mali, a tými, ktorí ho nemali.
 
 #pojem-box("doby kovov")[
-  Obdobia praveku pomenované podľa kovu, ktorý sa vtedy najviac používal: *doba medená* (eneolit), *doba bronzová* a *doba železná*. Kamenné nástroje sa pritom používali ešte dlho popri kovových. V strednej Európe pripadá doba medená zhruba na roky 4500 – 2300 pred~n.~l., doba bronzová na roky 2300 – 800 pred~n.~l. a doba železná trvá od 8. storočia pred~n.~l. až do prelomu letopočtov; na Blízkom východe sa všetko začalo o niekoľko storočí až tisícročí skôr.
+  Obdobia praveku pomenované podľa kovu, ktorý sa vtedy najviac používal: *doba medená* (eneolit), *doba bronzová* a~*doba železná*. Kamenné nástroje sa pritom používali ešte dlho popri kovových. V strednej Európe pripadá doba medená zhruba na roky 4500 – 2300 pred~n.~l., doba bronzová na roky 2300 – 800 pred~n.~l. a doba železná trvá od 8. storočia pred~n.~l. až do prelomu letopočtov; na Blízkom východe sa všetko začalo o niekoľko storočí až tisícročí skôr.
 ]
 
 Prvé drobné ozdoby vyklepané za studena z rýdzej medi poznáme z Anatólie už z 9. tisícročia pred~n.~l.; taviť meď z rudy sa ľudia naučili asi pred sedemtisíc rokmi na Balkáne a v Iráne.
@@ -206,6 +209,7 @@ Ešte predtým, ako sa bronz rozšíril do strednej Európy, sa na Arabskom polo
 
 #figure(
   image("../obrazky/ch02/02-09-hili-hrobka.jpg", width: 85%),
+  placement: auto,
   caption: [Zrekonštruovaná okrúhla hrobka z obdobia kultúry Umm an-Nár (asi 2600 – 2000 pred~n.~l.) v archeologickom parku Hili pri Al Aine v Spojených arabských emirátoch. Foto: Abdul Shafeek Alayan, CC BY-SA 4.0],
 ) <fig:hili>
 
@@ -215,6 +219,7 @@ Na Kórejskom polostrove sa doba bronzová začala okolo roku 1500 pred~n.~l. Ľ
 
 #figure(
   image("../obrazky/ch02/02-10-dolmen-ganghwa.jpg", height: 8cm),
+  placement: auto,
   caption: [Dolmen na ostrove Ganghwa neďaleko Soulu. Kamenná doska leží na vztýčených kameňoch ako strecha na stenách. Foto: ChongDae, CC BY-SA 3.0],
 ) <fig:dolmen>
 
@@ -256,11 +261,13 @@ Na územie Slovenska prišli Kelti v 4. storočí pred~n.~l. V 1. storočí pred
 
 #figure(
   image("../obrazky/ch02/02-12-oppidum-bratislava.jpg", width: 100%),
+  placement: auto,
   caption: [Ilustračná rekonštrukcia keltského oppida na mieste dnešnej Bratislavy v 1. storočí pred~n.~l. (vytvorené pomocou AI)],
 ) <fig:oppidum>
 
 #figure(
   image("../obrazky/ch02/02-11-biatec.jpg", width: 70%),
+  placement: auto,
   caption: [Keltská strieborná minca s nápisom BIATEC, razená okolo polovice 1. storočia pred~n.~l. v oppide na mieste dnešnej Bratislavy. Na líci sú dve hlavy, na rube jazdec na koni. Münzkabinett, Berlín. Foto: Reinhard Saczewski, voľné dielo],
 ) <fig:biatec>
 
@@ -293,7 +300,7 @@ Na sklonku praveku sa tak na rôznych koncoch sveta stretávali úplne odlišné
 #zhrnutie[
   - Pravek je obdobie bez písomných prameňov a tvorí drvivú väčšinu ľudských dejín. Poznáme ho z archeologických nálezov, kostí a čoraz viac aj z DNA.
   - *Človek* sa vyvinul v Afrike. Náš druh _Homo sapiens_ vznikol pred asi 300~000 rokmi a pred 70~000 až 50~000 rokmi sa rozšíril do celého sveta. Dlho žil vedľa iných ľudí, napríklad neandertálcov a denisovanov, s ktorými mal aj spoločných potomkov.
-  - V *staršej dobe kamennej* žili ľudia ako lovci a zberači. V jej neskorej fáze vytvorili prvé umenie: jaskynné maľby a sošky venuší, medzi nimi aj Venušu z Moravian.
+  - V~*staršej dobe kamennej* žili ľudia ako lovci a zberači. V jej neskorej fáze vytvorili prvé umenie: jaskynné maľby a sošky venuší, medzi nimi aj Venušu z Moravian.
   - *Neolitická revolúcia* -- prechod k poľnohospodárstvu -- sa začala okolo roku 9500 pred~n.~l. v Úrodnom polmesiaci a nezávisle aj v Číne, Amerike a na Novej Guinei. Na Slovensko prišli prví roľníci okolo roku 5500 pred~n.~l.
   - *Doby kovov* priniesli meď, bronz a železo, koleso, obchod na veľké vzdialenosti, opevnené sídla a rastúce rozdiely medzi bohatými a chudobnými. Krátko po roku 3000 pred~n.~l. výrazne zmenili obyvateľstvo Európy pastieri zo stepí.
   - Na konci praveku žili na našom území *Kelti*. V oppide na mieste dnešnej Bratislavy razili mince s nápisom BIATEC.

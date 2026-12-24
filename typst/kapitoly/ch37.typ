@@ -266,9 +266,9 @@ Medzivojnové obdobie sa v Ázii končilo celkom inak, ako sa začínalo. Na jeh
   - V Indii po *masakri v Amritsare* (*1919*) viedol *Gándhí* nenásilný odpor (*satjágraha*). Jeho *soľný pochod* (*1930*) otriasol britskou vládou. *Moslimská liga* začala žiadať vlastný štát.
   - V Kórei potlačili Japonci *Hnutie 1. marca 1919*. Vznikla *dočasná vláda v Šanghaji*. V 30. rokoch nútili Japonci Kórejcov prijať *japonský jazyk a mená*.
   - Japonsko zasiahlo *zemetrasenie Kantó* (*1923*). Po *Mukdenskom incidente* (*1931*) a vzbure 26. februára 1936 ovládla krajinu *armáda*.
-  - V Číne bojovali *Kuomintang* (*Čankajšek*) a *komunisti* (*Mao Ce-tung*). Komunisti unikli *Dlhým pochodom* (*1934 – 1935*).
-  - Japonsko vytvorilo bábkový štát *Mandžukuo* (*1932*) a v roku *1937* napadlo Čínu. V *Nankingu* spáchali japonskí vojaci masaker.
+  - V Číne bojovali *Kuomintang* (*Čankajšek*) a~*komunisti* (*Mao Ce-tung*). Komunisti unikli *Dlhým pochodom* (*1934 – 1935*).
+  - Japonsko vytvorilo bábkový štát *Mandžukuo* (*1932*) a v roku *1937* napadlo Čínu. V~*Nankingu* spáchali japonskí vojaci masaker.
   - Na Blízkom východe spravovali Británia a Francúzsko *mandáty*. V Palestíne narastal spor *Arabov a Židov*. *Saudská Arábia* (*1932*) našla v roku *1938* ropu.
-  - Šajcháty v Perzskom zálive ako *Dubaj* schudobneli, keď *hospodárska kríza* a *kultivované perly* z Japonska zničili *lov perál*.
-  - Briti dokončili v *Singapure* (*1938*) obrovskú námornú základňu. Japonsko sa po americkom *embargu na ropu* (*1941*) rozhodlo pre vojnu.
+  - Šajcháty v Perzskom zálive ako *Dubaj* schudobneli, keď *hospodárska kríza* a~*kultivované perly* z Japonska zničili *lov perál*.
+  - Briti dokončili v~*Singapure* (*1938*) obrovskú námornú základňu. Japonsko sa po americkom *embargu na ropu* (*1941*) rozhodlo pre vojnu.
 ]

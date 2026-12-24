@@ -60,6 +60,7 @@ Najprv si Justinián zabezpečil východnú hranicu: v roku 532 uzavrel s perzsk
 
 #figure(
   image("../obrazky/ch11/11-04-justinian-mozaika.jpg", width: 100%),
+  placement: auto,
   caption: [Cisár Justinián so svojím dvorom na mozaike v Kostole San Vitale v Ravenne (asi 547). Cisár v purpurovom plášti drží zlatú misu. Vedľa neho stojí ravennský arcibiskup Maximianus, jediná postava na mozaike, ktorej meno je pri nej napísané. Foto: Steven Zucker, CC~BY~2.0],
 ) <fig:justinian>
 
@@ -69,6 +70,7 @@ Justinián tak na konci vlády ovládal takmer celé pobrežie Stredozemného mo
 
 #mapa(
   image("../obrazky/ch11/11-01-mapa-byzancia-kalifat.svg", width: 100%),
+  placement: auto,
   [Byzantská ríša na konci Justiniánovej vlády (565) a okolo roku 750, keď sa arabský kalifát rozprestieral od Atlantiku po Indus],
 ) <map:byzancia>
 
@@ -221,6 +223,7 @@ Abbásovci presunuli ťažisko ríše zo Sýrie na východ, do Mezopotámie, bli
 
 #figure(
   image("../obrazky/ch11/11-13-bagdad.jpg", width: 100%),
+  placement: auto,
   caption: [Takto mohol vyzerať Bagdad, okrúhle mesto kalifa al-Mansúra, okolo roku 800 (vytvorené pomocou AI)],
 ) <fig:bagdad>
 
@@ -302,7 +305,7 @@ Zlatý vek abbásovského Bagdadu netrval dlho. Kalifovia sa od 9. storočia čo
   - Východorímska, *Byzantská ríša* prežila pád Západu a trvala do roku 1453. Hlavné mesto *Konštantínopol* chránili Theodosiove hradby a more.
   - Cisár *Justinián* (527 – 565) dobyl späť Afriku, Itáliu a juh Hispánie, dal zostaviť *Corpus iuris civilis* a postaviť *Hagiu Sofiu* (537) s kupolou na pendentívoch. Za jeho vlády vypukol prvý mor.
   - *Mohamed* (asi 570 – 632) začal kázať v Mekke okolo roku 610. Rokom *hidžry* do Mediny, *622*, sa začína islamský letopočet. Islam stojí na *piatich pilieroch* a na *Koráne*.
-  - Arabi za necelé storočie dobyli Sýriu, Egypt, Perziu, severnú Afriku a Hispániu (*Jarmúk 636*, *Gibraltár 711*). Spor o nástupníctvo rozdelil moslimov na *sunnitov* a *šiitov*.
+  - Arabi za necelé storočie dobyli Sýriu, Egypt, Perziu, severnú Afriku a Hispániu (*Jarmúk 636*, *Gibraltár 711*). Spor o nástupníctvo rozdelil moslimov na *sunnitov* a~*šiitov*.
   - Byzancia odrazila útoky na Konštantínopol vďaka *gréckemu ohňu* (717 – 718). V 8. a 9. storočí ju rozdeľoval spor o obrazy, *ikonoborectvo*.
-  - *Abbásovci* (od 750) založili *Bagdad* (762). V 9. storočí bol centrom vedy: preklady gréckych diel, meranie Zeme, *al-Chvárizmí* (algebra, algoritmus, indické číslice), *papier* a *astroláb*.
+  - *Abbásovci* (od 750) založili *Bagdad* (762). V 9. storočí bol centrom vedy: preklady gréckych diel, meranie Zeme, *al-Chvárizmí* (algebra, algoritmus, indické číslice), *papier* a~*astroláb*.
 ]

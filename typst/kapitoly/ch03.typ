@@ -257,6 +257,7 @@ Na rozdiel od Eufratu a Tigrisu bol Níl spoľahlivý. Každé leto, keď sa v h
 
 #mapa(
   image("../obrazky/ch03/03-12-mapa-egypt.svg", width: 72%),
+  placement: auto,
   [Staroveký Egypt. Zelený pás pozdĺž Nílu a delta boli jedinou úrodnou pôdou krajiny],
 ) <map:egypt>
 
@@ -325,6 +326,7 @@ Ešte prekvapivejší bol o storočie neskôr Amenhotep~IV. Krátko po nástupe 
 
 #figure(
   image("../obrazky/ch03/03-15-nefertiti.jpg", width: 42%),
+  placement: auto,
   caption: [Busta kráľovnej Nefertiti z dielne sochára Thutmosa v Amarne (asi 1345 pred~n.~l.). Neues Museum, Berlín. Foto: Philip Pikart, CC~BY-SA~3.0],
 ) <fig:nefertiti>
 
@@ -376,6 +378,7 @@ V lete roku 1982 sa turecký lovec morských húb Mehmet Çakır ponoril pri mys
 
 #figure(
   image("../obrazky/ch03/03-19-uluburun.jpg", width: 75%),
+  placement: auto,
   caption: [Medený ingot v tvare natiahnutej hovädzej kože z neskorej doby bronzovej. Loď z Uluburunu ich viezla 354. Foto: Zunkir, CC~BY-SA~4.0],
 ) <fig:uluburun>
 
@@ -385,6 +388,7 @@ Najsevernejšou z veľmocí boli Chetiti v Anatólii. Ich hlavné mesto Chattuš
 
 #figure(
   image("../obrazky/ch03/03-20-chattusa.jpg", width: 85%),
+  placement: auto,
   caption: [Levia brána v Chattuši, hlavnom meste Chetitskej ríše (13. storočie pred~n.~l.). Foto: Bernard Gagnon, CC~BY-SA~3.0],
 ) <fig:chattusa>
 
@@ -406,7 +410,7 @@ Z trosiek starého sveta sa však zrodilo niečo nové. Na úzkom pobreží dne�
 
 Feničania boli predovšetkým námorníci. Ich lode sa plavili po celom Stredozemnom mori a na jeho pobrežiach zakladali obchodné osady a kolónie: na Cypre, Sicílii, Sardínii, v Hispánii, kde vyrástol prístav Gadir, dnešný Cádiz, a predovšetkým v severnej Afrike. Tam podľa tradície v roku 814 pred~n.~l. založili utečenci z Tyru mesto Kartágo, „nové mesto“, ktoré sa neskôr stalo najväčším súperom Ríma. Herodotos zaznamenal, že egyptský faraón Necho~II. okolo roku 600 pred~n.~l. vyslal fénických námorníkov, aby oboplávali Afriku. Vyplávali z Červeného mora a po troch rokoch sa vrátili cez Gibraltár. Herodotos tomu neveril. Námorníci totiž tvrdili, že keď sa plavili okolo južného cípu Afriky na západ, mali slnko po pravej ruke, na severe -- a to sa mu zdalo nemožné. Práve tento detail, ktorý Herodotos považoval za výmysel, je dnes najsilnejším dôkazom, že plavba sa naozaj uskutočnila: na južnej pologuli je slnko napoludnie skutočne na severe.
 
-Najväčším darom Feničanov svetu však nebol purpur ani plavby, ale abeceda. Jej korene siahajú do 19. storočia pred~n.~l., do egyptských tyrkysových baní v Serábit al-Chádim na Sinaji. Pracovali v nich aj Kanaánci, ktorí videli egyptské hieroglyfy, no nevedeli ich čítať. Vymysleli si preto vlastný, jednoduchší systém. Vzali niekoľko desiatok obrázkov a každý použili pre prvú hlásku slova, ktoré zobrazoval: hlava býka, v ich reči _ʾalp_, označovala hrdelnú hlásku na začiatku tohto slova, ktorú slovenčina nepozná, pôdorys domu, _bet_, hlásku B, vlnovka vody, _mem_, hlásku M (obrázok~@fig:abeceda). Britský egyptológ Alan Gardiner v roku 1916 v týchto nápisoch prvý raz prečítal slovo _baʿalat_, „pani“, označenie bohyne, ktorej baníci obetovali. Celý systém si namiesto stoviek znakov vystačil s dvoma až troma desiatkami písmen pre spoluhlásky (Feničania ich neskôr ustálili na dvadsaťdva). Naučiť sa ho mohol za pár týždňov ktokoľvek, nielen pisár vycvičený v chrámovej škole. Okolo roku 1000 pred~n.~l. ho Feničania ustálili do podoby, ktorú si od nich prevzali ich susedia: Aramejci, od ktorých pochádza hebrejské aj arabské písmo, a okolo roku 800 pred~n.~l. Gréci. Tí doplnili to, čo im chýbalo -- samohlásky. Znaky pre hlásky, ktoré gréčtina nepoznala, použili inak: z _ʾalp_ sa stala alfa, samohláska A, z _ʿajin_, „oka“, samohláska O. Od Grékov prevzali písmo Etruskovia a od nich Rimania. Písmená, ktorými je vytlačená táto kniha, sú teda vzdialenými potomkami obrázkov, ktoré pred takmer štyrmi tisícročiami ryli do skál baníci na Sinaji. Aj samotné slovo abeceda je zložené z prvých písmen, podobne ako grécka alfabéta.
+Najväčším darom Feničanov svetu však nebol purpur ani plavby, ale abeceda. Jej korene siahajú do 19. storočia pred~n.~l., do egyptských tyrkysových baní v Serábit al-Chádim na Sinaji. Pracovali v nich aj Kanaánci, ktorí videli egyptské hieroglyfy, no nevedeli ich čítať. Vymysleli si preto vlastný, jednoduchší systém. Vzali niekoľko desiatok obrázkov a každý použili pre prvú hlásku slova, ktoré zobrazoval: hlava býka, v ich reči _ʾalp_, označovala hrdelnú hlásku na začiatku tohto slova, ktorú slovenčina nepozná, pôdorys domu, _bet_, hlásku B, vlnovka vody, _mem_, hlásku M (obrázok~@fig:abeceda). Britský egyptológ Alan Gardiner v roku 1916 v týchto nápisoch prvý raz prečítal slovo _baʿalat_, „pani“, označenie bohyne, ktorej baníci obetovali. Celý systém si namiesto stoviek znakov vystačil s dvoma až troma desiatkami písmen pre spoluhlásky (Feničania ich neskôr ustálili na dvadsaťdva). Naučiť sa ho mohol za pár týždňov ktokoľvek, nielen pisár vycvičený v chrámovej škole. Okolo roku 1000 pred~n.~l. ho Feničania ustálili do podoby, ktorú si od nich prevzali ich susedia: Aramejci, od ktorých pochádza hebrejské aj arabské písmo, a okolo roku 800 pred~n.~l. Gréci. Tí doplnili to, čo im chýbalo -- samohlásky. Znaky pre hlásky, ktoré gréčtina nepoznala, použili inak: z~_ʾalp_ sa stala alfa, samohláska A, z~_ʿajin_, „oka“, samohláska O. Od Grékov prevzali písmo Etruskovia a od nich Rimania. Písmená, ktorými je vytlačená táto kniha, sú teda vzdialenými potomkami obrázkov, ktoré pred takmer štyrmi tisícročiami ryli do skál baníci na Sinaji. Aj samotné slovo abeceda je zložené z prvých písmen, podobne ako grécka alfabéta.
 
 #figure(
   image("../obrazky/ch03/03-18-abeceda.svg", width: 100%),
@@ -424,7 +428,7 @@ Podľa Biblie zjednotil izraelské kmene okolo roku 1000 pred~n.~l. kráľ Dávi
 Babylonské zajatie sa stalo rozhodujúcim okamihom. Národ, ktorý stratil kráľa, krajinu aj chrám, mohol ľahko zaniknúť, ako sa to stalo mnohým iným. Judskí vyhnanci však svoju identitu udržali okolo viery v jediného Boha a okolo posvätných textov, ktoré v tomto období zbierali, upravovali a spisovali. Dodržiavanie soboty, obriezka a predpisy o jedle ich odlišovali od okolia. Keď perzský kráľ Kýros v roku 539 pred~n.~l. dobyl Babylon, dovolil im vrátiť sa domov. V roku 515 pred~n.~l. bol v Jeruzaleme vysvätený druhý chrám. Z náboženstva malého národa medzi veľmocami sa tak stal judaizmus, z ktorého neskôr vyrástlo kresťanstvo a ktorý ovplyvnil aj islam.
 
 #pojem-box("monoteizmus")[
-  Viera v jediného Boha (z gréckeho _monos_, jediný, a _theos_, boh). Jej opakom je polyteizmus, viera v mnohých bohov, ktorá bola v staroveku bežná. Prvým známym pokusom o monoteizmus bola Achnatonova reforma v Egypte, ktorá však nepretrvala. Trvalú podobu dostal monoteizmus v judaizme. Kresťanstvo a islam, ktoré z neho vychádzajú, sa spolu s ním nazývajú abrahámovskými náboženstvami, pretože všetky tri považujú za praotca veriacich Abraháma. Dnes sa k nim hlási viac ako polovica ľudstva.
+  Viera v jediného Boha (z gréckeho _monos_, jediný, a~_theos_, boh). Jej opakom je polyteizmus, viera v mnohých bohov, ktorá bola v staroveku bežná. Prvým známym pokusom o monoteizmus bola Achnatonova reforma v Egypte, ktorá však nepretrvala. Trvalú podobu dostal monoteizmus v judaizme. Kresťanstvo a islam, ktoré z neho vychádzajú, sa spolu s ním nazývajú abrahámovskými náboženstvami, pretože všetky tri považujú za praotca veriacich Abraháma. Dnes sa k nim hlási viac ako polovica ľudstva.
 ]
 
 Chetiti, ktorí kedysi súperili s Egyptom, sú dnes známi len odborníkom. Feničania a Izraeliti boli v porovnaní s veľkými ríšami malé národy, ktoré sa museli neustále skláňať pred mocnejšími susedmi. Napriek tomu zanechali svetu dve veci, bez ktorých si ho nevieme predstaviť: abecedu, ktorou dnes píšu miliardy ľudí, a myšlienku jediného Boha, z ktorej vyrástli tri svetové náboženstvá.
@@ -501,6 +505,6 @@ Prvé civilizácie sa zrodili v dolinách veľkých riek, kde úroda závisela o
   - *Písmo* vzniklo okolo roku 3200 pred~n.~l. v sumerskom Uruku ako nástroj účtovníctva. Klinové písmo a egyptské hieroglyfy sa v 19. storočí podarilo rozlúštiť vďaka dvojjazyčným a trojjazyčným nápisom.
   - V Mezopotámii sa striedali *ríše*: Akkadská ríša Sargona, Babylónia Chammurapiho, ktorý dal spísať zákonník, Asýria a Novobabylonská ríša Nabukadnezara~II. V roku 539 pred~n.~l. Mezopotámiu dobyli Peržania.
   - *Egypt*, „dar Nílu“, bol takmer tri tisícročia jednotným štátom pod vládou faraónov. Prešiel Starou, Strednou a Novou ríšou, postavil pyramídy v Gíze a zanechal bohaté svedectvo o viere v posmrtný život.
-  - Okolo roku 1200 pred~n.~l. sa zrútil svet veľmocí doby bronzovej. Z jeho trosiek vzišli *Feničania*, ktorí rozšírili abecedu, a *Izraeliti*, u ktorých sa zrodil monoteizmus.
+  - Okolo roku 1200 pred~n.~l. sa zrútil svet veľmocí doby bronzovej. Z jeho trosiek vzišli *Feničania*, ktorí rozšírili abecedu, a~*Izraeliti*, u ktorých sa zrodil monoteizmus.
   - Na *Arabskom polostrove* a v zálive bohatli obchodom Dilmun a Magan, neskôr kráľovstvá na Kadidlovej ceste, ktorú umožnilo zdomácnenie ťavy.
 ]

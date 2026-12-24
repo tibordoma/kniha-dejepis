@@ -74,6 +74,7 @@ V roku 1862 našiel robotník na haciende pri Tres Zapotes v zemi niečo, čo po
 
 #figure(
   image("../obrazky/ch10/10-04-olmecka-hlava.jpg", width: 45%),
+  placement: auto,
   caption: [Olmécka kolosálna hlava zo San Lorenza (asi 1200 -- 900 pred~n.~l.). Pokrývka hlavy pripomína prilbu hráča loptovej hry. Antropologické múzeum v Xalape. Foto: Maunus, voľné dielo],
 ) <fig:olmecka-hlava>
 
@@ -110,6 +111,7 @@ Pyramída Slnka, postavená okolo roku 200 n.~l., má základňu so stranou asi 
 
 #figure(
   image("../obrazky/ch10/10-07-teotihuacan.jpg", width: 100%),
+  placement: auto,
   caption: [Teotihuacán, pohľad z Pyramídy Mesiaca na Cestu mŕtvych. Vľavo je Pyramída Slnka. Foto: Brendio, CC~BY-SA~4.0],
 ) <fig:teotihuacan>
 
@@ -156,6 +158,7 @@ Pre dlhšie obdobia vytvorili Mayovia, a zrejme už ich predchodcovia, takzvaný
 
 #figure(
   image("../obrazky/ch10/10-06-mayske-cisla.svg", width: 100%),
+  placement: auto,
   caption: [Mayské číslice a výpočet dátumu v dlhom počte. Kráľ Pakal z Palenque zomrel podľa nápisu na veku sarkofágu v deň 9.12.11.5.18, teda 1~386~478 dní po mayskom začiatku sveta],
 ) <fig:mayske-cisla>
 
@@ -198,6 +201,7 @@ V Južnej Amerike vznikla civilizácia v jednom z najzvláštnejších prostred�
 
 #mapa(
   image("../obrazky/ch10/10-09-mapa-andy.svg", width: 82%),
+  placement: auto,
   [Staroveké civilizácie v Andách. Pri náleziskách je uvedené približné obdobie rozkvetu],
 ) <map:andy>
 
@@ -234,6 +238,7 @@ Ani v Severnej Amerike nežili v 1. tisícročí len kočovní lovci. Na juhozá
 
 #figure(
   image("../obrazky/ch10/10-12-mesa-verde.jpg", width: 85%),
+  placement: auto,
   caption: [Časť Skalného paláca v Mesa Verde v Colorade, postaveného v 13. storočí pod skalným previsom. Mal okolo stopäťdesiat miestností a štvorposchodovú vežu (vpravo). Foto: chucknado, CC~BY~4.0],
 ) <fig:mesa-verde>
 
@@ -241,6 +246,7 @@ V údolí Mississippi vyrástlo okolo roku 1050 pri dnešnom meste Saint Louis m
 
 #figure(
   image("../obrazky/ch10/10-13-cahokia.jpg", width: 100%),
+  placement: auto,
   caption: [Takto mohla vyzerať Cahokia okolo roku 1100 (vytvorené pomocou AI)],
 ) <fig:cahokia>
 
@@ -281,6 +287,6 @@ Vikingovia sa v Amerike neudržali. Bolo ich málo, Grónsko bolo ďaleko a domo
   - *Olmékovia* (asi 1500 – 400 pred~n.~l.) vytvorili prvú civilizáciu Mezoameriky: kolosálne hlavy, nefrit, loptová hra s kaučukovou loptou.
   - *Teotihuacán* (asi 200 – 550 n.~l.) bol vo svojej dobe najväčším mestom Ameriky so stotisíc obyvateľmi, Pyramídou Slnka a pravidelným plánom.
   - *Mayovia* vytvorili sieť mestských štátov (Tikal, Calakmul, Palenque, Copán), *písmo*, *dlhý počet* s nulou a presnú astronómiu. Ich písmo rozlúštili v 2. polovici 20. storočia. V 9. storočí sa mestá v južných nížinách vyľudnili, zrejme po suchách a vojnách.
-  - V *Andách* vznikli Caral (asi 2600 pred~n.~l.), Chavín, obrazce v Nazce, štát Mochov a ríše *Tiwanaku* a *Wari*.
+  - V~*Andách* vznikli Caral (asi 2600 pred~n.~l.), Chavín, obrazce v Nazce, štát Mochov a ríše *Tiwanaku* a~*Wari*.
   - V Severnej Amerike stavali obyvatelia juhozápadu *pueblá* (Chaco, Mesa Verde) a v údolí Mississippi vyrástla *Cahokia*. *Vikingovia* boli v L'Anse aux Meadows na Newfoundlande v roku *1021*.
 ]

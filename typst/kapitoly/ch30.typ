@@ -239,9 +239,9 @@ V roku 1900 boli Spojené štáty najväčším priemyselným štátom sveta. Vy
 #zhrnutie[
   - Po *Napoleonovom* vpáde do Španielska (*1808*) začali kreoli v Latinskej Amerike boj za *nezávislosť*. *Simón Bolívar* oslobodil sever Južnej Ameriky (*Boyacá 1819*, *Ayacucho 1824*), *José de San Martín* prešiel cez *Andy* (*1817*) a oslobodil Čile a Peru. *Brazília* sa stala nezávislým *cisárstvom* (*1822*). *Monroeova doktrína* (*1823*) odmietla zásahy Európy do Ameriky.
   - Habsburgovec *Maximilián* sa stal mexickým cisárom (*1864*) a Mexičania ho v roku *1867* popravili.
-  - Spojené štáty sa rozšírili na západ (*Louisiana 1803*, *Texas 1845*, vojna s Mexikom a *Kalifornia 1848*). *Indiánov* vyhnali na západ (*Cesta sĺz 1838*). V Kalifornii vypukla *zlatá horúčka*.
-  - *Americký systém výroby* s *vymeniteľnými súčiastkami* umožnil hromadnú výrobu. *Transkontinentálna železnica* spojila oba oceány v roku *1869*.
-  - Na juhu pracovali na bavlnených plantážach *štyri milióny otrokov*. Spor o *otroctvo* vyústil po zvolení *Abrahama Lincolna* (*1860*) do vystúpenia južných štátov z Únie.
-  - *Občianska vojna* (*1861 – 1865*) bola prvou modernou vojnou s pancierovými loďami, puškami s *Miniého strelou*, železnicou a telegrafom. Rozhodujúcim rokom bol *1863* (*vyhlásenie o oslobodení*, *Gettysburg*). Lee kapituloval pri *Appomattoxe* (*1865*), Lincolna zavraždili. *Trinásty dodatok* zrušil otroctvo.
-  - Po vojne vyhubili lovci *bizóny* a Indiáni skončili v *rezerváciách* (*Little Bighorn 1876*, *Wounded Knee 1890*). Do Ameriky prišli milióny *prisťahovalcov*, medzi nimi okolo *pol milióna Slovákov*, ktorí pracovali v baniach a oceliarňach.
+  - Spojené štáty sa rozšírili na západ (*Louisiana 1803*, *Texas 1845*, vojna s Mexikom a~*Kalifornia 1848*). *Indiánov* vyhnali na západ (*Cesta sĺz 1838*). V Kalifornii vypukla *zlatá horúčka*.
+  - *Americký systém výroby* s~*vymeniteľnými súčiastkami* umožnil hromadnú výrobu. *Transkontinentálna železnica* spojila oba oceány v roku *1869*.
+  - Na juhu pracovali na bavlnených plantážach *štyri milióny otrokov*. Spor o~*otroctvo* vyústil po zvolení *Abrahama Lincolna* (*1860*) do vystúpenia južných štátov z Únie.
+  - *Občianska vojna* (*1861 – 1865*) bola prvou modernou vojnou s pancierovými loďami, puškami s~*Miniého strelou*, železnicou a telegrafom. Rozhodujúcim rokom bol *1863* (*vyhlásenie o oslobodení*, *Gettysburg*). Lee kapituloval pri *Appomattoxe* (*1865*), Lincolna zavraždili. *Trinásty dodatok* zrušil otroctvo.
+  - Po vojne vyhubili lovci *bizóny* a Indiáni skončili v~*rezerváciách* (*Little Bighorn 1876*, *Wounded Knee 1890*). Do Ameriky prišli milióny *prisťahovalcov*, medzi nimi okolo *pol milióna Slovákov*, ktorí pracovali v baniach a oceliarňach.
 ]

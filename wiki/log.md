@@ -38,3 +38,23 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 - Bookly 5.3.2 (oproti 5.1.1) prepne neznámy jazyk na angličtinu aj s delením slov. V `typst/main.typ` sa preto slovenčina nastavuje znova: za `bookly.with` a na titulnej strane. **Pri ďalšom povýšení skontrolovať**, či je to ešte treba.
 - Overené s písmami Lato a Lete Sans Math: delenie slov je rovnaké ako pred povýšením, kniha má 1087 strán (predtým 1085).
 - Názov kapitoly sa v novej verzii láme pri 80 % šírky. V kapitolách 29 a 35 sú preto roky zviazané nezalomiteľne, ako už boli v 36 a 41.
+
+## [2026-12-24] kontrola | Sadzba celej knihy a všetky schémy
+
+**Schémy** (205 prezretých, 48 upravených)
+
+- Vecné opravy: mapa 08-03 (Rím v roku 44 pred n. l. siaha v Galii len po Rýn a v Afrike len po Numídiu), 08-05 (prehodené názvy riek Ose a Oserain), 38-06 (generácie štiepenia stoja pod počtami 1, 3, 9, 27).
+- Popisy na mapách kapitol 1 až 8 dostali biely obrys, aké už mali novšie mapy. Prekryté popisy sú posunuté, odkazové čiary pod textom skrátené.
+- Texty ostávajú krivkami, dôvod je v [[rozhodnutia]].
+
+**Sadzba**
+
+- Jednopísmenové predložky a spojky pred zvýrazneným textom a vzorcom sú zviazané ručne (`v~*Ríme*`), lebo pravidlo `predlozky-sk` cez značku nedosiahne. **Platí to aj pre nový text.**
+- 45 obrázkov a máp v kapitolách 2 až 20 má `placement: auto`, aby pred nimi neostávalo prázdne miesto. Kniha má 1077 strán (predtým 1087).
+- V kapitole 10 obrázok 10-05 zámerne nepláva: inak sa rámček pred ním rozdelí a ostane po ňom prázdny pásik.
+
+**Ponechané**
+
+- Prázdne miesto pred synchronoptickými tabuľkami a zhrnutím na konci kapitol: tabuľka aj zhrnutie sa nedelia.
+- Čínske, kórejské a hebrejské znaky sa sadzia náhradným písmom podľa počítača, na ktorom sa kniha prekladá.
+- Mapa 08-03: rozsah rímskych ziskov vo východnej Anatólii k roku 44 pred n. l. je NEOVERENÝ (časť boli klientske kráľovstvá).

@@ -25,6 +25,7 @@ Najvernejším Sókratovým žiakom bol Platón (asi 427 -- 347 pred~n.~l.), š�
 
 #figure(
   image("../obrazky/ch07/07-02-platonova-akademia.jpg", width: 62%),
+  placement: auto,
   caption: [Rímska mozaika z Pompejí (1. storočie pred~n.~l.) zobrazujúca zhromaždenie filozofov, zrejme Platónovu Akadémiu. V pozadí je Akropola. Národné archeologické múzeum, Neapol. Voľné dielo],
 ) <fig:akademia>
 
@@ -36,10 +37,10 @@ Platón písal dialógy, rozhovory, v ktorých takmer vždy vystupuje Sókratés
   Keby jedného z nich oslobodili a vyviedli von na slnko, najprv by bol oslepený a nevidel by nič z toho, čo teraz nazývame skutočnými vecami. A keby sa vrátil do jaskyne a rozprával ostatným o tom, čo videl, či by sa mu nevysmievali? A keby sa ich pokúsil oslobodiť a vyviesť hore, nezabili by ho, keby ho mohli chytiť?
 ]
 
-V posledných vetách nie je ťažké spoznať narážku na Sókratov osud, z ktorého Platón vyvodil aj politické závery. V _Ústave_, najznámejšom svojom diele, navrhol ideálny štát, v ktorom vládnu filozofi, pretože len oni poznajú, čo je dobré. Pod nimi stoja strážcovia, ktorí obec bránia, a najnižšie roľníci a remeselníci. Vládcovia a strážcovia nemajú vlastniť majetok ani mať vlastné rodiny, aby ich nič neodvádzalo od služby obci, a strážcami môžu byť aj ženy -- na svoju dobu odvážna myšlienka. Básnikov chcel Platón z obce vyhnať, pretože klamú o bohoch a rozdúchavajú vášne. A demokraciu, ktorá zabila jeho učiteľa, považoval za vládu nevedomých, ktorá sa nevyhnutne zvrhne na tyraniu. Rakúsko-britský filozof Karl Popper v roku 1945 v knihe _Otvorená spoločnosť a jej nepriatelia_ obvinil Platóna, že je duchovným predchodcom totalitných štátov 20. storočia. Iní namietajú, že _Ústava_ je viac úvahou o spravodlivosti než návodom na vládu. Spor sa vedie dodnes, a to je azda najlepší dôkaz, že Platón položil otázky, ktoré nezostarli.
+V posledných vetách nie je ťažké spoznať narážku na Sókratov osud, z ktorého Platón vyvodil aj politické závery. V~_Ústave_, najznámejšom svojom diele, navrhol ideálny štát, v ktorom vládnu filozofi, pretože len oni poznajú, čo je dobré. Pod nimi stoja strážcovia, ktorí obec bránia, a najnižšie roľníci a remeselníci. Vládcovia a strážcovia nemajú vlastniť majetok ani mať vlastné rodiny, aby ich nič neodvádzalo od služby obci, a strážcami môžu byť aj ženy -- na svoju dobu odvážna myšlienka. Básnikov chcel Platón z obce vyhnať, pretože klamú o bohoch a rozdúchavajú vášne. A demokraciu, ktorá zabila jeho učiteľa, považoval za vládu nevedomých, ktorá sa nevyhnutne zvrhne na tyraniu. Rakúsko-britský filozof Karl Popper v roku 1945 v knihe _Otvorená spoločnosť a jej nepriatelia_ obvinil Platóna, že je duchovným predchodcom totalitných štátov 20. storočia. Iní namietajú, že _Ústava_ je viac úvahou o spravodlivosti než návodom na vládu. Spor sa vedie dodnes, a to je azda najlepší dôkaz, že Platón položil otázky, ktoré nezostarli.
 
 #vedeli-ste[
-  Príbeh o Atlantíde, mocnom ostrove za Herkulovými stĺpmi, ktorý sa za jediný deň a noc ponoril do mora, pochádza od Platóna. Rozpráva ho v dialógoch _Timaios_ a _Kritias_ ako starú egyptskú správu, ktorú vraj počul Solón. Podľa väčšiny bádateľov si ho Platón vymyslel ako podobenstvo o spupnej ríši, ktorú bohovia potrestali. Hľadači Atlantídy ju odvtedy umiestnili na Santorini, do Atlantiku, do Antarktídy aj pod Bermudský trojuholník.
+  Príbeh o Atlantíde, mocnom ostrove za Herkulovými stĺpmi, ktorý sa za jediný deň a noc ponoril do mora, pochádza od Platóna. Rozpráva ho v dialógoch _Timaios_ a~_Kritias_ ako starú egyptskú správu, ktorú vraj počul Solón. Podľa väčšiny bádateľov si ho Platón vymyslel ako podobenstvo o spupnej ríši, ktorú bohovia potrestali. Hľadači Atlantídy ju odvtedy umiestnili na Santorini, do Atlantiku, do Antarktídy aj pod Bermudský trojuholník.
 ]
 
 Platónov najlepší žiak bol v mnohom jeho opakom. Aristotelés (384 -- 322 pred~n.~l.) sa narodil v Stageire na severe Grécka ako syn lekára macedónskeho kráľa a dvadsať rokov študoval a učil na Akadémii (obrázok~@fig:aristoteles). Kým Platón hľadal pravdu za zmyslami, Aristotelés ju hľadal v nich: pozoroval, triedil a porovnával. Opísal vyše päťsto druhov živočíchov a mnohé z nich sám pitval, a niektoré jeho pozorovania, napríklad o rozmnožovaní chobotníc, sa potvrdili až v 19. storočí. Vytvoril logiku, náuku o správnom usudzovaní, ktorá sa učila takmer nezmenená dve tisícročia, a písal o fyzike, astronómii, etike, rétorike aj o divadle. Niektoré jeho omyly, napríklad tvrdenie, že ťažšie telesá padajú rýchlejšie, vyvrátil až Galileo Galilei.
@@ -272,6 +273,7 @@ Archimedovi pripisuje Diodóros skrutku na zdvíhanie vody, ktorú vraj vynašie
 
 #figure(
   image("../obrazky/ch07/07-09-antikythera.jpg", width: 45%),
+  placement: auto,
   caption: [Najväčší úlomok mechanizmu z Antikythéry (2. -- 1. storočie pred~n.~l.) s ozubeným kolesom. Národné archeologické múzeum, Atény. Foto: Logg Tandy, CC~BY~4.0],
 ) <fig:antikythera>
 
@@ -328,7 +330,7 @@ Helenistický svet však nemal dlhé trvanie: na západe medzitým vyrástla nov
   - Macedónsky kráľ *Filip~II.* vybudoval armádu so sarisami a torznými katapultmi a v roku 338 pred~n.~l. pri Chairóneii ovládol Grécko.
   - Jeho syn *Alexander Veľký* (vládol 336 -- 323 pred~n.~l.) porazil Perzskú ríšu pri Isse a Gaugamele a dostal sa až k Indu. Zomrel v Babylone vo veku 32 rokov.
   - Ríšu si rozdelili jeho generáli, *diadochovia*. Vznikli helenistické kráľovstvá Ptolemaiovcov v Egypte, Seleukovcov v Ázii a Antigonovcov v Macedónii. Gréčtina (_koiné_) a grécke mestá sa rozšírili od Stredomoria po Afganistan.
-  - V *Alexandrii* vznikla najväčšia knižnica staroveku. Eukleidés napísal Základy, Eratosthenés zmeral obvod Zeme a Archimedes v Syrakúzach objavil zákony páky a vztlaku. Ktésibios zostrojil tlakové čerpadlo a vodný organ a mechanizmus z Antikythéry predpovedal ozubenými kolesami zatmenia.
-  - Helenistické filozofie, *kynizmus*, *epikureizmus* a *stoicizmus*, hľadali šťastie jednotlivca. Šírili sa kulty Isis a Serapida.
+  - V~*Alexandrii* vznikla najväčšia knižnica staroveku. Eukleidés napísal Základy, Eratosthenés zmeral obvod Zeme a Archimedes v Syrakúzach objavil zákony páky a vztlaku. Ktésibios zostrojil tlakové čerpadlo a vodný organ a mechanizmus z Antikythéry predpovedal ozubenými kolesami zatmenia.
+  - Helenistické filozofie, *kynizmus*, *epikureizmus* a~*stoicizmus*, hľadali šťastie jednotlivca. Šírili sa kulty Isis a Serapida.
   - Od roku 197 pred~n.~l. si helenistický svet postupne podrobil *Rím*. Posledným kráľovstvom bol Egypt Kleopatry~VII. (30 pred~n.~l.).
 ]

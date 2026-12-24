@@ -221,7 +221,7 @@ Na juhu Malajského polostrova, na mieste dnešného Singapuru, ležal v 13. a 1
   - Čínu znovu zjednotila dynastia *Suej* (589), ktorá postavila *Veľký kanál*. Za dynastie *Tchang* (618 – 907) bol *Čchang-an* najväčším mestom sveta, krajina bola otvorená cudzincom a prežívala zlatý vek poézie.
   - Za dynastie *Sung* (960 – 1279) bola Čína najvyspelejšou krajinou sveta: *kníhtlač* z dosiek aj pohyblivým písmom, *kompas*, *strelný prach*, *porcelán*, *papierové peniaze* a štátne *skúšky* úradníkov.
   - V Kórei zjednotila krajinu *Silla* (668), za kráľovstva *Goryeo* vznikla *Tripitaka Koreana* a v roku *1377* najstaršia zachovaná kniha tlačená kovovým písmom, *Jikji*.
-  - Japonsko prevzalo čínske vzory v *Nare* a *Heiane*, ženy na dvore vytvorili prvé veľké diela literatúry. Od roku *1192* vládli *šóguni* a samuraji. Mongolské invázie (1274, 1281) stroskotali, druhú zničil tajfún, *kamikaze*.
+  - Japonsko prevzalo čínske vzory v~*Nare* a~*Heiane*, ženy na dvore vytvorili prvé veľké diela literatúry. Od roku *1192* vládli *šóguni* a samuraji. Mongolské invázie (1274, 1281) stroskotali, druhú zničil tajfún, *kamikaze*.
   - V Indii vládli na juhu *Čólovia*, na severe od roku *1206* *Dillísky sultanát*.
-  - V juhovýchodnej Ázii ovládla obchod *Šrívidžaja*, na Jáve vznikol *Borobudur* a v Kambodži *Angkor* s *Angkor Vatom* a rozsiahlym vodným systémom. Na mieste Singapuru stál prístav *Temasek*.
+  - V juhovýchodnej Ázii ovládla obchod *Šrívidžaja*, na Jáve vznikol *Borobudur* a v Kambodži *Angkor* s~*Angkor Vatom* a rozsiahlym vodným systémom. Na mieste Singapuru stál prístav *Temasek*.
 ]

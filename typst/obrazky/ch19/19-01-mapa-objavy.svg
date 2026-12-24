@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="415.8pt" height="198.821265pt" viewBox="0 0 415.8 198.821265" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415.8pt" height="198.821265pt" viewBox="0 0 415.8 198.821265" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1319,7 +1318,21 @@
      <use xlink:href="#Lato-Regular-193" transform="translate(174 0)"/>
     </g>
    </g>
-   <g id="text_2">
+   <g id="obrys_popisov"><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1861; stroke-linejoin: round" transform="translate(113.435359 30.4591) scale(0.065 -0.065)">
+     <use xlink:href="#Lato-Regular-848"/>
+     <use xlink:href="#Lato-Regular-72" transform="translate(53.15625 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(109.203125 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(158.90625 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(214.703125 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(238.703125 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(291.5 0)"/>
+     <use xlink:href="#Lato-Regular-76" transform="translate(315.09375 0)"/>
+     <use xlink:href="#Lato-Regular-68" transform="translate(358.390625 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(406.34375 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(463.046875 0)"/>
+     <use xlink:href="#Lato-Regular-1c9" transform="translate(488.640625 0)"/>
+    </g>
+   </g></g><g id="text_2">
     <!-- Španielsko ← -->
     <g style="fill: #6b655e" transform="translate(113.435359 30.4591) scale(0.065 -0.065)">
      <defs>

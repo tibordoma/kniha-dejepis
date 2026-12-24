@@ -80,6 +80,7 @@ Rím nevznikol v prázdnej krajine (mapa~@map:italia). Jeho obyvatelia boli Lat�
 
 #mapa(
   image("../obrazky/ch08/08-01-mapa-italia.svg", width: 72%),
+  placement: auto,
   [Národy Itálie okolo roku 500 pred~n.~l. Hranice sú len približné],
 ) <map:italia>
 
@@ -128,7 +129,7 @@ Základom rímskej spoločnosti nebol jednotlivec, ale rodina, _familia_. Na jej
 
 Rodinu dopĺňal zvláštny vzťah, ktorý Rím spájal zhora nadol: vzťah patróna a klienta. Mocný a bohatý Riman, patrón, poskytoval svojim klientom ochranu, právnu pomoc, pôžičky a niekedy aj jedlo. Klienti ho za to každé ráno prichádzali pozdraviť do jeho domu, sprevádzali ho na fórum, aby videli všetci, koľko má priaznivcov, a hlasovali vo voľbách tak, ako im povedal. Aj porazené mestá a národy sa stávali klientmi rímskych veliteľov, ktorí ich porazili. Celá rímska politika tak bola sieťou osobných verností a záväzkov, ktorú nebolo vidieť v zákonoch, no rozhodovala o nej viac ako ony.
 
-Rimania si nadovšetko ctili _mos maiorum_, „zvyk predkov“, podľa ktorého bolo správne to, čo robili otcovia, a podozrivé to, čo bolo nové. Z tejto úcty k predkom vyrastali hodnoty, ktoré sa Rimania usilovali pestovať: _pietas_, povinná úcta k bohom, vlasti a rodičom, _fides_, vernosť danému slovu, _gravitas_, vážnosť, a _virtus_, mužná statočnosť. V atriách šľachtických domov viseli voskové masky predkov, ktorí zastávali vysoké úrady, a pri pohreboch ich nosili herci, ktorí kráčali v pohrebnom sprievode, akoby sa celý rod zišiel odprevadiť svojho člena.
+Rimania si nadovšetko ctili _mos maiorum_, „zvyk predkov“, podľa ktorého bolo správne to, čo robili otcovia, a podozrivé to, čo bolo nové. Z tejto úcty k predkom vyrastali hodnoty, ktoré sa Rimania usilovali pestovať: _pietas_, povinná úcta k bohom, vlasti a rodičom, _fides_, vernosť danému slovu, _gravitas_, vážnosť, a~_virtus_, mužná statočnosť. V atriách šľachtických domov viseli voskové masky predkov, ktorí zastávali vysoké úrady, a pri pohreboch ich nosili herci, ktorí kráčali v pohrebnom sprievode, akoby sa celý rod zišiel odprevadiť svojho člena.
 
 Rímske náboženstvo sa podobalo na grécke a v mnohom z neho vychádzalo. Rimania stotožnili svojich bohov s gréckymi: Jupitera s Diom, Junonu s Hérou, Minervu s Aténou, Venušu s Afroditou (pozri tabuľku olympských bohov v kapitole o starovekom Grécku). Rímska viera však mala iný charakter. Rimania nemali takmer žiadne vlastné mýty, ich bohovia neboli postavami príbehov, ale mocami, s ktorými treba vychádzať. Náboženstvo pre nich bolo zmluvou: ak človek a obec presne vykonajú predpísané obrady a obete, bohovia zachovajú svoju priazeň, _pax deorum_, „mier s bohmi“. Pri modlitbe záležalo na každom slove, a ak sa kňaz v obrade pomýlil, celý obrad sa musel opakovať od začiatku. Rímske náboženstvo tak bolo do veľkej miery vecou štátu a jeho kňazmi boli senátori a politici. Najvyšší kňaz, _pontifex maximus_, bol od roku 63 pred~n.~l. Caesar -- a jeho titul neskôr prevzali cisári a napokon rímski pápeži.
 
@@ -297,7 +298,7 @@ Po dvadsiatich rokoch občianskych vojen bol Oktavián jediným pánom ríše. N
 
 #zhrnutie[
   - Rím vznikol podľa tradície v roku *753 pred~n.~l.* Archeológia potvrdzuje osídlenie pahorkov nad Tiberom v 8. storočí pred~n.~l. Veľký vplyv mali na Rím *Etruskovia* a Gréci.
-  - Po vyhnaní kráľov v roku *509 pred~n.~l.* vznikla *republika* so zmiešaným zriadením: každý rok volení *konzuli* a ďalší magistráti, *senát* a *ľudové zhromaždenia*. Plebejci si v boji stavov vybojovali *ľudových tribúnov*, zákony dvanástich tabúľ a prístup k úradom.
+  - Po vyhnaní kráľov v roku *509 pred~n.~l.* vznikla *republika* so zmiešaným zriadením: každý rok volení *konzuli* a ďalší magistráti, *senát* a~*ľudové zhromaždenia*. Plebejci si v boji stavov vybojovali *ľudových tribúnov*, zákony dvanástich tabúľ a prístup k úradom.
   - Rímska spoločnosť stála na rodine s mocou otca, na vzťahu patróna a klienta a na úcte k zvyku predkov. *Náboženstvo* chápali Rimania ako zmluvu s bohmi a ochotne prijímali cudzích bohov.
   - Rím ovládol Itáliu a spojil ju sieťou ciest, ako bola *Via Appia*. V troch *púnskych vojnách* porazil Kartágo, napriek Hannibalovmu víťazstvu pri Kannách, a v roku 146 pred~n.~l. ho zničil.
   - Výboje priniesli do Ríma bohatstvo aj krízu. *Gracchovci* sa pokúsili o pozemkovú reformu, *Marius* vytvoril profesionálne vojsko, *Sulla* ako prvý vtiahol s vojskom do Ríma. Vypuklo povstanie otrokov pod vedením *Spartaka*.

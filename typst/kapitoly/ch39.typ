@@ -274,11 +274,11 @@ Tvrdší tón udal aj Washington. Americký prezident Ronald Reagan nazval Sovie
 
 #zhrnutie[
   - Po vojne sa Európa rozdelila *železnou oponou* na demokratický Západ a komunistický Východ. Z Československa odsunuli *Nemcov*, *Benešove dekréty* im aj Maďarom vzali občianstvo a majetok a so Slovákmi v Maďarsku prebehla *výmena obyvateľstva*.
-  - USA vyhlásili *Trumanovu doktrínu* a *Marshallov plán* (*1947*). Stalinovu *berlínsku blokádu* (*1948 – 1949*) prekonal *letecký most*. Vznikli *NATO* (*1949*) a *Varšavská zmluva* (*1955*). Juhoslávia pod vedením *Tita* sa so Stalinom rozišla (*1948*) a išla vlastnou cestou.
+  - USA vyhlásili *Trumanovu doktrínu* a~*Marshallov plán* (*1947*). Stalinovu *berlínsku blokádu* (*1948 – 1949*) prekonal *letecký most*. Vznikli *NATO* (*1949*) a~*Varšavská zmluva* (*1955*). Juhoslávia pod vedením *Tita* sa so Stalinom rozišla (*1948*) a išla vlastnou cestou.
   - Komunisti sa v Československu chopili moci vo *februári 1948*. Nasledovali *politické procesy* (Horáková, Slánský, Clementis), kolektivizácia a prenasledovanie cirkví. Slovensko sa *industrializovalo*.
-  - Superveľmoci súperili v *jadrovom zbrojení*. Po stavbe *Berlínskeho múru* (*1961*) prišla najnebezpečnejšia *Karibská kríza* (*1962*).
-  - *Tranzistor* (*1947*) a *integrovaný obvod* (*1958*) otvorili cestu k čipom a *osobným počítačom*. Lekári dostali do rúk *antibiotiká*, vedci objavili štruktúru *DNA* (*1953*) a v roku *1980* boli vyhubené *kiahne*.
-  - Sovieti vypustili *Sputnik* (*1957*) a vyslali do vesmíru *Gagarina* (*1961*), Američania pristáli s *Apollom 11* na Mesiaci (*1969*).
+  - Superveľmoci súperili v~*jadrovom zbrojení*. Po stavbe *Berlínskeho múru* (*1961*) prišla najnebezpečnejšia *Karibská kríza* (*1962*).
+  - *Tranzistor* (*1947*) a~*integrovaný obvod* (*1958*) otvorili cestu k čipom a~*osobným počítačom*. Lekári dostali do rúk *antibiotiká*, vedci objavili štruktúru *DNA* (*1953*) a v roku *1980* boli vyhubené *kiahne*.
+  - Sovieti vypustili *Sputnik* (*1957*) a vyslali do vesmíru *Gagarina* (*1961*), Američania pristáli s~*Apollom 11* na Mesiaci (*1969*).
   - *Pražskú jar* Alexandra *Dubčeka* (*1968*) ukončila *okupácia* vojskami Varšavskej zmluvy. Zostala len *federácia* (*1969*). Nasledovala *normalizácia* pod vedením Gustáva *Husáka*.
   - Západ zažil *hospodársky zázrak* a vznik *EHS* (*1957*). Po uvoľnení (*Helsinky 1975*) prišli nové napätia (*Afganistan*, *Solidarita*). V roku *1985* sa sovietskym vodcom stal *Gorbačov*.
 ]

@@ -186,10 +186,10 @@ Monarchia bola na prelome storočí ríšou, ktorá dávala svojim obyvateľom b
 
 #zhrnutie[
   - Po porážke pri *Solferine* (*1859*) skončil *Bachov absolutizmus*. *Henry Dunant* po bitke založil *Červený kríž*.
-  - *Taliansko* zjednotil piemontský minister *Cavour* s pomocou Francúzska a *Garibaldi* výpravou tisícky (*1860*). Kráľovstvo vzniklo v roku *1861*, *Rím* sa stal hlavným mestom v roku *1870*.
-  - *Nemecko* zjednotil pruský ministerský predseda *Bismarck* „železom a krvou“ vo vojnách s Dánskom, *Rakúskom* (*Hradec Králové 1866*, posledná prusko-rakúska bitka pri *Lamači*) a *Francúzskom* (*Sedan 1870*). *Nemecké cisárstvo* bolo vyhlásené vo *Versailles* v roku *1871*.
+  - *Taliansko* zjednotil piemontský minister *Cavour* s pomocou Francúzska a~*Garibaldi* výpravou tisícky (*1860*). Kráľovstvo vzniklo v roku *1861*, *Rím* sa stal hlavným mestom v roku *1870*.
+  - *Nemecko* zjednotil pruský ministerský predseda *Bismarck* „železom a krvou“ vo vojnách s Dánskom, *Rakúskom* (*Hradec Králové 1866*, posledná prusko-rakúska bitka pri *Lamači*) a~*Francúzskom* (*Sedan 1870*). *Nemecké cisárstvo* bolo vyhlásené vo *Versailles* v roku *1871*.
   - *Rakúsko-uhorským vyrovnaním* (*1867*) vznikol *dualizmus*. Spoločný bol panovník, armáda, zahraničná politika a financie.
-  - Slováci žiadali v *Memorande národa slovenského* (*1861*) uznanie národa a *Hornouhorské slovenské okolie*. V roku *1863* vznikla *Matica slovenská*. Uhorská vláda zatvorila tri slovenské *gymnáziá* (*1874*) a *Maticu* (*1875*).
-  - *Maďarizácia* sa stupňovala, *Apponyiho zákony* (*1907*) zasiahli slovenské školy. Pri *Černovej* (*1907*) zastrelili žandári pätnásť ľudí, o tragédii informovali *Seton-Watson* a *Bjørnson*.
-  - Na prelome storočí rástli *Viedeň* a *Budapešť*. V *Bratislave* vznikla *Nobelova* továreň na *dynamit* a ďalšie podniky.
+  - Slováci žiadali v~*Memorande národa slovenského* (*1861*) uznanie národa a~*Hornouhorské slovenské okolie*. V roku *1863* vznikla *Matica slovenská*. Uhorská vláda zatvorila tri slovenské *gymnáziá* (*1874*) a~*Maticu* (*1875*).
+  - *Maďarizácia* sa stupňovala, *Apponyiho zákony* (*1907*) zasiahli slovenské školy. Pri *Černovej* (*1907*) zastrelili žandári pätnásť ľudí, o tragédii informovali *Seton-Watson* a~*Bjørnson*.
+  - Na prelome storočí rástli *Viedeň* a~*Budapešť*. V~*Bratislave* vznikla *Nobelova* továreň na *dynamit* a ďalšie podniky.
 ]

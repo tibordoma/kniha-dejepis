@@ -263,14 +263,14 @@ Dejiny, o ktorých rozpráva táto kniha, sa začali pred miliónmi rokov v Afri
 ]
 
 #zhrnutie[
-  - *Tim Berners-Lee* vytvoril v CERN-e *World Wide Web* (*1990 – 1991*). Internet, mobilné telefóny a *smartfóny* (*iPhone 2007*) prepojili svet. Československo sa pripojilo k internetu v roku *1992*.
+  - *Tim Berners-Lee* vytvoril v CERN-e *World Wide Web* (*1990 – 1991*). Internet, mobilné telefóny a~*smartfóny* (*iPhone 2007*) prepojili svet. Československo sa pripojilo k internetu v roku *1992*.
   - *Neurónové siete* sa učia na príkladoch. *AlphaGo* porazil v Soule majstra hry go (*2016*), *ChatGPT* (*2022*) sprístupnil umelú inteligenciu miliónom ľudí.
   - Samostatné *Slovensko* po sporoch v 90. rokoch dobehlo zameškané. Vstúpilo do *NATO a EÚ* (*2004*), do *Schengenu* (*2007*) a zaviedlo *euro* (*2009*). Stalo sa krajinou, ktorá vyrába *najviac áut na obyvateľa*.
-  - Po roku *2006* sa v čele vlády striedali *Robert Fico*, *Iveta Radičová*, *Peter Pellegrini*, *Igor Matovič*, *Eduard Heger* a *Ľudovít Ódor*, od roku *2023* vládne opäť Fico.
-  - Slovensko rýchlo *dobiehalo priemer EÚ* (z polovice v 90. rokoch na *78~%* v roku *2015*), potom sa dobiehanie zastavilo okolo *75~%* a krajinu predbehli *Poľsko* a *Maďarsko*.
-  - Slovensko otriasli *vražda Jána Kuciaka* (*2018*) a *atentát na premiéra* (*2024*).
-  - Svet zažil *vojnu v Perzskom zálive* (*1991*), vojny v *Bosne* a genocídu v *Rwande*, útoky *11. septembra 2001*, vojny v *Afganistane* a *Iraku*, *finančnú krízu* (*2008*) a *arabskú jar* (*2011*).
-  - *Čína* sa stala továrňou sveta, *Južná Kórea* technologickou a kultúrnou veľmocou. Japonsko zasiahla katastrofa vo *Fukušime* (*2011*). *India* sa stala najľudnatejšou krajinou sveta. *Singapur* a *Dubaj* sa stali svetovými mestami.
-  - Svet zasiahla *pandémia covidu-19* (*2020*) a *Rusko* napadlo *Ukrajinu* (*2022*). *Klimatická zmena* je jednou z najväčších výziev ľudstva.
-  - Od roku *2000* žijú ľudia na *Medzinárodnej vesmírnej stanici*. *Ivan Bella* bol prvým Slovákom vo vesmíre (*1999*), *SpaceX* naučil rakety pristávať (*2015*), *Čína* a *India* sa stali vesmírnymi mocnosťami a *Artemis II* obletel Mesiac (*2026*).
+  - Po roku *2006* sa v čele vlády striedali *Robert Fico*, *Iveta Radičová*, *Peter Pellegrini*, *Igor Matovič*, *Eduard Heger* a~*Ľudovít Ódor*, od roku *2023* vládne opäť Fico.
+  - Slovensko rýchlo *dobiehalo priemer EÚ* (z polovice v 90. rokoch na *78~%* v roku *2015*), potom sa dobiehanie zastavilo okolo *75~%* a krajinu predbehli *Poľsko* a~*Maďarsko*.
+  - Slovensko otriasli *vražda Jána Kuciaka* (*2018*) a~*atentát na premiéra* (*2024*).
+  - Svet zažil *vojnu v Perzskom zálive* (*1991*), vojny v~*Bosne* a genocídu v~*Rwande*, útoky *11. septembra 2001*, vojny v~*Afganistane* a~*Iraku*, *finančnú krízu* (*2008*) a~*arabskú jar* (*2011*).
+  - *Čína* sa stala továrňou sveta, *Južná Kórea* technologickou a kultúrnou veľmocou. Japonsko zasiahla katastrofa vo *Fukušime* (*2011*). *India* sa stala najľudnatejšou krajinou sveta. *Singapur* a~*Dubaj* sa stali svetovými mestami.
+  - Svet zasiahla *pandémia covidu-19* (*2020*) a~*Rusko* napadlo *Ukrajinu* (*2022*). *Klimatická zmena* je jednou z najväčších výziev ľudstva.
+  - Od roku *2000* žijú ľudia na *Medzinárodnej vesmírnej stanici*. *Ivan Bella* bol prvým Slovákom vo vesmíre (*1999*), *SpaceX* naučil rakety pristávať (*2015*), *Čína* a~*India* sa stali vesmírnymi mocnosťami a~*Artemis II* obletel Mesiac (*2026*).
 ]

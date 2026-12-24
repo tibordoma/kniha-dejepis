@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="404.64pt" height="163.220636pt" viewBox="0 0 404.64 163.220636" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="404.64pt" height="163.220636pt" viewBox="0 0 404.64 163.220636" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -75,7 +74,7 @@
    <g id="patch_17">
     <path d="M 153.93 149.82 L 156.67 122.42 L 160.77 122.42 L 158.04 149.82 z" clip-path="url(#pb66b5ab6ca)" style="fill: #cdb78f; stroke: #3a3530; stroke-width: 0.6; stroke-linejoin: miter"/>
    </g>
-   <g id="text_1">
+   <g id="text_1" transform="translate(0.000 -6.160)">
     <!-- útočník -->
     <g style="fill: #8c3b2e" transform="translate(4.193004 126.179045) scale(0.065 -0.065)">
      <defs>

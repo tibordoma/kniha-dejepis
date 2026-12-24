@@ -102,6 +102,7 @@ Mykénčania boli bojovníci. Ich sídla stáli na vyvýšených miestach a obop
 
 #figure(
   image("../obrazky/ch06/06-04-linearne-pismo-b.jpg", width: 75%),
+  placement: auto,
   caption: [Mykénska hlinená tabuľka s lineárnym písmom B (13. storočie pred~n.~l.), pod ňou prekreslenie znakov. Národné archeologické múzeum, Atény. Foto: Yair Haklai, CC~BY-SA~4.0],
 ) <fig:linb>
 
@@ -131,6 +132,7 @@ Situáciu podľa mnohých historikov zmenil aj spôsob boja: v 7. storočí pred
 
 #figure(
   image("../obrazky/ch06/06-05-chigi-vaza.jpg", width: 80%),
+  placement: auto,
   caption: [Dve falangy hoplítov sa stretávajú v boji na takzvanej Chigiho váze z Korintu (asi 650 -- 630 pred~n.~l.). Medzi nimi kráča hráč na aulos, dvojitú flautu, ktorá udávala rytmus pochodu. Je to jedno z najstarších zobrazení falangy. Národné etruské múzeum vo vile Giulia, Rím. Foto: ArchaiOptix, CC~BY-SA~4.0],
 ) <fig:chigi>
 
@@ -300,7 +302,7 @@ Potom zmenil spôsob, akým sa rozdeľovala moc: občanov rozdelil do štyroch t
 
 Solónove reformy nespokojnosť neukončili: chudobní chceli, aby rozdelil aj pôdu, bohatí mu zazlievali zrušenie dlhov. Solón obe strany odmietol a podľa Herodota zaviazal Aténčanov, aby jeho zákony desať rokov nemenili, a odcestoval do Egypta a Malej Ázie, kde navštívil aj kráľa Kroisa. Po jeho odchode sa spory rozhoreli nanovo a využil ich *Peisistratos*: zmocnil sa vlády ako tyran, no dvakrát ho vyhnali. Keď sa po prvom vyhnaní vracal k moci, vraj prišiel do Atén na voze, vedľa ktorého stála vysoká žena menom Fýé, vystrojená ako bohyňa Aténa, a hlásatelia vyzývali ľud, aby prijal muža, ktorého privádza sama bohyňa. Herodotos sa nad tým, že Aténčania, najmúdrejší z Grékov, naleteli na takú lesť, nevedel prestať čudovať. Od roku 546 pred~n.~l. vládol Peisistratos pevne až do smrti v roku 527. Bol to však umiernený vládca: zachoval Solónove zákony, poskytoval roľníkom pôžičky, budoval chrámy a vodovody a rozšíril sviatky na počesť Atény a Dionýza. Na Dionýzových slávnostiach sa okolo roku 534 pred~n.~l. po prvý raz hrala tragédia. Aténčania si za jeho vlády zvykli, že o veciach obce sa rozhoduje v meste, nie na šľachtických statkoch.
 
-Jeho synovia moc neudržali: mladšieho Hipparcha zavraždili v roku 514 pred~n.~l. Harmodios a Aristogeitón, ktorým Aténčania neskôr postavili sochy ako tyranobijcom, a staršieho Hippia, odvtedy podozrievavého a krutého, vyhnali v roku 510 pred~n.~l. Sparťania, privolaní Alkmeonovcami. O moc potom zápasili šľachtic Isagoras, ktorému prišiel na pomoc spartský kráľ Kleomenés, a *Kleisthenés* z rodu Alkmeonovcov, ktorý urobil, čo by jeho šľachtickým predchodcom ani nenapadlo -- spojil sa s ľudom. Keď Kleomenés obsadil Akropolu, Aténčania ho po dvoch dňoch obliehania prinútili odísť. V rokoch 508 a 507 pred~n.~l. potom Kleisthenés presadil reformy, ktoré sa považujú za zrod aténskej demokracie.
+Jeho synovia moc neudržali: mladšieho Hipparcha zavraždili v roku 514 pred~n.~l. Harmodios a Aristogeitón, ktorým Aténčania neskôr postavili sochy ako tyranobijcom, a staršieho Hippia, odvtedy podozrievavého a krutého, vyhnali v roku 510 pred~n.~l. Sparťania, privolaní Alkmeonovcami. O moc potom zápasili šľachtic Isagoras, ktorému prišiel na pomoc spartský kráľ Kleomenés, a~*Kleisthenés* z rodu Alkmeonovcov, ktorý urobil, čo by jeho šľachtickým predchodcom ani nenapadlo -- spojil sa s ľudom. Keď Kleomenés obsadil Akropolu, Aténčania ho po dvoch dňoch obliehania prinútili odísť. V rokoch 508 a 507 pred~n.~l. potom Kleisthenés presadil reformy, ktoré sa považujú za zrod aténskej demokracie.
 
 Kleisthenés pochopil, že moc šľachty stojí na miestnej vernosti: ľudia z jednej doliny či pobrežia nasledovali svoje mocné rody. Rozdelil preto celú Attiku na asi stoštyridsať obcí, _dém_, a z nich zložil desať nových fýl, kmeňov. Každá fýla sa skladala z troch častí: jednej z mesta, jednej z pobrežia a jednej z vnútrozemia. V každom kmeni sa tak ocitli ľudia z rôznych koncov krajiny, ktorí spolu slúžili vo vojsku a spolu rozhodovali, a staré šľachtické väzby sa rozpadli. K menu sa odvtedy pridávalo aj meno démy. Podľa Aristotela chcel Kleisthenés, aby sa občania oslovovali podľa démy, a nie podľa otca, a noví občania sa tak nedali rozoznať od starých.
 
@@ -351,7 +353,7 @@ V polovici 5. storočia pred~n.~l. tak aténska demokracia nadobudla svoju klasi
 ) <fig:demokracia>
 
 #ako-to-fungovalo[
-  *Kléróterion a klepsydra.* Porotcov pre ľudové súdy losovali Aténčania vo 4. storočí pred~n.~l. každé ráno súdneho dňa nanovo, aby nikto vopred nevedel, kto bude súdiť ktorú vec, a nedal sa podplatiť. Každý porotca mal bronzovú menovku, _pinakion_, s vlastným menom, menom otca a démy a s písmenom od alfa po kappa, ktoré ho zaraďovalo do jednej z desiatich sekcií. Pri vchode do súdov stáli losovacie stroje, dva pre každú fýlu. Kléróterion bol kamenná doska s piatimi stĺpcami úzkych štrbín (obrázok~@fig:kleroterion). Úradník vyťahoval menovky z premiešanej schránky a vkladal ich do stĺpca príslušnej sekcie, rad za radom zhora nadol. Pozdĺž dosky viedla zvislá bronzová rúrka s lievikom. Archont do nej nasypal biele a čierne guľôčky -- bielych toľko, koľko radov po piatich porotcoch bolo treba -- a potom ich púšťal dolu po jednej. Prvá guľôčka rozhodla o prvom rade menoviek, druhá o druhom a tak ďalej: pri bielej išli súdiť všetci piati z radu, pri čiernej išli domov. Poradie menoviek aj guľôčok určila náhoda a všetko sa odohralo pred očami prítomných, takže podvádzať sa nedalo. Postup podrobne opisuje Aristotelés v _Aténskom zriadení_ (63 -- 66) a úlomky kléróterií sa našli na agore.
+  *Kléróterion a klepsydra.* Porotcov pre ľudové súdy losovali Aténčania vo 4. storočí pred~n.~l. každé ráno súdneho dňa nanovo, aby nikto vopred nevedel, kto bude súdiť ktorú vec, a nedal sa podplatiť. Každý porotca mal bronzovú menovku, _pinakion_, s vlastným menom, menom otca a démy a s písmenom od alfa po kappa, ktoré ho zaraďovalo do jednej z desiatich sekcií. Pri vchode do súdov stáli losovacie stroje, dva pre každú fýlu. Kléróterion bol kamenná doska s piatimi stĺpcami úzkych štrbín (obrázok~@fig:kleroterion). Úradník vyťahoval menovky z premiešanej schránky a vkladal ich do stĺpca príslušnej sekcie, rad za radom zhora nadol. Pozdĺž dosky viedla zvislá bronzová rúrka s lievikom. Archont do nej nasypal biele a čierne guľôčky -- bielych toľko, koľko radov po piatich porotcoch bolo treba -- a potom ich púšťal dolu po jednej. Prvá guľôčka rozhodla o prvom rade menoviek, druhá o druhom a tak ďalej: pri bielej išli súdiť všetci piati z radu, pri čiernej išli domov. Poradie menoviek aj guľôčok určila náhoda a všetko sa odohralo pred očami prítomných, takže podvádzať sa nedalo. Postup podrobne opisuje Aristotelés v~_Aténskom zriadení_ (63 -- 66) a úlomky kléróterií sa našli na agore.
 
   Rovnako starostlivo merali Aténčania pred súdom čas. Rečníci hovorili „na vodu“: pri súde stála hlinená nádoba s otvorom pri dne, _klepsydra_, „zlodejka vody“, ktorú na začiatku reči naplnili, a kým voda vytekala, smel rečník hovoriť. Keď sa čítali zákony alebo výpovede svedkov, úradník otvor zapchal, aby to nešlo na úkor rečníkovho času. Na aténskej agore sa zachovala klepsydra z konca 5. storočia pred~n.~l. s menom fýly Antiochis a značkou ΧΧ, teda dva chús, asi 6,4 litra. Voda z nej vyteká asi šesť minút. Podľa Aristotela dostal žalobca v súkromných sporoch o vyše päťtisíc drachiem na prvú reč desať chús vody, teda asi pol hodiny.
 ]
@@ -362,7 +364,7 @@ V polovici 5. storočia pred~n.~l. tak aténska demokracia nadobudla svoju klasi
 ) <fig:kleroterion>
 
 #pojem-box("demokracia")[
-  Vláda ľudu (z gréckeho _démos_, ľud, a _kratos_, moc). Aténska demokracia bola *priama*: občania o veciach nehlasovali prostredníctvom zvolených zástupcov, ale sami, na zhromaždení. Dnešné demokracie sú väčšinou *zastupiteľské* -- občania si volia poslancov, ktorí potom rozhodujú za nich. Aténčania by ich zrejme považovali skôr za aristokraciu, vládu vyvolených. Priama demokracia však v Aténach fungovala len preto, že o politike rozhodovala menšina obyvateľov: podľa obdobia asi tridsať až šesťdesiattisíc dospelých mužov-občanov z dvoch- až trojstotisíc obyvateľov Attiky. Ženy, cudzinci a otroci politické práva nemali.
+  Vláda ľudu (z gréckeho _démos_, ľud, a~_kratos_, moc). Aténska demokracia bola *priama*: občania o veciach nehlasovali prostredníctvom zvolených zástupcov, ale sami, na zhromaždení. Dnešné demokracie sú väčšinou *zastupiteľské* -- občania si volia poslancov, ktorí potom rozhodujú za nich. Aténčania by ich zrejme považovali skôr za aristokraciu, vládu vyvolených. Priama demokracia však v Aténach fungovala len preto, že o politike rozhodovala menšina obyvateľov: podľa obdobia asi tridsať až šesťdesiattisíc dospelých mužov-občanov z dvoch- až trojstotisíc obyvateľov Attiky. Ženy, cudzinci a otroci politické práva nemali.
 ]
 
 Aténska demokracia mala aj svojich kritikov. Mnohí vzdelaní Aténčania, medzi nimi aj filozof Platón, ju považovali za vládu nevedomého davu, ktorý sa nechá ľahko zviesť schopnými rečníkmi. A demokratické zhromaždenie sa niekedy naozaj rozhodlo unáhlene a kruto. Aténčania však boli presvedčení, že rozhodnutie mnohých obyčajných ľudí je spravidla múdrejšie než rozhodnutie jedného alebo niekoľkých. Ich myšlienka, že o veciach spoločných majú rozhodovať tí, ktorých sa týkajú, sa o dve a pol tisícročia neskôr stala základom moderného sveta.
@@ -496,12 +498,12 @@ Obnovená demokracia sa však bála. V roku 399 pred~n.~l. postavili Aténčania
 ]
 
 #zhrnutie[
-  - Prvé vyspelé civilizácie Egejského mora boli *minojská* na Kréte a *mykénska* na gréckej pevnine. Mykénčania písali lineárnym písmom B, najstaršou podobou gréčtiny. Ich svet zanikol okolo roku 1200 pred~n.~l.
-  - Po temných storočiach vznikli v 8. storočí pred~n.~l. grécka abeceda, Homérove eposy a *polis*, samosprávna obec občanov. Gréci založili kolónie po celom Stredomorí a pri Čiernom mori.
+  - Prvé vyspelé civilizácie Egejského mora boli *minojská* na Kréte a~*mykénska* na gréckej pevnine. Mykénčania písali lineárnym písmom B, najstaršou podobou gréčtiny. Ich svet zanikol okolo roku 1200 pred~n.~l.
+  - Po temných storočiach vznikli v 8. storočí pred~n.~l. grécka abeceda, Homérove eposy a~*polis*, samosprávna obec občanov. Gréci založili kolónie po celom Stredomorí a pri Čiernom mori.
   - Grécke obce poznali rôzne *formy vlády*: monarchiu, aristokraciu, tyraniu, oligarchiu a demokraciu.
   - *Grécke náboženstvo* nemalo posvätnú knihu ani dogmy. Jeho stredobodom boli obete dvanástim olympským bohom, veštiarne ako Delfy a slávnosti, napríklad olympijské hry.
   - *Sparta* bola vojenským štátom so zmiešanou ústavou, ktorý sa opieral o prácu heilótov.
   - *Aténska demokracia* vznikala postupne: Drakón spísal zákony, Solón zrušil otroctvo pre dlhy, Kleisthenés vytvoril Radu päťsto a ostrakizmus, Efialtés a Periklés preniesli moc na zhromaždenie a súdy.
   - *Perzská ríša* Kýra a Dareia bola najväčšou ríšou svojej doby; jej králi uctievali Ahuramazdu, boha *zoroastrizmu*. Gréci odrazili perzské výpravy pri Marathóne (490) a Salamíne (480 pred~n.~l.).
-  - Za Perikla zažili Atény rozkvet, no v *peloponézskej vojne* (431 -- 404 pred~n.~l.) podľahli Sparte. V roku 399 pred~n.~l. odsúdili na smrť Sókrata.
+  - Za Perikla zažili Atény rozkvet, no v~*peloponézskej vojne* (431 -- 404 pred~n.~l.) podľahli Sparte. V roku 399 pred~n.~l. odsúdili na smrť Sókrata.
 ]

@@ -829,7 +829,8 @@
     <path d="M 169.99 385.45 L 169.99 393.26 L 164.95 393.26 L 164.95 401.08 L 159.91 401.08 L 159.91 408.89 L 154.87 408.89 L 154.87 416.7 L 149.83 416.7 L 149.83 424.51 L 144.79 424.51 L 144.79 432.32 L 139.75 432.32 L 139.75 440.14 L 134.71 440.14 L 134.71 447.95 L 129.67 447.95 L 129.67 455.76 L 124.63 455.76" clip-path="url(#pbe9b39a8bf)" style="fill: none; stroke: #3a3530; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="line2d_217">
-    <path d="M 167.72 342.36 L 124.63 425.82" clip-path="url(#pbe9b39a8bf)" style="fill: none; stroke: #3a3530; stroke-width: 0.6; stroke-linecap: square"/>
+    <path d="M 124.6300 425.8200
+L 163.9769 349.6100" clip-path="url(#pbe9b39a8bf)" style="fill: none; stroke: #3a3530; stroke-width: 0.6; stroke-linecap: square"/>
    </g>
    <g id="patch_54">
     <path d="M 215.58 360.5 L 228.96 360.5 L 228.96 329.89 L 215.58 329.89 z" clip-path="url(#pbe9b39a8bf)" style="fill: #c1aa92; stroke: #3a3530; stroke-width: 0.45; stroke-linejoin: miter"/>

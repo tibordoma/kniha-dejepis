@@ -321,13 +321,13 @@ Po hlavnom procese nasledovali v Norimbergu ďalšie súdy s lekármi, priemysel
 ]
 
 #zhrnutie[
-  - Nemecko porazilo *bleskovou vojnou* Poľsko (*1939*) a Francúzsko (*1940*). V *bitke o Britániu* (*1940*) ho zastavilo britské letectvo s pomocou *radaru*.
+  - Nemecko porazilo *bleskovou vojnou* Poľsko (*1939*) a Francúzsko (*1940*). V~*bitke o Britániu* (*1940*) ho zastavilo britské letectvo s pomocou *radaru*.
   - *Slovenský štát* bojoval po boku Nemecka. V roku *1942* deportoval takmer *58~000 Židov*. V protektoráte zaútočili *Gabčík a Kubiš* na *Heydricha* (*1942*).
   - Útok na *Sovietsky zväz* (*1941*) sa zastavil pred Moskvou. Bitka pri *Stalingrade* (*1942 – 1943*) bola bodom obratu vojny.
-  - Nacisti vyvraždili v *holokauste* asi *šesť miliónov Židov*, najviac v *Osvienčime*. Správa *Vrbu a Wetzlera* (*1944*) odhalila svetu jeho fungovanie.
-  - Lúštitelia v *Bletchley Parku* prelomili šifru *Enigmy*, čím pomohli vyhrať vojnu.
+  - Nacisti vyvraždili v~*holokauste* asi *šesť miliónov Židov*, najviac v~*Osvienčime*. Správa *Vrbu a Wetzlera* (*1944*) odhalila svetu jeho fungovanie.
+  - Lúštitelia v~*Bletchley Parku* prelomili šifru *Enigmy*, čím pomohli vyhrať vojnu.
   - Japonsko napadlo *Pearl Harbor* (*1941*) a dobylo *Singapur* (*1942*). Pri *Midway* (*1942*) prišiel obrat.
-  - Spojenci sa vylodili v *Normandii* (*6. 6. 1944*). *Slovenské národné povstanie* (*29. 8. 1944*) a boje na *Dukle* sa skončili porážkou povstalcov, no ukázali odpor proti Hitlerovi.
+  - Spojenci sa vylodili v~*Normandii* (*6. 6. 1944*). *Slovenské národné povstanie* (*29. 8. 1944*) a boje na *Dukle* sa skončili porážkou povstalcov, no ukázali odpor proti Hitlerovi.
   - Nemecko kapitulovalo *8. mája 1945*. Po *atómových bombách na Hirošimu a Nagasaki* sa *2. septembra 1945* vzdalo Japonsko.
   - V októbri *1945* vznikla *Organizácia Spojených národov*. V jej *Bezpečnostnej rade* má päť veľmocí *právo veta*. Na *Norimberskom procese* (*1945 – 1946*) súdili nacistických vodcov aj za *zločiny proti ľudskosti*.
 ]

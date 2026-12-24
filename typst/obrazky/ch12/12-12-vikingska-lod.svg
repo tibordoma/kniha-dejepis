@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="404.64pt" height="145.58pt" viewBox="0 0 404.64 145.58" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="404.64pt" height="145.58pt" viewBox="0 0 404.64 145.58" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -104,7 +103,7 @@
     <path d="M 265.42 90.66 L 267.42 86.66 L 269.42 90.66" style="fill: none; stroke: #2e4a62; stroke-width: 0.7; stroke-linecap: round"/>
     <path d="M 269.42 110.57 L 267.42 114.57 L 265.42 110.57" style="fill: none; stroke: #2e4a62; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
-   <g id="text_1">
+   <g id="text_1" transform="translate(-45.486 0.000)">
     <!-- ponor -->
     <g style="fill: #2e4a62" transform="translate(271.14 98.846) scale(0.06 -0.06)">
      <defs>
@@ -150,7 +149,7 @@
     <path d="M 240.92 24.96 L 244.92 26.96 L 240.92 28.96" style="fill: none; stroke: #8a837a; stroke-width: 0.7; stroke-linecap: round"/>
     <path d="M 59.56 28.96 L 55.56 26.96 L 59.56 24.96" style="fill: none; stroke: #8a837a; stroke-width: 0.7; stroke-linecap: round"/>
    </g>
-   <g id="text_2">
+   <g id="text_2" transform="translate(73.442 0.000)">
     <!-- šírka asi 5 m (loď z Gokstadu) -->
     <g style="fill: #8a837a" transform="translate(63.755156 23.186) scale(0.06 -0.06)">
      <defs>
@@ -430,7 +429,7 @@
      <use xlink:href="#Lato-Regular-151" transform="translate(908.859375 0)"/>
     </g>
    </g>
-   <g id="text_10">
+   <g id="text_10" transform="translate(-3.791 0.000)">
     <!-- štvorcová podložka (zvnútra), -->
     <g style="fill: #3a3530" transform="translate(321.685594 101.773) scale(0.058 -0.058)">
      <defs>

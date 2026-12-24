@@ -95,6 +95,7 @@ Jeho nástupca Hadrián pochopil, že ríša je príliš veľká: Mezopotámiu a
 
 #figure(
   image("../obrazky/ch09/09-05-hadrianov-val.jpg", width: 85%),
+  placement: auto,
   caption: [Hadriánov val v severnom Anglicku, asi poldruha kilometra západne od rímskej pevnosti pri Housesteads. Kamenný múr bol pôvodne vysoký asi päť metrov a spájal pobrežie Severného mora s Írskym morom. Od roku 1987 patrí k svetovému dedičstvu UNESCO, dnes spolu s ďalšími úsekmi hraníc Rímskej ríše. Foto: Steven Fruitsmaak, voľné dielo],
 ) <fig:hadrianov-val>
 
@@ -124,6 +125,7 @@ Betón sa dal liať do drevených foriem a nepotreboval skúsených kamenárov, 
 
 #figure(
   image("../obrazky/ch09/09-06-panteon.jpg", width: 55%),
+  placement: auto,
   caption: [Interiér Panteónu v Ríme s kazetovou kupolou a okulom. Svetelný kruh, ktorý cezeň dopadá, sa počas dňa posúva po stenách ako na slnečných hodinách. Od renesancie je Panteón aj hrobom slávnych osobností, je tu pochovaný napríklad maliar Raffael. Foto: Uhooep, CC~BY-SA~4.0],
 ) <fig:panteon>
 
@@ -228,6 +230,7 @@ Väčšina obyvateľov Pompejí stihla v prvých hodinách, keď padala pemza, u
 
 #figure(
   image("../obrazky/ch09/09-12-pompeje-ulica.jpg", width: 85%),
+  placement: auto,
   caption: [Ulica v Pompejách s Vezuvom v pozadí. Cesta je vydláždená veľkými kameňmi z lávy a po oboch stranách má vyvýšené chodníky. Na niektorých uliciach ležia naprieč cestou aj veľké kamene, po ktorých chodci prechádzali na druhú stranu bez toho, aby si zašpinili nohy. Foto: Simon Burchell, CC~BY-SA~4.0],
 ) <fig:pompeje-ulica>
 
@@ -239,6 +242,7 @@ Pompeje (obrázok~@fig:pompeje-ulica) odhaľujú život obyčajného rímskeho p
 
 #figure(
   image("../obrazky/ch09/09-13-terentius-neo.jpg", width: 60%),
+  placement: auto,
   caption: [Portrét manželov z Pompejí, zrejme pekára Terentia Nea a jeho ženy (1. storočie n.~l.). Muž drží zvitok, žena voskovú tabuľku a rydlo -- obaja sa dali zobraziť ako ľudia, ktorí vedia čítať a písať. Národné archeologické múzeum, Neapol. Foto: Jebulon, CC0],
 ) <fig:terentius>
 
@@ -246,7 +250,7 @@ Pompeje (obrázok~@fig:pompeje-ulica) odhaľujú život obyčajného rímskeho p
 
 Najtrvalejším dedičstvom Ríma nie sú stavby, ale právo. Rimania ako prví vytvorili právo ako samostatnú vedu s vlastnými odborníkmi, pojmami a logikou. Právnici, ktorí neboli sudcami ani úradníkmi, dávali na požiadanie posudky, ako treba zákon vyložiť, a ich rozhodnutia sa zbierali a komentovali. Najslávnejší z nich, Gaius, Papinianus, Paulus a Ulpianus, žili v 2. a 3. storočí. Rozlišovali právo, ktoré platilo len pre rímskych občanov, a právo národov, _ius gentium_, ktoré malo platiť medzi všetkými ľuďmi. Formulovali zásady, ktoré platia v súdnych sieňach aj dnes: že dôkazné bremeno leží na tom, kto niečo tvrdí, nie na tom, kto to popiera, že nikoho nemožno trestať za samotné myšlienky, alebo že nikto nemôže na iného preniesť viac práv, než má sám. Ulpianus definoval spravodlivosť ako „stálu a trvalú vôľu dať každému, čo mu patrí“. V 6. storočí dal byzantský cisár Justinián diela rímskych právnikov zhrnúť do veľkej zbierky, ktorej štúdium stálo v stredoveku pri zrode univerzity v Bologni a ktorá je základom občianskeho práva vo väčšine Európy vrátane Slovenska. Študenti práva sa rímske právo učia dodnes.
 
-Druhým veľkým dedičstvom bola latinčina. Na západe ríše ju prijali obyvatelia Hispánie, Galie, Itálie aj Dácie za svoju a postupne zabudli na svoje pôvodné jazyky, na východe však zostala jazykom vzdelancov a obchodu gréčtina. Ľudia však nehovorili takou latinčinou, akou písal Cicero. Jeden učiteľ z neskorej antiky zostavil zoznam chýb, ktorým sa mali žiaci vyhýbať, takzvaný Probov dodatok: má sa hovoriť _speculum_, nie _speclum_, _auris_, nie _oricla_, _calida_, nie _calda_, _vetulus_, nie _veclus_. Práve tieto „chybné“ podoby z ľudovej reči sa stali základom románskych jazykov: z _oricla_ je francúzske _oreille_ a talianske _orecchio_, ucho, z _veclus_ talianske _vecchio_, starý. Z latinčiny vzišli taliančina, francúzština, španielčina, portugalčina aj rumunčina. Latinské slová sa dostali aj do slovenčiny, často cez nemčinu alebo cirkev -- napríklad _kostol_ z _castellum_, pevnôstka, alebo mená mesiacov. Júl nesie meno Iulia Caesara a august meno cisára Augusta. Senát mesiac sextilis premenoval na jeho počesť preto, že práve v ňom Augustus dosiahol svoje najväčšie víťazstvá vrátane dobytia Egypta.
+Druhým veľkým dedičstvom bola latinčina. Na západe ríše ju prijali obyvatelia Hispánie, Galie, Itálie aj Dácie za svoju a postupne zabudli na svoje pôvodné jazyky, na východe však zostala jazykom vzdelancov a obchodu gréčtina. Ľudia však nehovorili takou latinčinou, akou písal Cicero. Jeden učiteľ z neskorej antiky zostavil zoznam chýb, ktorým sa mali žiaci vyhýbať, takzvaný Probov dodatok: má sa hovoriť _speculum_, nie _speclum_, _auris_, nie _oricla_, _calida_, nie _calda_, _vetulus_, nie _veclus_. Práve tieto „chybné“ podoby z ľudovej reči sa stali základom románskych jazykov: z~_oricla_ je francúzske _oreille_ a talianske _orecchio_, ucho, z~_veclus_ talianske _vecchio_, starý. Z latinčiny vzišli taliančina, francúzština, španielčina, portugalčina aj rumunčina. Latinské slová sa dostali aj do slovenčiny, často cez nemčinu alebo cirkev -- napríklad _kostol_ z~_castellum_, pevnôstka, alebo mená mesiacov. Júl nesie meno Iulia Caesara a august meno cisára Augusta. Senát mesiac sextilis premenoval na jeho počesť preto, že práve v ňom Augustus dosiahol svoje najväčšie víťazstvá vrátane dobytia Egypta.
 
 == Rimania na Dunaji: limes, Kvádi a Laugaricio
 
@@ -351,6 +355,7 @@ Celoríšske prenasledovania prišli až v 3. storočí, keď sa ríša zmietala
 
 #figure(
   image("../obrazky/ch09/09-18-katakomby.jpg", width: 55%),
+  placement: auto,
   caption: [Dobrý pastier, maľba z rímskej katakomby z 3. storočia. Ježiša zobrazovali prví kresťania ako mladého pastiera bez brady podľa vzoru antických sôch. Fotografia z publikácie Josepha Wilperta (1903), voľné dielo],
 ) <fig:katakomby>
 
@@ -396,6 +401,7 @@ V 70. rokoch 4. storočia sa z Ázie vyrútil národ jazdcov, ktorý Rimania dov
 
 #figure(
   image("../obrazky/ch09/09-21-goti-dunaj.jpg", width: 100%),
+  placement: auto,
   caption: [Takto mohol vyzerať prechod Gótov cez Dunaj v roku 376. Rímski vojaci a úradníci dozerajú na tisíce utečencov, ktorí sa na člnoch a pltiach prepravujú na rímsky breh (vytvorené pomocou AI)],
 ) <fig:goti>
 
@@ -479,9 +485,9 @@ Východorímska ríša pretrvala. S hlavným mestom Konštantínopolom, gréckym
 #zhrnutie[
   - *Augustus* vybudoval principát: profesionálne vojsko, provincie, dane a dve storočia mieru, *Pax Romana*. Po porážke v Teutoburskom lese (9 n.~l.) sa hranicou ríše stal *Rýn a Dunaj*.
   - Po Iuliovcoch-Claudiovcoch a Flaviovcoch vládli *adoptívni cisári*. Za *Traiána* dosiahla ríša najväčší rozsah (117), *Hadrián* sa sústredil na obranu hraníc. V roku 212 dostali takmer všetci slobodní obyvatelia rímske občianstvo.
-  - Rimania boli vynikajúci *stavitelia*. Ovládali oblúk, klenbu a betón s pucolánom, stavali cesty, mosty, akvadukty, kúpele a stavby ako *Panteón* a *Koloseum*.
-  - Život v ríši ukazujú *Pompeje*, zasypané Vezuvom v roku 79. Trvalým dedičstvom Ríma je *rímske právo* a *latinčina*, z ktorej vznikli románske jazyky.
-  - Na *Dunaji* stál limes s tábormi *Carnuntum*, *Gerulata* a *Kelemantia*. Za riekou žili *Kvádi*. Počas *markomanských vojen* písal Marcus Aurelius časť svojich zápiskov pri Hrone a v roku 179 vznikol nápis v *Trenčíne* (Laugaricio).
-  - *Kresťanstvo* vzniklo v Judei z učenia *Ježiša z Nazareta*, ukrižovaného okolo roku 30. Šírilo ho najmä *Pavol z Tarzu*. Po prenasledovaniach ho *Konštantín* zrovnoprávnil (*313*) a *Theodosius* urobil štátnym náboženstvom (380).
-  - V *kríze 3. storočia* sa ríša takmer rozpadla. *Dioklecián* zaviedol tetrarchiu, *Konštantín* založil *Konštantínopol* (330). V roku *395* sa ríša natrvalo rozdelila. Góti a Vandali vyplienili Rím v rokoch 410 a 455 a v roku *476* zosadil Odoaker posledného západného cisára. Východná ríša pretrvala do roku 1453.
+  - Rimania boli vynikajúci *stavitelia*. Ovládali oblúk, klenbu a betón s pucolánom, stavali cesty, mosty, akvadukty, kúpele a stavby ako *Panteón* a~*Koloseum*.
+  - Život v ríši ukazujú *Pompeje*, zasypané Vezuvom v roku 79. Trvalým dedičstvom Ríma je *rímske právo* a~*latinčina*, z ktorej vznikli románske jazyky.
+  - Na *Dunaji* stál limes s tábormi *Carnuntum*, *Gerulata* a~*Kelemantia*. Za riekou žili *Kvádi*. Počas *markomanských vojen* písal Marcus Aurelius časť svojich zápiskov pri Hrone a v roku 179 vznikol nápis v~*Trenčíne* (Laugaricio).
+  - *Kresťanstvo* vzniklo v Judei z učenia *Ježiša z Nazareta*, ukrižovaného okolo roku 30. Šírilo ho najmä *Pavol z Tarzu*. Po prenasledovaniach ho *Konštantín* zrovnoprávnil (*313*) a~*Theodosius* urobil štátnym náboženstvom (380).
+  - V~*kríze 3. storočia* sa ríša takmer rozpadla. *Dioklecián* zaviedol tetrarchiu, *Konštantín* založil *Konštantínopol* (330). V roku *395* sa ríša natrvalo rozdelila. Góti a Vandali vyplienili Rím v rokoch 410 a 455 a v roku *476* zosadil Odoaker posledného západného cisára. Východná ríša pretrvala do roku 1453.
 ]

@@ -131,6 +131,7 @@ Posledný veľký dobyvateľ v mongolskej tradícii pochádzal z poturčeného m
 
 #figure(
   image("../obrazky/ch16/16-06-gur-e-amir.jpg", width: 50%),
+  placement: auto,
   caption: [Minaret pri Gur-e Amire v Samarkande, hrobke Timura a jeho potomkov vrátane Ulugbeka (1403 -- 1404). Priečelie pokrývajú glazované kachličky s ornamentmi a arabskými nápismi, dolu je z modrých a zelených tehál vyskladané slovo Alah. Samotná hrobka s rebrovanou tyrkysovou kupolou sa stala vzorom pre mughalské hrobky v Indii vrátane Tádž Mahalu. Foto: Petar Milošević, CC~BY-SA~4.0],
 ) <fig:gur-e-amir>
 
@@ -208,10 +209,10 @@ Mor zmenil aj myslenie a umenie. Na stenách kostolov sa objavili výjavy tanca 
 ]
 
 #zhrnutie[
-  - *Čingischán* zjednotil v roku *1206* mongolské kmene a vytvoril vojsko jazdcov s *reflexnými lukmi*, organizované v desiatkovej sústave.
+  - *Čingischán* zjednotil v roku *1206* mongolské kmene a vytvoril vojsko jazdcov s~*reflexnými lukmi*, organizované v desiatkovej sústave.
   - Mongoli dobyli severnú Čínu, Strednú Áziu, Perziu a Rus. V roku *1241* porazili Poliakov pri Lehnici a Uhrov pri *Muhi* a vyplienili Uhorsko. V roku *1258* zničili Bagdad, v roku *1260* ich zastavili mamlúci pri *Ajn Džálúte*.
   - Najväčšia ríša v dejinách sa rozpadla na štyri chanáty. *Kublaj* založil v Číne dynastiu *Jüan*, ktorú v roku *1368* vystriedala dynastia *Ming*.
-  - *Pax Mongolica* oživila *Hodvábnu cestu*. Po nej cestovali *Rubruk*, *Marco Polo*, *Rabban Sauma* a *Ibn Battúta*. Ríšu spájala poštová sieť *jam*.
-  - *Timur* (1336 – 1405) vybudoval poslednú veľkú ríšu stepného typu so sídlom v *Samarkande*.
+  - *Pax Mongolica* oživila *Hodvábnu cestu*. Po nej cestovali *Rubruk*, *Marco Polo*, *Rabban Sauma* a~*Ibn Battúta*. Ríšu spájala poštová sieť *jam*.
+  - *Timur* (1336 – 1405) vybudoval poslednú veľkú ríšu stepného typu so sídlom v~*Samarkande*.
   - *Čierna smrť* (1347 – 1351), dýmejový a pľúcny mor spôsobený baktériou *Yersinia pestis*, zabila tretinu až polovicu Európanov. Vyvolala pogromy, roľnícke povstania a zánik nevoľníctva na západe. Proti nej vznikla *karanténa* (Dubrovník 1377).
 ]

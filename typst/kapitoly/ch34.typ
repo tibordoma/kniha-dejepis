@@ -244,12 +244,12 @@ Cisár Karol~I., ktorý nastúpil po smrti Františka Jozefa v roku 1916, sa 11.
 ]
 
 #zhrnutie[
-  - V *Sarajeve* zastrelil *28. júna 1914* *Gavrilo Princip* následníka trónu *Františka Ferdinanda*. Rakúsko-Uhorsko vyhlásilo vojnu Srbsku a spojenecké bloky, *Dohoda* (Francúzsko, Rusko, Británia) a *ústredné mocnosti* (Nemecko, Rakúsko-Uhorsko, neskôr Osmanská ríša a Bulharsko), vtiahli do vojny celú Európu.
+  - V~*Sarajeve* zastrelil *28. júna 1914* *Gavrilo Princip* následníka trónu *Františka Ferdinanda*. Rakúsko-Uhorsko vyhlásilo vojnu Srbsku a spojenecké bloky, *Dohoda* (Francúzsko, Rusko, Británia) a~*ústredné mocnosti* (Nemecko, Rakúsko-Uhorsko, neskôr Osmanská ríša a Bulharsko), vtiahli do vojny celú Európu.
   - Na *západnom fronte* sa po bitke na *Marne* (*1914*) armády zakopali. V bitkách pri *Verdune* a na *Somme* (*1916*) padli státisíce vojakov.
-  - Vojna priniesla *jedovaté plyny* (*Ypres 1915*), *tanky* (*1916*), stíhacie lietadlá a *ponorky*. Potopenie *Lusitanie* a neobmedzená ponorková vojna priviedli do vojny *Spojené štáty* (*1917*).
-  - Na východe zvíťazili Nemci pri *Tannenbergu* (*1914*), no *Brusilovova ofenzíva* (*1916*) zlomila rakúsko-uhorskú armádu. Z územia Slovenska narukovalo okolo štyristotisíc mužov. V zime *1914 – 1915* sa bojovalo v *Karpatoch* na severovýchode Slovenska, Slováci bojovali aj na *Soči*.
-  - Na *Blízkom východe* sa spojenci neúspešne vylodili na *Gallipoli*, Arabi s *Lawrencom* povstali proti Osmanom a Británia s Francúzskom si Blízky východ rozdelili dohodou *Sykes – Picot*. Osmanská vláda spáchala *genocídu Arménov*.
-  - V zázemí vládol hlad, ženy nahradili mužov v továrňach a *španielska chrípka* zabila desiatky miliónov ľudí.
-  - *Masaryk*, *Beneš* a *Štefánik* viedli *zahraničný odboj*, *československé légie* bojovali pri *Zborove* a prešli Sibír. *Pittsburská dohoda* (*1918*) sľúbila Slovensku samosprávu.
+  - Vojna priniesla *jedovaté plyny* (*Ypres 1915*), *tanky* (*1916*), stíhacie lietadlá a~*ponorky*. Potopenie *Lusitanie* a neobmedzená ponorková vojna priviedli do vojny *Spojené štáty* (*1917*).
+  - Na východe zvíťazili Nemci pri *Tannenbergu* (*1914*), no *Brusilovova ofenzíva* (*1916*) zlomila rakúsko-uhorskú armádu. Z územia Slovenska narukovalo okolo štyristotisíc mužov. V zime *1914 – 1915* sa bojovalo v~*Karpatoch* na severovýchode Slovenska, Slováci bojovali aj na *Soči*.
+  - Na *Blízkom východe* sa spojenci neúspešne vylodili na *Gallipoli*, Arabi s~*Lawrencom* povstali proti Osmanom a Británia s Francúzskom si Blízky východ rozdelili dohodou *Sykes – Picot*. Osmanská vláda spáchala *genocídu Arménov*.
+  - V zázemí vládol hlad, ženy nahradili mužov v továrňach a~*španielska chrípka* zabila desiatky miliónov ľudí.
+  - *Masaryk*, *Beneš* a~*Štefánik* viedli *zahraničný odboj*, *československé légie* bojovali pri *Zborove* a prešli Sibír. *Pittsburská dohoda* (*1918*) sľúbila Slovensku samosprávu.
   - *Československý štát* vznikol *28. októbra 1918*, *30. októbra* sa k nemu *Martinskou deklaráciou* prihlásili Slováci. Prímerím *11. novembra 1918* sa vojna skončila a Rakúsko-Uhorsko zaniklo.
 ]

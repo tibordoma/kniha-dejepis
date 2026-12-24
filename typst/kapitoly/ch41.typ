@@ -159,11 +159,11 @@ Na Námestí SNP v Bratislave, kde ešte pred tromi rokmi cinkali kľúče, sa v
 ]
 
 #zhrnutie[
-  - *Gorbačov* (od *1985*) chcel komunizmus reformovať *perestrojkou* a *glasnosťou*. Havária v *Černobyle* (*1986*) ukázala, ako systém klame vlastných ľudí.
+  - *Gorbačov* (od *1985*) chcel komunizmus reformovať *perestrojkou* a~*glasnosťou*. Havária v~*Černobyle* (*1986*) ukázala, ako systém klame vlastných ľudí.
   - Na Slovensku sa odpor sústredil okolo *tajnej cirkvi*. *Sviečková manifestácia* (*25. 3. 1988*) bola prvou veľkou demonštráciou proti režimu od roku 1969.
-  - V roku *1989* padli komunistické režimy v *Poľsku*, *Maďarsku*, *NDR* (pád *Berlínskeho múru* 9. 11.), *Bulharsku* a krvavo v *Rumunsku*.
-  - *Nežná revolúcia* sa začala *16. a 17. novembra 1989*. Vznikli *Verejnosť proti násiliu* a *Občianske fórum*. Prezidentom sa stal *Václav Havel*.
-  - Po revolúcii prišli *pomlčková vojna*, prvé slobodné voľby (*1990*), *ekonomická reforma*, ktorá na Slovensko doľahla tvrdšie, a *kupónová privatizácia*.
-  - Po voľbách v roku *1992* sa *Mečiar* a *Klaus* dohodli na *rozdelení*. SNR prijala *Deklaráciu o zvrchovanosti* (*17. 7. 1992*) a *Ústavu SR* (*1. 9. 1992*).
+  - V roku *1989* padli komunistické režimy v~*Poľsku*, *Maďarsku*, *NDR* (pád *Berlínskeho múru* 9. 11.), *Bulharsku* a krvavo v~*Rumunsku*.
+  - *Nežná revolúcia* sa začala *16. a 17. novembra 1989*. Vznikli *Verejnosť proti násiliu* a~*Občianske fórum*. Prezidentom sa stal *Václav Havel*.
+  - Po revolúcii prišli *pomlčková vojna*, prvé slobodné voľby (*1990*), *ekonomická reforma*, ktorá na Slovensko doľahla tvrdšie, a~*kupónová privatizácia*.
+  - Po voľbách v roku *1992* sa *Mečiar* a~*Klaus* dohodli na *rozdelení*. SNR prijala *Deklaráciu o zvrchovanosti* (*17. 7. 1992*) a~*Ústavu SR* (*1. 9. 1992*).
   - *1. januára 1993* vznikla samostatná *Slovenská republika*.
 ]

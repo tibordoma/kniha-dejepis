@@ -938,10 +938,12 @@
     <path d="M 271.6 99.23 L 245.74 131.89" clip-path="url(#p21e0cb6e82)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_70">
-    <path d="M 382.62 101.39 L 394.98 111.02" clip-path="url(#p21e0cb6e82)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 382.6200 101.3900
+L 390.2000 107.2958" clip-path="url(#p21e0cb6e82)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_71">
-    <path d="M 429.11 110 L 416.75 111.02" clip-path="url(#p21e0cb6e82)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 429.1100 110.0000
+L 421.3000 110.6445" clip-path="url(#p21e0cb6e82)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="text_5">
     <!-- Remeselná výroba -->

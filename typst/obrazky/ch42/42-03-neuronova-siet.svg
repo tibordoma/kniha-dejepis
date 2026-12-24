@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.92pt" height="731.8944pt" viewBox="0 0 457.92 731.8944" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="457.92pt" height="731.8944pt" viewBox="0 0 457.92 731.8944" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1968,7 +1967,7 @@
      <use xlink:href="#Lato-Bold-8b" transform="translate(320.65625 0)"/>
     </g>
    </g>
-   <g id="text_54">
+   <g id="text_54" transform="translate(0.000 -4.000)">
     <!-- Umelý neurón je len veľmi zjednodušený -->
     <g style="fill: #8a837a" transform="translate(285.2064 199.7809) scale(0.064 -0.064)">
      <defs>

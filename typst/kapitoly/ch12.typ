@@ -115,7 +115,7 @@ Karol vedel, že na správu ríše a cirkvi potrebuje vzdelaných ľudí, a týc
 ) <fig:skriptorium>
 
 #ako-to-fungovalo[
-  *Karolínska minuskula, písmo, ktoré čítate.* Rimania písali na pomníky a slávnostné knihy veľkými písmenami, kapitálou, ktorá sa zmestila medzi dve pomyselné linky, a slová nerozdeľovali medzerami. Na bežné písanie používali rýchle kurzívne písmo, ktoré sa v nasledujúcich storočiach rozpadlo na miestne písma plné spojení a skratiek, ktoré vedel čítať len skúsený pisár. Okolo roku 780 sa v kláštoroch v Corbie a neskôr v Tours, kde pôsobil Alkuin, ustálilo nové písmo. Písmená boli malé, okrúhle, jasne oddelené a každé malo len jeden tvar. Niektoré mali dlhé ťahy, ktoré vybiehali nad ostatné písmená, ako _b_, _d_, _h_, _l_, alebo pod ne, ako _p_ a _q_. Písmo sa tak pohybovalo v štyroch linkách a oko ho číta podľa siluety slov, nielen podľa jednotlivých písmen. Pisári oddeľovali slová medzerami, čo predtým zaviedli írski mnísi, a začiatok vety alebo kapitoly označovali veľkým písmenom zo starej kapitály (obrázok~@fig:minuskula).
+  *Karolínska minuskula, písmo, ktoré čítate.* Rimania písali na pomníky a slávnostné knihy veľkými písmenami, kapitálou, ktorá sa zmestila medzi dve pomyselné linky, a slová nerozdeľovali medzerami. Na bežné písanie používali rýchle kurzívne písmo, ktoré sa v nasledujúcich storočiach rozpadlo na miestne písma plné spojení a skratiek, ktoré vedel čítať len skúsený pisár. Okolo roku 780 sa v kláštoroch v Corbie a neskôr v Tours, kde pôsobil Alkuin, ustálilo nové písmo. Písmená boli malé, okrúhle, jasne oddelené a každé malo len jeden tvar. Niektoré mali dlhé ťahy, ktoré vybiehali nad ostatné písmená, ako _b_, _d_, _h_, _l_, alebo pod ne, ako _p_ a~_q_. Písmo sa tak pohybovalo v štyroch linkách a oko ho číta podľa siluety slov, nielen podľa jednotlivých písmen. Pisári oddeľovali slová medzerami, čo predtým zaviedli írski mnísi, a začiatok vety alebo kapitoly označovali veľkým písmenom zo starej kapitály (obrázok~@fig:minuskula).
 
   Karolínska minuskula sa rozšírila po celej západnej Európe. V 12. storočí ju nahradilo hranaté gotické písmo, no okolo roku 1400 talianski humanisti, ktorí hľadali v kláštorných knižniciach diela antických autorov, našli staré karolínske rukopisy. Pokladali ich za rímske, a tak ich písmo napodobňovali ako „staroveké písmo“, _littera antiqua_. Z neho odvodili prví tlačiari v Benátkach okolo roku 1470 tvary písmen, ktoré sa dodnes nazývajú antikva. Malé písmená v tejto knihe, v novinách aj na obrazovke telefónu sú teda potomkami písma pisárov Karola Veľkého.
 ]
@@ -130,11 +130,12 @@ Karol zaviedol aj nový poriadok v peniazoch. Rímske zlaté mince na Západe po
 #ako-to-fungovalo[
   *Libra, solidus a denár.* Okolo roku 793 nariadil Karol raziť nový, ťažší denár s hmotnosťou asi jeden a sedem desatín gramu. Z jednej libry striebra, ktorá vážila asi štyristo gramov, sa malo vyraziť presne dvesto štyridsať denárov. Dvanásť denárov tvorilo jeden solidus a dvadsať solidov jednu libru. Solidus ani libra sa však ako mince nerazili. Boli to len počtové jednotky, v ktorých sa vyjadrovali väčšie sumy a ceny. Pomer 1 : 20 : 240 bol praktický, lebo 240 sa dá deliť dvoma, troma, štyrmi, piatimi, šiestimi, ôsmimi, desiatimi aj dvanástimi bez zvyšku.
 
-  Mince sa razili ručne. Mincier položil kruhovú striebornú doštičku, strižok, na spodné razidlo upevnené v kovadline, priložil naň horné razidlo a udrel kladivom. Jedným úderom vznikol obraz na oboch stranách mince. Skúsený mincier vyrazil za deň tisíce mincí. Karolov systém prežil jeho ríšu o tisíc rokov. Vo Francúzsku sa platilo livrami, sous a deniermi až do zavedenia frankov v roku 1795 a v Británii librami, šilingami a pencami až do 15. februára 1971. Ešte vtedy sa označovali skratkami £, s a d podľa latinských slov _libra_, _solidus_ a _denarius_. Aj prvá uhorská minca, ktorú dal raziť svätý Štefan okolo roku 1000, bola strieborným denárom podľa karolínskeho vzoru.
+  Mince sa razili ručne. Mincier položil kruhovú striebornú doštičku, strižok, na spodné razidlo upevnené v kovadline, priložil naň horné razidlo a udrel kladivom. Jedným úderom vznikol obraz na oboch stranách mince. Skúsený mincier vyrazil za deň tisíce mincí. Karolov systém prežil jeho ríšu o tisíc rokov. Vo Francúzsku sa platilo livrami, sous a deniermi až do zavedenia frankov v roku 1795 a v Británii librami, šilingami a pencami až do 15. februára 1971. Ešte vtedy sa označovali skratkami £, s a d podľa latinských slov _libra_, _solidus_ a~_denarius_. Aj prvá uhorská minca, ktorú dal raziť svätý Štefan okolo roku 1000, bola strieborným denárom podľa karolínskeho vzoru.
 ]
 
 #figure(
   image("../obrazky/ch12/12-09-denar.jpg", width: 55%),
+  placement: auto,
   caption: [Strieborný denár Karola Veľkého z posledných rokov jeho vlády. Na líci je cisár s vavrínovým vencom v rímskom štýle a nápis KAROLVS IMP AVG, „Karol, cisár augustus“, na rube chrám s krížom a nápis XPICTIANA RELIGIO, „kresťanské náboženstvo“. Münzkabinett, Štátne múzeá v Berlíne, foto: Lübke a Wiedemann, CC~BY-SA~4.0],
 ) <fig:denar-karol>
 
@@ -162,6 +163,7 @@ Na územie Slovenska prišli prví Slovania zrejme v prvej polovici 6. storočia
 
 #figure(
   image("../obrazky/ch12/12-10-slovanska-osada.jpg", width: 100%),
+  placement: auto,
   caption: [Takto mohla vyzerať slovanská osada na území Slovenska v 6. a 7. storočí, s malými obydliami, ktorých strechy siahali takmer po zem, a s pecou vo vnútri (vytvorené pomocou AI)],
 ) <fig:slovanska-osada>
 

@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.92pt" height="206.928pt" viewBox="0 0 457.92 206.928" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="457.92pt" height="206.928pt" viewBox="0 0 457.92 206.928" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -42,7 +41,16 @@
    <g id="patch_3">
     <path d="M 79.57 39.96 L 92.88 30.59 L 106.19 39.96 z" clip-path="url(#pb06fc21c5c)" style="fill: #b9a67e; stroke: #3a3530; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
-   <g id="text_1">
+   <g id="obrys_popisov"><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1876; stroke-linejoin: round" transform="translate(118.624805 42.83791) scale(0.071 -0.071)">
+     <use xlink:href="#Lato-Regular-3"/>
+    </g>
+   </g><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1876; stroke-linejoin: round" transform="translate(132.901538 52.154345) scale(0.071 -0.071)">
+     <use xlink:href="#Lato-Regular-6"/>
+    </g>
+   </g><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1876; stroke-linejoin: round" transform="translate(151.313526 78.979645) scale(0.071 -0.071)">
+     <use xlink:href="#Lato-Regular-7"/>
+    </g>
+   </g></g><g id="text_1">
     <!-- A -->
     <g style="fill: #3a3530" transform="translate(118.624805 42.83791) scale(0.071 -0.071)">
      <defs>

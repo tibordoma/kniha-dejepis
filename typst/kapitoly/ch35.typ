@@ -257,12 +257,12 @@ Svet dvadsiatych rokov veril, že hrozná vojna sa už nikdy nezopakuje. Desiatk
 ]
 
 #zhrnutie[
-  - V *Rusku* zvrhla *februárová revolúcia* (*1917*) cára a *Leninovi boľševici* sa v *novembri 1917* chopili moci. V *občianskej vojne* (*1918 – 1922*) zvíťazila Červená armáda. Vznikol *ZSSR* (*1922*), prvý komunistický štát.
+  - V~*Rusku* zvrhla *februárová revolúcia* (*1917*) cára a~*Leninovi boľševici* sa v~*novembri 1917* chopili moci. V~*občianskej vojne* (*1918 – 1922*) zvíťazila Červená armáda. Vznikol *ZSSR* (*1922*), prvý komunistický štát.
   - *Parížska mierová konferencia* (*1919*) zmenila mapu Európy. *Versaillská zmluva* uvalila na Nemecko reparácie, *Trianonská zmluva* (*1920*) potvrdila nové hranice Maďarska. Vznikla *Spoločnosť národov*.
-  - *Československo* (*28. 10. 1918*) bojovalo o Slovensko s *Maďarskou republikou rád* (*1919*). *Bratislava* sa stala hlavným mestom Slovenska. Pri havárii lietadla zahynul *Štefánik* (*4. 5. 1919*). Prezidentom bol *Masaryk*.
-  - *Prvá republika* bola demokraciou s novými slovenskými školami, univerzitou a divadlom, no s veľkým sporom o *autonómiu Slovenska* (*Hlinka*) a čechoslovakizmus.
-  - *Tomáš Baťa* vybudoval v Zlíne svetový obuvnícky podnik s *pásovou výrobou* a *samosprávou dielní*. Na Slovensku vznikli baťovské mestá *Svit* a *Baťovany* (Partizánske).
+  - *Československo* (*28. 10. 1918*) bojovalo o Slovensko s~*Maďarskou republikou rád* (*1919*). *Bratislava* sa stala hlavným mestom Slovenska. Pri havárii lietadla zahynul *Štefánik* (*4. 5. 1919*). Prezidentom bol *Masaryk*.
+  - *Prvá republika* bola demokraciou s novými slovenskými školami, univerzitou a divadlom, no s veľkým sporom o~*autonómiu Slovenska* (*Hlinka*) a čechoslovakizmus.
+  - *Tomáš Baťa* vybudoval v Zlíne svetový obuvnícky podnik s~*pásovou výrobou* a~*samosprávou dielní*. Na Slovensku vznikli baťovské mestá *Svit* a~*Baťovany* (Partizánske).
   - *Nemecko* postihla *hyperinflácia* (*1923*), keď dolár stál 4,2 bilióna mariek. *Hitler* sa neúspešne pokúsil o puč.
   - *Atatürk* vyhlásil *Tureckú republiku* (*1923*) a radikálne ju modernizoval: zrušil kalifát, zaviedol *latinku* a ženám dal volebné právo.
-  - *Búrlivé dvadsiate roky* priniesli *rádio*, jazz, prohibíciu, zvukový film a *Lindberghov* let cez Atlantik. Skončili sa *krachom na newyorskej burze* (*1929*).
+  - *Búrlivé dvadsiate roky* priniesli *rádio*, jazz, prohibíciu, zvukový film a~*Lindberghov* let cez Atlantik. Skončili sa *krachom na newyorskej burze* (*1929*).
 ]

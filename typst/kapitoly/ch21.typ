@@ -234,12 +234,12 @@ Rákociho povstanie a Jánošíkova poprava uzatvárajú obdobie tureckých voje
 ]
 
 #zhrnutie[
-  - Po porážke pri *Moháči* (*1526*) sa Uhorsko rozdelilo na *Kráľovské Uhorsko* pod *Habsburgovcami*, osmanské územie s *Budínom* (od *1541*) a *Sedmohradské kniežatstvo*.
-  - *Bratislava* sa v roku *1536* stala hlavným mestom Uhorska a v rokoch *1563 – 1830* v nej korunovali uhorských kráľov. Ostrihomský arcibiskup sídlil v *Trnave*.
-  - Južné Slovensko bolo pohraničím. Osmani dobyli *Fiľakovo* (*1554*) a *Nové Zámky* (*1663*), dediny platili *dvojité dane*. Pri obrane *Sigetu* (*1566*) padol *Mikuláš Zrínsky* a pod hradbami zomrel sultán *Sulejman~I.* Proti delám sa stavali *bastiónové pevnosti* (Komárno, Nové Zámky).
-  - Uhorská šľachta sa v *stavovských povstaniach* (*Bocskay*, *Bethlen*, *Thököly*, *Rákoci*) bránila proti Habsburgovcom a za slobodu vyznania. Povstalci sa nazývali *kuruci*, ich protivníci *labanci*. Evanjelických kazateľov odsúdených v Bratislave (*1674*) predali na galeje, v roku *1676* ich oslobodil holandský admirál *de Ruyter*.
-  - V *Banskej Štiavnici* sa v roku *1627* použil *strelný prach* v baníctve. Je to prvé doložené použitie na svete.
+  - Po porážke pri *Moháči* (*1526*) sa Uhorsko rozdelilo na *Kráľovské Uhorsko* pod *Habsburgovcami*, osmanské územie s~*Budínom* (od *1541*) a~*Sedmohradské kniežatstvo*.
+  - *Bratislava* sa v roku *1536* stala hlavným mestom Uhorska a v rokoch *1563 – 1830* v nej korunovali uhorských kráľov. Ostrihomský arcibiskup sídlil v~*Trnave*.
+  - Južné Slovensko bolo pohraničím. Osmani dobyli *Fiľakovo* (*1554*) a~*Nové Zámky* (*1663*), dediny platili *dvojité dane*. Pri obrane *Sigetu* (*1566*) padol *Mikuláš Zrínsky* a pod hradbami zomrel sultán *Sulejman~I.* Proti delám sa stavali *bastiónové pevnosti* (Komárno, Nové Zámky).
+  - Uhorská šľachta sa v~*stavovských povstaniach* (*Bocskay*, *Bethlen*, *Thököly*, *Rákoci*) bránila proti Habsburgovcom a za slobodu vyznania. Povstalci sa nazývali *kuruci*, ich protivníci *labanci*. Evanjelických kazateľov odsúdených v Bratislave (*1674*) predali na galeje, v roku *1676* ich oslobodil holandský admirál *de Ruyter*.
+  - V~*Banskej Štiavnici* sa v roku *1627* použil *strelný prach* v baníctve. Je to prvé doložené použitie na svete.
   - *Peter Pázmaň* založil v roku *1635* *Trnavskú univerzitu*, *Komenský* napísal *Orbis pictus* (*1658*). *Juraj Tranovský* vydal v Levoči spevník *Cithara sanctorum* (*1636*).
   - Po porážke Osmanov pri *Viedni* (*1683*) bolo Uhorsko oslobodené (*Budín 1686*, *Karlovický mier 1699*). Povstanie *Františka II. Rákociho* sa skončilo *Satmárskym mierom* (*1711*).
-  - *Juraj Jánošík* z *Terchovej*, bývalý kuruc, viedol zbojnícku družinu. V roku *1713* ho popravili v *Liptovskom Mikuláši*. Legenda, že bral bohatým a dával chudobným, vznikla až v ľudovej slovesnosti a v 19. storočí u romantických básnikov.
+  - *Juraj Jánošík* z~*Terchovej*, bývalý kuruc, viedol zbojnícku družinu. V roku *1713* ho popravili v~*Liptovskom Mikuláši*. Legenda, že bral bohatým a dával chudobným, vznikla až v ľudovej slovesnosti a v 19. storočí u romantických básnikov.
 ]

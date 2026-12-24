@@ -263,12 +263,12 @@ Prečo sa priemyselná revolúcia nezačala v Číne? Ešte v 18. storočí bola
 ]
 
 #zhrnutie[
-  - *Priemyselná revolúcia* bola prechod od ručnej výroby k *strojovej výrobe v továrňach*, poháňanej vodou a *parou*. Začala sa v *Británii* v druhej polovici 18. storočia, kde bolo dosť *uhlia*, vysoké mzdy, kapitál a ochrana vlastníctva.
+  - *Priemyselná revolúcia* bola prechod od ručnej výroby k~*strojovej výrobe v továrňach*, poháňanej vodou a~*parou*. Začala sa v~*Británii* v druhej polovici 18. storočia, kde bolo dosť *uhlia*, vysoké mzdy, kapitál a ochrana vlastníctva.
   - *Thomas Newcomen* postavil v roku *1712* parný stroj na čerpanie vody z baní. *James Watt* ho zdokonalil *oddeleným kondenzátorom* (*1769*) a súkolím, ktoré menilo kmitavý pohyb na otáčavý.
-  - V *bavlnárstve* nahradili ručnú prácu stroje (*Jenny*, Arkwrightov *vodný spriadací stroj*, Cromptonov *mulový stroj*, mechanický tkáčsky stav). V roku *1771* vznikla v *Cromforde* prvá továreň.
+  - V~*bavlnárstve* nahradili ručnú prácu stroje (*Jenny*, Arkwrightov *vodný spriadací stroj*, Cromptonov *mulový stroj*, mechanický tkáčsky stav). V roku *1771* vznikla v~*Cromforde* prvá továreň.
   - *Abraham Darby* začal taviť železo *koksom* (*1709*), v roku *1779* vznikol *Železný most*. Ťažba uhlia a výroba železa sa mnohonásobne zvýšili.
-  - V továrňach určoval tempo *stroj*. Pracovali v nich *ženy a deti* po dvanásť a viac hodín. Zákony z rokov *1833*, *1842* a *1847* prácu detí a žien obmedzili. *Ludditi* rozbíjali stroje ako prostriedok boja o mzdy.
+  - V továrňach určoval tempo *stroj*. Pracovali v nich *ženy a deti* po dvanásť a viac hodín. Zákony z rokov *1833*, *1842* a~*1847* prácu detí a žien obmedzili. *Ludditi* rozbíjali stroje ako prostriedok boja o mzdy.
   - *George Stephenson* postavil železnicu *Stockton – Darlington* (*1825*) a so synom lokomotívu *Rocket*. Trať *Liverpool – Manchester* (*1830*) bola prvou modernou železnicou. *Robert Fulton* postavil parník (*1807*).
-  - V Uhorsku vznikli železiarne v *Hronci* (liatinový most *1810*) a *Podbrezovej*. Prvou železnicou bola *konská železnica Bratislava – Trnava* (od *1840*), parný vlak prišiel do Bratislavy v roku *1848*.
-  - Strojové látky zničili ručné tkáčstvo v *Indii*. Rozchod medzi Európou a Áziou sa nazýva *veľká divergencia*.
+  - V Uhorsku vznikli železiarne v~*Hronci* (liatinový most *1810*) a~*Podbrezovej*. Prvou železnicou bola *konská železnica Bratislava – Trnava* (od *1840*), parný vlak prišiel do Bratislavy v roku *1848*.
+  - Strojové látky zničili ručné tkáčstvo v~*Indii*. Rozchod medzi Európou a Áziou sa nazýva *veľká divergencia*.
 ]

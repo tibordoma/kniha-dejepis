@@ -1289,7 +1289,8 @@
     <path d="M 402.01 194.44 L 401.2 192.35 L 403.36 192.96 z" clip-path="url(#pddde92613c)" style="fill: #8c3b2e; stroke: #8c3b2e; stroke-width: 0.9; stroke-linecap: round"/>
    </g>
    <g id="line2d_17">
-    <path d="M 53.42 97.85 L 5.89 39.44" clip-path="url(#pddde92613c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 53.4200 97.8500
+L 12.8474 47.9900" clip-path="url(#pddde92613c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_18">
     <path d="M 126.43 90.71 L 127.06 58.08" clip-path="url(#pddde92613c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>

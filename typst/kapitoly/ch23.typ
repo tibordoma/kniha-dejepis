@@ -276,10 +276,10 @@ Pirátske lode mali na tú dobu prekvapivo demokratické poriadky: posádka si v
 ]
 
 #zhrnutie[
-  - V 17. storočí upadlo *Španielsko*, hoci jeho kultúra zažívala zlatý vek (*Cervantes*, *Velázquez*). Smrťou *Karola~II.* (*1700*) vymreli španielski Habsburgovci. Do popredia sa dostali *Holandsko*, *Anglicko*, *Francúzsko*, *Švédsko* a *Rusko*.
-  - *Holandská republika* zbohatla na obchode a doprave. *VOC* (*1602*) bola prvou veľkou *akciovou spoločnosťou*, akcie sa predávali na *burze* v Amsterdame. Holanďania vysúšali jazerá na *poldre* pomocou *veterných mlynov*. Maľovali *Rembrandt* a *Vermeer*.
-  - V *Anglicku* vypukla *občianska vojna* medzi kráľom a parlamentom. *Karola~I.* popravili v roku *1649* a krajine vládol *Oliver Cromwell*. Po *slávnej revolúcii* (*1688*) prijal kráľ *Listinu práv* (*1689*) a Anglicko sa stalo *konštitučnou monarchiou*. O povahe moci sa sporili filozofi *Hobbes* a *Locke*.
+  - V 17. storočí upadlo *Španielsko*, hoci jeho kultúra zažívala zlatý vek (*Cervantes*, *Velázquez*). Smrťou *Karola~II.* (*1700*) vymreli španielski Habsburgovci. Do popredia sa dostali *Holandsko*, *Anglicko*, *Francúzsko*, *Švédsko* a~*Rusko*.
+  - *Holandská republika* zbohatla na obchode a doprave. *VOC* (*1602*) bola prvou veľkou *akciovou spoločnosťou*, akcie sa predávali na *burze* v Amsterdame. Holanďania vysúšali jazerá na *poldre* pomocou *veterných mlynov*. Maľovali *Rembrandt* a~*Vermeer*.
+  - V~*Anglicku* vypukla *občianska vojna* medzi kráľom a parlamentom. *Karola~I.* popravili v roku *1649* a krajine vládol *Oliver Cromwell*. Po *slávnej revolúcii* (*1688*) prijal kráľ *Listinu práv* (*1689*) a Anglicko sa stalo *konštitučnou monarchiou*. O povahe moci sa sporili filozofi *Hobbes* a~*Locke*.
   - Vo *Francúzsku* posilnil kráľovskú moc *Richelieu*. *Ľudovít~XIV.*, „*Kráľ Slnko*“, vládol ako *absolútny panovník*, presťahoval dvor do *Versailles* (*1682*), *Colbert* presadzoval *merkantilizmus*. Kráľ zrušil *Nantský edikt* (*1685*) a viedol vojny až po *vojnu o španielske dedičstvo* (*1701 – 1714*). Jeho inžinier *Vauban* zdokonalil stavbu aj obliehanie pevností.
-  - *Ivan~IV. Hrozný* sa v roku *1547* dal korunovať za cára. Po vymretí Rurikovcov a smute vládli v *Rusku* od roku *1613* *Romanovci*. *Peter Veľký* modernizoval krajinu podľa Západu, porazil Švédov pri *Poltave* (*1709*) a založil *Petrohrad* (*1703*).
-  - V *Karibiku* vznikli *cukrové plantáže*, na ktorých pracovali *otroci* z Afriky. Najväčší rozmach *pirátstva* nastal v rokoch *1715 – 1726*.
+  - *Ivan~IV. Hrozný* sa v roku *1547* dal korunovať za cára. Po vymretí Rurikovcov a smute vládli v~*Rusku* od roku *1613* *Romanovci*. *Peter Veľký* modernizoval krajinu podľa Západu, porazil Švédov pri *Poltave* (*1709*) a založil *Petrohrad* (*1703*).
+  - V~*Karibiku* vznikli *cukrové plantáže*, na ktorých pracovali *otroci* z Afriky. Najväčší rozmach *pirátstva* nastal v rokoch *1715 – 1726*.
 ]

@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.92pt" height="729.71712pt" viewBox="0 0 457.92 729.71712" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="457.92pt" height="729.71712pt" viewBox="0 0 457.92 729.71712" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -84,7 +83,7 @@
    <g id="line2d_12">
     <path d="M 52.06 560.41 L 446.69 560.41" clip-path="url(#pd972ffe28c)" style="fill: none; stroke-dasharray: 1.8,1.2; stroke-dashoffset: 0; stroke: #9a6a16; stroke-width: 0.6"/>
    </g>
-   <g id="text_1">
+   <g id="text_1" transform="translate(0.000 5.500)">
     <!-- výkon predpísaný pre skúšku: 700 – 1000 MW -->
     <g style="fill: #2e4a62" transform="translate(111.824471 570.36464) scale(0.062 -0.062)">
      <defs>
@@ -1984,25 +1983,25 @@
     <path d="M 258.9 367.76 L 264.34 373.2" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8c3b2e; stroke-width: 1.1; stroke-linejoin: miter; stroke-linecap: round"/>
    </g>
    <g id="line2d_157">
-    <path d="M 102.41 114.65 L 3.52 99.23" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 102.4100 114.6500 L 35.6300 104.2369" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_158">
-    <path d="M 60.22 137.33 L 3.52 134.61" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 60.2200 137.3300 L 38.4700 136.2866" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_159">
-    <path d="M 106.49 160.01 L 3.52 160.92" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 106.4900 160.0100 L 44.3000 160.5596" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_160">
-    <path d="M 107.4 195.39 L 3.52 185.41" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 107.4000 195.3900 L 33.4100 188.2816" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_161">
-    <path d="M 84.72 209 L 3.52 209.91" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 84.7200 209.0000 L 50.4100 209.3845" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_162">
-    <path d="M 76.55 223.52 L 3.52 233.5" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 76.5500 223.5200 L 36.7900 228.9534" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_163">
-    <path d="M 66.57 248.92 L 3.52 252.55" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 66.5700 248.9200 L 33.2400 250.8389" clip-path="url(#pd972ffe28c)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="text_12">
     <!-- Ako fungoval reaktor v Černobyle a prečo vybuchol (1986) -->
@@ -2378,7 +2377,7 @@
      <use xlink:href="#Lato-Regular-75" transform="translate(390.203125 0)"/>
     </g>
    </g>
-   <g id="text_28">
+   <g id="text_28" transform="translate(6.000 0.000) translate(90.000 -11.000)">
     <!-- kondenzátor -->
     <g style="fill: #3a3530" transform="translate(289.102 112.4483) scale(0.064 -0.064)">
      <use xlink:href="#Lato-Regular-68"/>
@@ -2504,7 +2503,7 @@
      <use xlink:href="#Lato-Regular-151" transform="translate(571.984375 0)"/>
     </g>
    </g>
-   <g id="text_32">
+   <g id="text_32" transform="translate(0.000 3.500)">
     <!-- voda vstupuje do kanálov zdola -->
     <g style="fill: #2e4a62" transform="translate(210.816 267.8209) scale(0.064 -0.064)">
      <use xlink:href="#Lato-Regular-88"/>

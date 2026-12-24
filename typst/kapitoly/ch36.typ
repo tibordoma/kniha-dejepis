@@ -263,12 +263,12 @@ Na vojnu potreboval už len zámienku a jeho muži si ju vyrobili sami. Večer 3
 
 #zhrnutie[
   - *Krach na newyorskej burze* (*1929*) spustil *veľkú hospodársku krízu*. Banky krachovali, obchod sa zrútil a v roku 1933 bol v USA bez práce každý štvrtý človek. *Roosevelt* zaviedol *New Deal*.
-  - Kríza zasiahla aj *Československo* (vo februári 1933 asi 920~000 nezamestnaných). Na Slovensku strieľali četníci do štrajkujúcich v *Košútoch* (*1931*) a v *Polomke* (*1932*).
+  - Kríza zasiahla aj *Československo* (vo februári 1933 asi 920~000 nezamestnaných). Na Slovensku strieľali četníci do štrajkujúcich v~*Košútoch* (*1931*) a v~*Polomke* (*1932*).
   - *Mussolini* vládol od roku *1922* v Taliansku ako fašistický diktátor a v roku *1935* napadol *Etiópiu*.
   - *Stalin* industrializoval ZSSR *päťročnými plánmi*. *Kolektivizácia* spôsobila *hladomor na Ukrajine* (*1932 – 1933*). Vo *veľkom terore* (*1937 – 1938*) dal Stalin zastreliť takmer 700~000 ľudí.
   - *Hitler* sa stal kancelárom *30. januára 1933* a za necelé dva roky vytvoril *totalitnú diktatúru*. Prenasledoval Židov (*Norimberské zákony* 1935, *krištáľová noc* 1938) a tajne zbrojil.
   - *Španielska občianska vojna* (*1936 – 1939*) bola skúškou novej vojny (*Guernica*). Bojovali v nej aj slovenskí interbrigadisti.
-  - Po *anšluse Rakúska* (*marec 1938*) prinútila *Mníchovská dohoda* (*30. 9. 1938*) Československo odovzdať pohraničie Nemecku. *Viedenská arbitráž* (*2. 11. 1938*) vzala Slovensku juh aj s *Košicami*.
-  - Slovensko získalo *autonómiu* (*Žilina, 6. 10. 1938*) a *14. marca 1939* vznikol *Slovenský štát* pod nemeckou ochranou. Nemecko obsadilo Čechy a Moravu a vytvorilo z nich protektorát. V *Malej vojne* stratilo Slovensko pás územia na východe.
+  - Po *anšluse Rakúska* (*marec 1938*) prinútila *Mníchovská dohoda* (*30. 9. 1938*) Československo odovzdať pohraničie Nemecku. *Viedenská arbitráž* (*2. 11. 1938*) vzala Slovensku juh aj s~*Košicami*.
+  - Slovensko získalo *autonómiu* (*Žilina, 6. 10. 1938*) a~*14. marca 1939* vznikol *Slovenský štát* pod nemeckou ochranou. Nemecko obsadilo Čechy a Moravu a vytvorilo z nich protektorát. V~*Malej vojne* stratilo Slovensko pás územia na východe.
   - Po *pakte Molotov – Ribbentrop* (*23. 8. 1939*) napadlo Nemecko *1. septembra 1939* Poľsko a začala sa *druhá svetová vojna*.
 ]

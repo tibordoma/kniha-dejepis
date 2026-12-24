@@ -106,6 +106,7 @@ Obyvatelia miest na Inde pestovali pšenicu, jačmeň a strukoviny, chovali zebu
 
 #figure(
   image("../obrazky/ch04/04-05-pecat.jpg", width: 70%),
+  placement: auto,
   caption: [Pečať zo steatitu (vpravo) so zvieraťom, ktoré sa zvyčajne nazýva „jednorožec“, a s nápisom v písme civilizácie na Inde, vedľa nej jej zväčšený odtlačok. Samotná pečať meria len asi tri centimetre. Indické múzeum, Kalkata. Foto: Royroydeb, CC~BY-SA~4.0],
 ) <fig:pecat>
 
@@ -142,7 +143,7 @@ O najstarších dejinách Árjov sa nedozvedáme z archeológie, ale z poézie. 
   ten to azda vie -- a možno ani on nevie.
 ]
 
-Sanskrit, jazyk véd, prezradil Európanom jedno z najväčších prekvapení novoveku. V roku 1786 upozornil britský sudca v Kalkate William Jones, ktorý sa naučil sanskrit, že tento jazyk sa nápadne podobá na gréčtinu a latinčinu, „viac, než by to mohla spôsobiť náhoda“, a že všetky tri museli vzniknúť zo spoločného predka, ktorý už neexistuje. Tak sa zrodila myšlienka indoeurópskej jazykovej rodiny, do ktorej patrí aj slovenčina. Podobnosť si všimneme aj sami. Sanskritské _dvá_, _trajas_ a _nava_ sú naše dva, tri a nový, _súnu_ je syn, _dama_ dom, _džíva_ živý, _dadáti_ dáva a _agni_ oheň. A samotné slovo _véda_ má rovnaký koreň ako naše sloveso vedieť a slovo veda. Keď teda hovoríme o vede, používame slovo, ktoré by kňazi spred troch tisícročí pri Inde pochopili.
+Sanskrit, jazyk véd, prezradil Európanom jedno z najväčších prekvapení novoveku. V roku 1786 upozornil britský sudca v Kalkate William Jones, ktorý sa naučil sanskrit, že tento jazyk sa nápadne podobá na gréčtinu a latinčinu, „viac, než by to mohla spôsobiť náhoda“, a že všetky tri museli vzniknúť zo spoločného predka, ktorý už neexistuje. Tak sa zrodila myšlienka indoeurópskej jazykovej rodiny, do ktorej patrí aj slovenčina. Podobnosť si všimneme aj sami. Sanskritské _dvá_, _trajas_ a~_nava_ sú naše dva, tri a nový, _súnu_ je syn, _dama_ dom, _džíva_ živý, _dadáti_ dáva a~_agni_ oheň. A samotné slovo _véda_ má rovnaký koreň ako naše sloveso vedieť a slovo veda. Keď teda hovoríme o vede, používame slovo, ktoré by kňazi spred troch tisícročí pri Inde pochopili.
 
 Árjovia spočiatku žili ako polokočovní pastieri. Bohatstvo sa u nich meralo počtom kráv a slovo, ktoré v Rigvéde označuje vojnu, znamenalo pôvodne „túžbu po kravách“. Okolo roku 1000 pred~n.~l. sa začali presúvať na východ, do úrodnej nížiny okolo Gangy a Jamuny, kde ich čakali husté lesy. Tie postupne vypaľovali a klčovali, k čomu im pomohli nové nástroje zo železa. Namiesto pastvín tu vznikali ryžové polia a dediny, z kmeňových náčelníctiev sa stávali kráľovstvá s hlavnými mestami a okolo roku 600 pred~n.~l. ich už bolo na severe Indie šestnásť. Gangská nížina sa stala srdcom Indie a zostala ním dodnes.
 
@@ -158,7 +159,7 @@ Na konci védskeho obdobia, okolo roku 600 pred~n.~l., bola India krajinou bohat
 
 Slovo hinduizmus vymysleli cudzinci. Perzskí susedia vyslovovali meno rieky Sindhu, Indus, ako Hindu a podľa neho pomenovali krajinu za ňou aj jej obyvateľov. Európania z toho v 19. storočí vytvorili meno pre náboženstvo, ktoré tam našli. Samotní hinduisti ho často nazývajú _sanátana dharma_, „večný poriadok“. Hinduizmus nemá zakladateľa, jedinú posvätnú knihu ani ústrednú autoritu, ktorá by rozhodovala o tom, čo je správna viera. Je to skôr široký prúd tradícií, ktorý sa formoval tri tisícročia a do ktorého sa vlievali védske hymny, miestne kulty, filozofické školy aj ľudová zbožnosť. Hlási sa k nemu asi miliarda dvesto miliónov ľudí, čo z neho robí tretie najväčšie náboženstvo sveta.
 
-Rozhodujúci obrat nastal na sklonku védskeho obdobia, v textoch nazývaných upanišady, ktoré vznikali približne od 8. do 3. storočia pred~n.~l. Ich autori už neriešili, ako správne vykonať obeť, ale kto je človek a čo je skutočnosť za svetom, ktorý vidíme. Odpoveď, ku ktorej dospeli, vyrozprávali v jednej z nich ako rozhovor otca so synom. Mladý Švétakétu sa vrátil po dvanástich rokoch štúdia domov a bol na svoje vedomosti veľmi hrdý. Otec ho požiadal, aby večer vhodil do vody hrudku soli a ráno mu ju priniesol. Soľ sa samozrejme rozpustila. „Napi sa z povrchu. Aké je to?“ „Slané.“ „Napi sa zo stredu.“ „Slané.“ „Napi sa zo dna.“ „Slané.“ Tak ako soľ, ktorú nevidíš, ale je v celej vode, vysvetlil otec, je v celom svete prítomná jemná podstata všetkého. „To je skutočnosť, to je duša. To si ty, Švétakétu.“ Najhlbšie ja človeka, _átman_, je podľa upanišád totožné s _brahmanom_, neosobnou podstatou celého vesmíru. Kto to skutočne pochopí, nielen rozumom, ale celou bytosťou, je slobodný.
+Rozhodujúci obrat nastal na sklonku védskeho obdobia, v textoch nazývaných upanišady, ktoré vznikali približne od 8. do 3. storočia pred~n.~l. Ich autori už neriešili, ako správne vykonať obeť, ale kto je človek a čo je skutočnosť za svetom, ktorý vidíme. Odpoveď, ku ktorej dospeli, vyrozprávali v jednej z nich ako rozhovor otca so synom. Mladý Švétakétu sa vrátil po dvanástich rokoch štúdia domov a bol na svoje vedomosti veľmi hrdý. Otec ho požiadal, aby večer vhodil do vody hrudku soli a ráno mu ju priniesol. Soľ sa samozrejme rozpustila. „Napi sa z povrchu. Aké je to?“ „Slané.“ „Napi sa zo stredu.“ „Slané.“ „Napi sa zo dna.“ „Slané.“ Tak ako soľ, ktorú nevidíš, ale je v celej vode, vysvetlil otec, je v celom svete prítomná jemná podstata všetkého. „To je skutočnosť, to je duša. To si ty, Švétakétu.“ Najhlbšie ja človeka, _átman_, je podľa upanišád totožné s~_brahmanom_, neosobnou podstatou celého vesmíru. Kto to skutočne pochopí, nielen rozumom, ale celou bytosťou, je slobodný.
 
 Slobodný od čoho? Od kolobehu, v ktorom sa podľa indických predstáv ocitá každá živá bytosť. Po smrti sa duša znovu rodí v novom tele, človeka, zvieraťa alebo boha, a to, v akom tele sa narodí, určujú jej skutky z predchádzajúcich životov. Kto koná dobro, narodí sa v lepšom postavení, kto zlo, v horšom. Tento zákon nie je trestom ani odmenou, ktorú by udeľoval nejaký boh. Je to prirodzený zákon príčiny a následku, rovnako neosobný ako zákon gravitácie. A keďže aj najšťastnejší život sa končí smrťou a ďalším zrodením, cieľom nie je dobre sa narodiť, ale z kolobehu úplne vystúpiť.
 
@@ -189,6 +190,7 @@ Dnes je hinduizmus živým náboženstvom, ktoré sa dá ťažko pochopiť z kn�
 
 #figure(
   image("../obrazky/ch04/04-07-varanasi.jpg", width: 45%),
+  placement: auto,
   caption: [Ranný obrad árati na ghate vo Váránasí: kňaz obetuje posvätnej rieke Gange svetlo ohňa. Foto: orvalrochefort, CC~BY~2.0],
 ) <fig:varanasi>
 
@@ -215,6 +217,7 @@ Budha putoval po Gangskej nížine a kázal ešte štyridsaťpäť rokov. Zomrel
 
 #figure(
   image("../obrazky/ch04/04-08-budha-gandhara.jpg", width: 45%),
+  placement: auto,
   caption: [Stojaci Budha z Gandháry (1. -- 2. storočie n.~l.). Zvlnené vlasy a zriasený plášť prezrádzajú vplyv gréckeho umenia. Foto: Rama, CC~BY-SA~3.0~FR],
 ) <fig:gandhara>
 
@@ -232,6 +235,7 @@ Na odchod Grékov a na slabosť kráľov z Magadhy v Gangskej nížine čakal ml
 
 #mapa(
   image("../obrazky/ch04/04-09-mapa-maurjovci.svg", width: 82%),
+  placement: auto,
   [Ríša Maurjovcov v čase najväčšieho rozsahu za Ašoku a miesta, kde sa zachovali jeho nápisy],
 ) <map:maurjovci>
 
@@ -239,7 +243,7 @@ Za Čandraguptovým úspechom stál podľa tradície jeho poradca Kautilja, naz�
 
 Jeho vnuk Ašoka (vládol asi 268 -- 232 pred~n.~l.) zdedil ríšu, ktorá siahala od Afganistanu po Bengálsko. Ako mladý princ mal povesť krutého a ctižiadostivého muža a budhistická tradícia o ňom neskôr rozprávala, že sa k moci dostal po krvavom boji so svojimi bratmi. Po dobytí Kalingy, opísanom na začiatku kapitoly, sa však zmenil. Prijal budhizmus a začal po celej ríši dávať tesať do skál a na vysoké leštené kamenné stĺpy nápisy, ktoré oznamovali jeho poddaným, ako chce vládnuť. Zachovalo sa ich vyše tridsať. Väčšinou sú písané v ľudovom jazyku, aby ich mohli čítať -- alebo počúvať, keď ich úradníci predčítali -- obyčajní ľudia. Na severozápade, kde žili Gréci a Peržania, ich dal preložiť do gréčtiny a aramejčiny.
 
-Ašoka v nich hovorí o _dhamme_, čo nie je len budhistické učenie, ale skôr súbor zásad, s ktorými mohol súhlasiť každý: poslušnosť voči rodičom, štedrosť voči priateľom a príbuzným, ohľaduplnosť voči otrokom a sluhom a nenásilie voči živým tvorom. Oznamuje, že dal pozdĺž ciest vysadiť stromy, ktoré poskytujú tieň, a vykopať studne, že zriadil liečebne pre ľudí aj pre zvieratá a že ustanovil zvláštnych úradníkov, ktorí mali dohliadať na dodržiavanie dhammy. V prvom edikte priznáva, že kedysi sa v kráľovskej kuchyni zabíjali každý deň státisíce zvierat na prípravu jedál, teraz už len dva pávy a jedna antilopa, „a ani tá nie vždy“, a že čoskoro sa prestane zabíjať úplne. Najpozoruhodnejšia je jeho výzva k znášanlivosti voči všetkým náboženstvám.
+Ašoka v nich hovorí o~_dhamme_, čo nie je len budhistické učenie, ale skôr súbor zásad, s ktorými mohol súhlasiť každý: poslušnosť voči rodičom, štedrosť voči priateľom a príbuzným, ohľaduplnosť voči otrokom a sluhom a nenásilie voči živým tvorom. Oznamuje, že dal pozdĺž ciest vysadiť stromy, ktoré poskytujú tieň, a vykopať studne, že zriadil liečebne pre ľudí aj pre zvieratá a že ustanovil zvláštnych úradníkov, ktorí mali dohliadať na dodržiavanie dhammy. V prvom edikte priznáva, že kedysi sa v kráľovskej kuchyni zabíjali každý deň státisíce zvierat na prípravu jedál, teraz už len dva pávy a jedna antilopa, „a ani tá nie vždy“, a že čoskoro sa prestane zabíjať úplne. Najpozoruhodnejšia je jeho výzva k znášanlivosti voči všetkým náboženstvám.
 
 #z-pramena[Ašoka, 12. skalný edikt, vlastný preklad, porovnaj @thapar1961][
   Milovaný bohmi, kráľ Prijadarší, ctí všetky náboženstvá, pustovníkov aj ľudí žijúcich v domácnosti … Kto ctí vlastné náboženstvo a haní iné len z oddanosti k svojmu, s myšlienkou „oslávim svoje náboženstvo“, ten mu naopak ešte viac škodí. Preto je dobrá svornosť: aby ľudia počúvali učenie iných a vážili si ho.
@@ -249,6 +253,7 @@ Ašoka posielal vyslancov s posolstvom dhammy aj k piatim gréckym kráľom, od 
 
 #figure(
   image("../obrazky/ch04/04-10-sanci.jpg", width: 100%),
+  placement: auto,
   caption: [Veľká stúpa v Sánčí. Jej jadro dal postaviť Ašoka v 3. storočí pred~n.~l., kamenný plášť a bohato zdobené brány, ako je táto západná, pribudli o storočie až dve neskôr. Foto: Bernard Gagnon, CC~BY-SA~3.0],
 ) <fig:sanci>
 
@@ -302,7 +307,7 @@ India v staroveku nebola jednotnou ríšou s dlhou radou panovníkov, ako bol Eg
   - V dolinách Indu a jeho prítokov sa okolo rokov 2600 až 1900 pred~n.~l. rozvinula *civilizácia na Inde* s plánovitými mestami Harappa a Mohendžodaro, s kanalizáciou a jednotnými mierami. Jej písmo dodnes nikto nerozlúštil.
   - Od polovice 2. tisícročia pred~n.~l. prichádzali do Indie pastieri hovoriaci *indoárijskými* jazykmi. V tomto *védskom období* vznikli védy, sanskrit a delenie spoločnosti na *varny*.
   - *Hinduizmus* nemá zakladateľa ani jednotný posvätný text. Jeho základom sú predstavy o karme, kolobehu znovuzrodení (samsára) a vyslobodení z neho (mókša).
-  - V 5. storočí pred~n.~l. vystúpili *Budha* so štyrmi vznešenými pravdami a osemdielnou cestou a *Mahávíra*, zakladateľ džinizmu s dôrazom na nenásilie.
+  - V 5. storočí pred~n.~l. vystúpili *Budha* so štyrmi vznešenými pravdami a osemdielnou cestou a~*Mahávíra*, zakladateľ džinizmu s dôrazom na nenásilie.
   - *Ríšu Maurjovcov* založil okolo roku 321 pred~n.~l. Čandragupta. Jeho vnuk *Ašoka* sa po krvavej vojne v Kalinge obrátil k budhizmu a nechal po celej ríši vytesať nápisy o spravodlivej vláde.
   - India obchodovala s Rímom cez Arabské more. Za *Guptovcov* (320 -- asi 550) prežívala zlatý vek a dala svetu desiatkovú pozičnú sústavu s nulou a šach.
 ]

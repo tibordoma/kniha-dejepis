@@ -21,6 +21,7 @@ Najkrikľavejším príkladom boli Borgiovci, pôvodom španielsky rod Borja. Ro
 
 #figure(
   image("../obrazky/ch20/20-08-cesare-borgia.jpg", width: 50%),
+  placement: auto,
   caption: [Údajný portrét Cesareho Borgiu od talianskeho maliara Altobella Melona z prvej štvrtiny 16. storočia, ktorý je v Accademia Carrara v Bergame. Či maľba naozaj zobrazuje Cesareho, nie je isté, no práve táto tvár s tmavou baretou zdobenou zlatom sa stala jeho najznámejšou podobou. Voľné dielo],
 ) <fig:cesare>
 
@@ -231,6 +232,7 @@ Slovenskí luteráni používali pri bohoslužbách českú Bibliu kralickú, kt
 
 #figure(
   image("../obrazky/ch20/20-06-kezmarok.jpg", width: 100%),
+  placement: auto,
   caption: [Interiér dreveného artikulárneho kostola Najsvätejšej Trojice v Kežmarku z roku 1717. Zvonka nenápadná stavba bez veže skrýva barokový oltár, kazateľnicu, maľované stropy a empory pre vyše tisíc veriacich. Na laviciach sú menovky rodín, ktoré si miesta predplatili. Foto: Thaler Tamás, CC~BY-SA~3.0],
 ) <fig:kezmarok>
 
@@ -259,10 +261,10 @@ Slovenskí luteráni používali pri bohoslužbách českú Bibliu kralickú, kt
 #zhrnutie[
   - Cirkev na začiatku 16. storočia kritizovali za bohatstvo, svetskosť pápežov, akým bol *Alexander~VI.* z rodu *Borgiovcov*, a predaj *odpustkov*. *Cesare*, syn Alexandra~VI., sa stal vzorom Machiavelliho _Vladára_. Humanista *Erazmus Rotterdamský* chcel nápravu zvnútra.
   - *Martin Luther* uverejnil *95 téz* (*1517*), učil, že spása pochádza len z viery, milosti a Písma, odmietol svoje učenie odvolať vo *Wormse* (*1521*) a preložil Bibliu do nemčiny. Reformáciu rozšírila *kníhtlač*.
-  - *Zwingli* v Zürichu a *Kalvín* v Ženeve vytvorili reformovanú vieru s učením o *predurčení*. *Anabaptisti* krstili len dospelých.
+  - *Zwingli* v Zürichu a~*Kalvín* v Ženeve vytvorili reformovanú vieru s učením o~*predurčení*. *Anabaptisti* krstili len dospelých.
   - *Henrich~VIII.* sa v roku *1534* odtrhol od Ríma a vznikla *anglikánska cirkev*. Za *Alžbety~I.* zažilo Anglicko rozkvet, ku ktorému patrí aj *Shakespeare* a divadlo *Globe* (*1599*).
-  - *Tridentský koncil* (*1545 – 1563*) a *jezuiti* Ignáca z Loyoly viedli *katolícku obnovu*. Jej umeleckým výrazom bol *barok* a jej najtrvalejšou stopou *gregoriánsky kalendár* (*1582*), ktorý vynechal desať dní a upravil pravidlo o priestupných rokoch.
-  - Náboženské vojny: *Bartolomejská noc* (*1572*) a *Nantský edikt* (*1598*) vo Francúzsku a povstanie v *Nizozemsku*. Španielsky kráľ *Filip~II.* porazil Osmanov pri *Lepante* (*1571*), no jeho *Armada* proti Anglicku stroskotala (*1588*).
-  - *Tridsaťročná vojna* (*1618 – 1648*) sa začala *pražskou defenestráciou* a skončila *Vestfálskym mierom*. Jej hlavnými postavami boli cisársky vojvodca *Valdštejn*, zavraždený v Chebe (*1634*), a švédsky kráľ *Gustáv~II. Adolf*, ktorého salvy a ľahké plukovné delá patria k *vojenskej revolúcii*.
+  - *Tridentský koncil* (*1545 – 1563*) a~*jezuiti* Ignáca z Loyoly viedli *katolícku obnovu*. Jej umeleckým výrazom bol *barok* a jej najtrvalejšou stopou *gregoriánsky kalendár* (*1582*), ktorý vynechal desať dní a upravil pravidlo o priestupných rokoch.
+  - Náboženské vojny: *Bartolomejská noc* (*1572*) a~*Nantský edikt* (*1598*) vo Francúzsku a povstanie v~*Nizozemsku*. Španielsky kráľ *Filip~II.* porazil Osmanov pri *Lepante* (*1571*), no jeho *Armada* proti Anglicku stroskotala (*1588*).
+  - *Tridsaťročná vojna* (*1618 – 1648*) sa začala *pražskou defenestráciou* a skončila *Vestfálskym mierom*. Jej hlavnými postavami boli cisársky vojvodca *Valdštejn*, zavraždený v Chebe (*1634*), a švédsky kráľ *Gustáv~II. Adolf*, ktorého salvy a ľahké plukovné delá patria k~*vojenskej revolúcii*.
   - Väčšina obyvateľov Slovenska bola na prelome 16. a 17. storočia *protestantská*, najmä luteránska (*Confessio Pentapolitana* 1549).
 ]

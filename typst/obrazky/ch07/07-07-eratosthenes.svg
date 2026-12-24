@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="389.956881pt" height="203.904pt" viewBox="0 0 389.956881 203.904" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="389.956881pt" height="203.904pt" viewBox="0 0 389.956881 203.904" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -164,7 +163,117 @@
      <use xlink:href="#Lato-Bold-166" transform="translate(139.40625 0)"/>
     </g>
    </g>
-   <g id="text_3">
+   <g id="obrys_popisov"><g transform="translate(0.000 -5.936)"><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1668; stroke-linejoin: round" transform="translate(274.135485 131.44718) scale(0.068 -0.068)">
+     <use xlink:href="#Lato-Regular-22"/>
+     <use xlink:href="#Lato-Regular-8b" transform="translate(51.65625 0)"/>
+     <use xlink:href="#Lato-Regular-8d0" transform="translate(101.796875 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(154.59375 0)"/>
+     <use xlink:href="#Lato-Regular-8d0" transform="translate(210.390625 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(263.1875 0)"/>
+     <use xlink:href="#Lato-Regular-150" transform="translate(288.78125 0)"/>
+     <use xlink:href="#Lato-Regular-3" transform="translate(315.484375 0)"/>
+     <use xlink:href="#Lato-Regular-76" transform="translate(383.1875 0)"/>
+     <use xlink:href="#Lato-Regular-86" transform="translate(426.484375 0)"/>
+     <use xlink:href="#Lato-Regular-899" transform="translate(482.234375 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(531.9375 0)"/>
+     <use xlink:href="#Lato-Regular-151" transform="translate(585.984375 0)"/>
+    </g>
+    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1668; stroke-linejoin: round" transform="translate(274.135485 139.60718) scale(0.068 -0.068)">
+     <use xlink:href="#Lato-Regular-76"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(43.296875 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(66.890625 0)"/>
+     <use xlink:href="#Lato-Regular-68" transform="translate(122.6875 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(170.640625 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(227.34375 0)"/>
+     <use xlink:href="#Lato-Regular-88" transform="translate(250.53125 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(299.71875 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(325.3125 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(381.109375 0)"/>
+     <use xlink:href="#Lato-Regular-37" transform="translate(430.8125 0)"/>
+     <use xlink:href="#Lato-Regular-5f" transform="translate(486.8125 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(542.609375 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(566.203125 0)"/>
+     <use xlink:href="#Lato-Regular-88" transform="translate(615.90625 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(667.5 0)"/>
+     <use xlink:href="#Lato-Regular-91d" transform="translate(723.296875 0)"/>
+     <use xlink:href="#Lato-Regular-68" transform="translate(749.046875 0)"/>
+     <use xlink:href="#Lato-Regular-86" transform="translate(799.84375 0)"/>
+     <use xlink:href="#Lato-Regular-137" transform="translate(855.59375 0)"/>
+    </g>
+    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1668; stroke-linejoin: round" transform="translate(274.135485 147.76718) scale(0.068 -0.068)">
+     <use xlink:href="#Lato-Regular-76"/>
+     <use xlink:href="#Lato-Regular-7c" transform="translate(43.296875 0)"/>
+     <use xlink:href="#Lato-Regular-86" transform="translate(79.140625 0)"/>
+     <use xlink:href="#Lato-Regular-37" transform="translate(134.890625 0)"/>
+     <use xlink:href="#Lato-Regular-94a" transform="translate(190.890625 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(246.6875 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(296.390625 0)"/>
+     <use xlink:href="#Lato-Regular-30" transform="translate(321.984375 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(377.984375 0)"/>
+     <use xlink:href="#Lato-Regular-8c" transform="translate(430.78125 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(475.984375 0)"/>
+     <use xlink:href="#Lato-Regular-99e" transform="translate(501.578125 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(563.171875 0)"/>
+     <use xlink:href="#Lato-Regular-94a" transform="translate(615.96875 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(671.765625 0)"/>
+    </g>
+   </g><g transform="translate(-6.393 0.000)"><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1668; stroke-linejoin: round" transform="translate(225.505193 64.56494) scale(0.068 -0.068)">
+     <use xlink:href="#Lato-Regular-3"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(67.703125 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(91.296875 0)"/>
+     <use xlink:href="#Lato-Regular-8a" transform="translate(143.4375 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(193.234375 0)"/>
+     <use xlink:href="#Lato-Regular-6d" transform="translate(242.9375 0)"/>
+     <use xlink:href="#Lato-Regular-37" transform="translate(298.734375 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(354.734375 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(391.140625 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(415.140625 0)"/>
+     <use xlink:href="#Lato-Regular-139" transform="translate(464.84375 0)"/>
+    </g>
+    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1668; stroke-linejoin: round" transform="translate(208.952506 72.72494) scale(0.068 -0.068)">
+     <use xlink:href="#Lato-Regular-99e"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(61.59375 0)"/>
+     <use xlink:href="#Lato-Regular-94a" transform="translate(114.390625 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(170.1875 0)"/>
+     <use xlink:href="#Lato-Regular-72" transform="translate(195.78125 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(251.828125 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(301.53125 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(325.125 0)"/>
+     <use xlink:href="#Lato-Regular-31" transform="translate(349.125 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(395.96875 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(448.765625 0)"/>
+     <use xlink:href="#Lato-Regular-8c" transform="translate(474.359375 0)"/>
+     <use xlink:href="#Lato-Regular-88" transform="translate(519.5625 0)"/>
+     <use xlink:href="#Lato-Regular-62" transform="translate(571.15625 0)"/>
+     <use xlink:href="#Lato-Regular-3b" transform="translate(595.15625 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(647.953125 0)"/>
+     <use xlink:href="#Lato-Regular-2d" transform="translate(683.5625 0)"/>
+    </g>
+    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1668; stroke-linejoin: round" transform="translate(190.401256 80.88494) scale(0.068 -0.068)">
+     <use xlink:href="#Lato-Regular-86"/>
+     <use xlink:href="#Lato-Regular-5f" transform="translate(55.75 0)"/>
+     <use xlink:href="#Lato-Regular-6f" transform="translate(111.546875 0)"/>
+     <use xlink:href="#Lato-Regular-474" transform="translate(168.25 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(191.84375 0)"/>
+     <use xlink:href="#Lato-Regular-195" transform="translate(217.4375 0)"/>
+     <use xlink:href="#Lato-Regular-137" transform="translate(275.4375 0)"/>
+     <use xlink:href="#Lato-Regular-191" transform="translate(298.140625 0)"/>
+     <use xlink:href="#Lato-Regular-166" transform="translate(356.140625 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(397.59375 0)"/>
+     <use xlink:href="#Lato-Regular-1b7" transform="translate(423.1875 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(481.1875 0)"/>
+     <use xlink:href="#Lato-Regular-190" transform="translate(506.78125 0)"/>
+     <use xlink:href="#Lato-Regular-146" transform="translate(564.78125 0)"/>
+     <use xlink:href="#Lato-Regular-194" transform="translate(609.984375 0)"/>
+     <use xlink:href="#Lato-Regular-18f" transform="translate(667.984375 0)"/>
+     <use xlink:href="#Lato-Regular-2" transform="translate(725.984375 0)"/>
+     <use xlink:href="#Lato-Regular-68" transform="translate(751.578125 0)"/>
+     <use xlink:href="#Lato-Regular-75" transform="translate(802.375 0)"/>
+     <use xlink:href="#Lato-Regular-86" transform="translate(838.78125 0)"/>
+     <use xlink:href="#Lato-Regular-5f" transform="translate(894.53125 0)"/>
+     <use xlink:href="#Lato-Regular-86" transform="translate(950.328125 0)"/>
+    </g>
+   </g></g><g id="text_3" transform="translate(0.000 -5.936)">
     <!-- Syéné (Asuán) -->
     <g style="fill: #3a3530" transform="translate(274.135485 131.44718) scale(0.068 -0.068)">
      <defs>
@@ -254,7 +363,7 @@
      <use xlink:href="#Lato-Bold-166" transform="translate(139.40625 0)"/>
     </g>
    </g>
-   <g id="text_5">
+   <g id="text_5" transform="translate(-6.393 0.000)">
     <!-- Alexandria: -->
     <g style="fill: #3a3530" transform="translate(225.505193 64.56494) scale(0.068 -0.068)">
      <defs>

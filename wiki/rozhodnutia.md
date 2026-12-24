@@ -17,6 +17,7 @@
 | 24. 12. 2026 | AI ilustrácie generuje autor podľa anglického promptu | – |
 | 24. 12. 2026 | „Potom, čo“ v kapitolách 15 a 27 zostáva | autor ho nechce opravovať |
 | 24. 12. 2026 | Šablóna bookly 5.3.2, delenie slov musí ostať slovenské | autor chce najnovšiu verziu |
+| 24. 12. 2026 | Texty v schémach (SVG) sú krivky, nie písmo | „l“ v Late je len obdĺžnik a niektoré čítačky PDF mu pridávali pixel |
 | 24. 12. 2026 | **Etalónové kapitoly sú 1 a 41** | vybral autor |
 
 ## Dané knihou (predhovor)

@@ -216,7 +216,7 @@ Z váhania ho vytrhol list, ktorý dostal v júni 1858 z ostrova Ternate v Moluk
 ]
 
 #mytus[
-  *Podľa Darwina človek pochádza z opice.* Darwin v _O pôvode druhov_ o človeku takmer nepísal. Človeku venoval až knihu _O pôvode človeka_ z roku 1871. Netvrdil v nej, že ľudia pochádzajú zo šimpanzov alebo goríl, ale že ľudia a ľudoopy majú spoločného predka, z ktorého sa obe vetvy vyvinuli rôznymi smermi. Šimpanz teda nie je náš predok, ale niečo ako vzdialený bratranec. Karikaturisti si však na Darwinovi zgustli. Kreslili ho s telom opice a jeho myšlienku zjednodušili na vetu, ktorú dodnes mnohí pokladajú za jeho názor (obrázok~@fig:darwin). Podľa dnešných výskumov sa vývojové línie človeka a šimpanza rozišli pred šiestimi až siedmimi miliónmi rokov, ako rozpráva kapitola o praveku.
+  *Podľa Darwina človek pochádza z opice.* Darwin v~_O pôvode druhov_ o človeku takmer nepísal. Človeku venoval až knihu _O pôvode človeka_ z roku 1871. Netvrdil v nej, že ľudia pochádzajú zo šimpanzov alebo goríl, ale že ľudia a ľudoopy majú spoločného predka, z ktorého sa obe vetvy vyvinuli rôznymi smermi. Šimpanz teda nie je náš predok, ale niečo ako vzdialený bratranec. Karikaturisti si však na Darwinovi zgustli. Kreslili ho s telom opice a jeho myšlienku zjednodušili na vetu, ktorú dodnes mnohí pokladajú za jeho názor (obrázok~@fig:darwin). Podľa dnešných výskumov sa vývojové línie človeka a šimpanza rozišli pred šiestimi až siedmimi miliónmi rokov, ako rozpráva kapitola o praveku.
 ]
 
 #figure(
@@ -314,9 +314,9 @@ Na svetovej výstave v roku 1900 bol Paríž osvetlený elektrinou, po uliciach 
 #zhrnutie[
   - *Morseov telegraf* (*1844*) a podmorské káble (*1866*) preniesli správy cez kontinenty a oceány za pár minút.
   - Daguerre predstavil fotografiu (*1839*). *Jozef Maximilián Petzval* zo Spišskej Belej vypočítal portrétny *objektív* (*1840*), ktorý prepustil dvadsaťkrát viac svetla a umožnil fotografovať ľudí.
-  - *Faraday* objavil *elektromagnetickú indukciu* (*1831*). *Ányos Jedlik* zo Zemného prišiel na princíp dynama skôr ako *Siemens*. *Edison* vytvoril systém elektrického osvetlenia so *žiarovkou* a elektrárňou (*1879 – 1882*). *Tesla* a *Westinghouse* presadili *striedavý prúd*, transformátor vyvinula aj budapeštianska firma *Ganz*.
+  - *Faraday* objavil *elektromagnetickú indukciu* (*1831*). *Ányos Jedlik* zo Zemného prišiel na princíp dynama skôr ako *Siemens*. *Edison* vytvoril systém elektrického osvetlenia so *žiarovkou* a elektrárňou (*1879 – 1882*). *Tesla* a~*Westinghouse* presadili *striedavý prúd*, transformátor vyvinula aj budapeštianska firma *Ganz*.
   - *Bell* patentoval *telefón* (*1876*), *Puskás* sa zaslúžil o ústredňu v Budapešti a spustil *Telefónneho hlásnika*. *Marconi* rozvinul *rádio*, *Jozef Murgaš* z Tajova patentoval *tónovú sústavu* (*1904*).
-  - *Parsons* zostrojil parnú turbínu a *Aurel Stodola* z Liptovského Mikuláša vytvoril jej teóriu. *Otto* zostrojil *štvortaktný motor* (*1876*), *Benz* automobil (*1886*), *Ford* zaviedol *montážnu linku* (*1913*). Bratia *Wrightovci* vzlietli v roku *1903*. *Ján Bahýľ* patentoval *vrtuľník* (*1895*).
+  - *Parsons* zostrojil parnú turbínu a~*Aurel Stodola* z Liptovského Mikuláša vytvoril jej teóriu. *Otto* zostrojil *štvortaktný motor* (*1876*), *Benz* automobil (*1886*), *Ford* zaviedol *montážnu linku* (*1913*). Bratia *Wrightovci* vzlietli v roku *1903*. *Ján Bahýľ* patentoval *vrtuľník* (*1895*).
   - *Darwin* vysvetlil vznik druhov *prírodným výberom* (*1859*), *Mendel* v Brne objavil zákony *dedičnosti*.
-  - *Semmelweis* zaviedol umývanie rúk, *Pasteur* a *Koch* dokázali, že choroby spôsobujú *mikróby*. *Röntgen* objavil *lúče X* (*1895*) a *Marie Curie* *rádium* (*1898*).
+  - *Semmelweis* zaviedol umývanie rúk, *Pasteur* a~*Koch* dokázali, že choroby spôsobujú *mikróby*. *Röntgen* objavil *lúče X* (*1895*) a~*Marie Curie* *rádium* (*1898*).
 ]

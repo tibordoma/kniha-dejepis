@@ -201,7 +201,7 @@ Učenci zo Siene vzdelancov k písmu napísali vysvetlivky s príkladmi, _Hunmin
 
 Florencia bola v 15. storočí mestom s asi päťdesiatimi tisícmi obyvateľov, no patrila k najbohatším v Európe. Jej bohatstvo stálo na súkenníctve a bankovníctve. Florentskí bankári mali pobočky v Ríme, Londýne, Bruggách, Ženeve aj Avignone, požičiavali kráľom a pápežom a ich zlatý florén bol najuznávanejšou mincou Európy. Mesto bolo formálne republikou, no od roku 1434 ho fakticky ovládala bankárska rodina Mediciovcov. Cosimo de' Medici a jeho vnuk Lorenzo, nazývaný Veľkolepý, vládli bez titulov, cez spojencov v mestských úradoch, a míňali obrovské sumy na stavby, sochy, obrazy a knihy.
 
-Taliani ako prví začali vnímať svoju dobu ako niečo nové. Básnik Francesco Petrarca v 14. storočí opísal storočia po páde Ríma ako temné obdobie úpadku a vyzýval na návrat k jazyku a mysleniu starovekých autorov. Jeho nasledovníci, humanisti, sa zaujímali o _studia humanitatis_, štúdium ľudských vecí, teda gramatiku, rétoriku, dejiny, poéziu a morálnu filozofiu. Prehľadávali kláštorné knižnice a hľadali zabudnuté rukopisy antických autorov. Humanista Poggio Bracciolini v roku 1417 objavil v jednom nemeckom kláštore rukopis Lucretiovej básne _O podstate vecí_, ktorá bola stáročia zabudnutá a ktorá učila, že svet sa skladá z atómov. Grécki učenci, ktorí prišli na koncil do Florencie v roku 1439 a neskôr ako utečenci pred Osmanmi, učili Talianov grécky. Cosimo de' Medici dal preložiť do latinčiny všetky Platónove spisy. O storočie neskôr nazval maliar a životopisec umelcov Giorgio Vasari celé toto obdobie _rinascita_, znovuzrodenie, z čoho vzniklo francúzske slovo renesancia.
+Taliani ako prví začali vnímať svoju dobu ako niečo nové. Básnik Francesco Petrarca v 14. storočí opísal storočia po páde Ríma ako temné obdobie úpadku a vyzýval na návrat k jazyku a mysleniu starovekých autorov. Jeho nasledovníci, humanisti, sa zaujímali o~_studia humanitatis_, štúdium ľudských vecí, teda gramatiku, rétoriku, dejiny, poéziu a morálnu filozofiu. Prehľadávali kláštorné knižnice a hľadali zabudnuté rukopisy antických autorov. Humanista Poggio Bracciolini v roku 1417 objavil v jednom nemeckom kláštore rukopis Lucretiovej básne _O podstate vecí_, ktorá bola stáročia zabudnutá a ktorá učila, že svet sa skladá z atómov. Grécki učenci, ktorí prišli na koncil do Florencie v roku 1439 a neskôr ako utečenci pred Osmanmi, učili Talianov grécky. Cosimo de' Medici dal preložiť do latinčiny všetky Platónove spisy. O storočie neskôr nazval maliar a životopisec umelcov Giorgio Vasari celé toto obdobie _rinascita_, znovuzrodenie, z čoho vzniklo francúzske slovo renesancia.
 
 Umelci renesancie sa učili od antiky aj od prírody a chceli zobrazovať svet tak, ako ho vidí oko, a ľudí s ich skutočným telom a citmi. Zlatník a staviteľ Filippo Brunelleschi okolo roku 1415 ako prvý ukázal, ako sa na rovnej ploche dá presne zobraziť priestor. Namaľoval florentské baptistérium na malú dosku, do ktorej vyvŕtal otvor. Divák sa pozeral cez otvor zo zadnej strany dosky do zrkadla, ktoré držal pred ňou, a keď zrkadlo odtiahol, videl na tom istom mieste skutočné baptistérium. Obraz a skutočnosť do seba presne zapadali. Pravidlá lineárnej perspektívy, podľa ktorých sa všetky rovnobežky smerujúce od diváka zbiehajú do jedného úbežníka, potom spísal humanista Leon Battista Alberti a maliar Masaccio ich okolo roku 1427 použil na freske Svätej Trojice v kostole Santa Maria Novella. Ľudia, ktorí ju videli prvýkrát, vraj mali dojem, že v stene je diera do kaplnky.
 
@@ -223,6 +223,7 @@ Najväčším Brunelleschiho dielom je kupola florentského dómu Santa Maria de
 
 #figure(
   image("../obrazky/ch18/18-11-dom-florencia.jpg", width: 55%),
+  placement: auto,
   caption: [Kupola dómu Santa Maria del Fiore vo Florencii (1420 -- 1436) s mramorovou lucernou. Na vonkajšej škrupine z červených tehál vidno biele nárožné rebrá. Lešenie patrí k súčasnému reštaurovaniu fasády. Foto: Mariordo, CC~BY-SA~4.0],
 ) <fig:dom>
 
@@ -297,6 +298,7 @@ Mexikovia, ktorých dnes nazývame Aztékmi, prišli do kotliny ako jedni z posl
 
 #figure(
   image("../obrazky/ch18/18-16-tenochtitlan.jpg", width: 100%),
+  placement: auto,
   caption: [Tenochtitlan okolo roku 1500. Mesto na ostrove v jazere Texcoco spájali s pevninou hrádze, v jeho strede stál dvojitý Veľký chrám a okolo sa rozkladali kanály a polia chinampy (vytvorené pomocou AI)],
 ) <fig:tenochtitlan>
 
@@ -348,6 +350,7 @@ Inkovia boli vynikajúci stavitelia. Ich hradby a chrámy v Cuscu sú postavené
 
 #figure(
   image("../obrazky/ch18/18-19-machu-picchu.jpg", width: 58%),
+  placement: auto,
   caption: [Machu Picchu nad údolím rieky Urubamba v Peru, postavené zrejme okolo roku 1450. Na svahoch sú poľnohospodárske terasy, v pozadí vrch Huayna Picchu. Foto: T029248, voľné dielo],
 ) <fig:machupicchu>
 
@@ -404,11 +407,11 @@ Kolumbus vyplával 3. augusta 1492 z prístavu Palos s tromi loďami, Santa Mar�
 #zhrnutie[
   - *Osmani* sa z malého kniežatstva v Anatólii rozšírili na Balkán (*Kosovo 1389*, *Nikopol 1396*, *Varna 1444*). Ich silou boli *janičiari* odvádzaní systémom *devširme*.
   - *Mehmed~II.* dobyl *29. mája 1453* *Konštantínopol* pomocou obrích diel. Mesto sa ako *Istanbul* stalo hlavným mestom Osmanskej ríše.
-  - *Storočná vojna* (*1337 – 1453*) medzi Anglickom a Francúzskom: *Kresčak*, *Azincourt* a *anglický dlhý luk*, *Jana z Arku* oslobodila *Orléans* (*1429*) a bola upálená (*1431*). Vojnu rozhodli delá pri *Castillone*.
-  - *Johannes Gutenberg* vynašiel okolo roku *1450* tlač pohyblivými kovovými literami s *ručnou liacou formou*. Do roku 1500 vyšlo asi tridsaťtisíc diel, *inkunábul*.
+  - *Storočná vojna* (*1337 – 1453*) medzi Anglickom a Francúzskom: *Kresčak*, *Azincourt* a~*anglický dlhý luk*, *Jana z Arku* oslobodila *Orléans* (*1429*) a bola upálená (*1431*). Vojnu rozhodli delá pri *Castillone*.
+  - *Johannes Gutenberg* vynašiel okolo roku *1450* tlač pohyblivými kovovými literami s~*ručnou liacou formou*. Do roku 1500 vyšlo asi tridsaťtisíc diel, *inkunábul*.
   - V Kórei založil generál *Yi Seong-gye* v roku *1392* dynastiu *Joseon* s hlavným mestom *Hanyang* (Soul) a palácom *Gyeongbokgung*. Štát sa riadil *neokonfucianizmom*. Za kráľa *Sejonga Veľkého* (*1418 – 1450*) vznikli *zrážkomer*, vodné hodiny *Jang Yeong-sila* a kovové písmo *gabinja* a v roku *1446* bolo vyhlásené kórejské písmo *hangul*.
   - *Renesancia* sa zrodila vo *Florencii* *Mediciovcov*. *Brunelleschi* objavil *perspektívu* a postavil kupolu dómu bez lešenia.
   - *Leonardo da Vinci* (*1452 – 1519*) bol maliar (*Posledná večera*, *Mona Lisa*), anatóm, inžinier a vynálezca.
-  - *Aztékovia* postavili na jazere *Tenochtitlan* s *chinampami*. *Inkovia* vybudovali ríšu v Andách s cestami *Qhapaq Ñan* a záznamami *kipu*.
+  - *Aztékovia* postavili na jazere *Tenochtitlan* s~*chinampami*. *Inkovia* vybudovali ríšu v Andách s cestami *Qhapaq Ñan* a záznamami *kipu*.
   - *Portugalci* na *karavelách* preskúmali pobrežie Afriky (*Dias 1488*). *Kolumbus* doplával *12. októbra 1492* do *Ameriky*.
 ]

@@ -1149,7 +1149,8 @@
     <path d="M 271.01 398.16 L 271.01 371.93" clip-path="url(#pee3e00de6a)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_322">
-    <path d="M 47.52 572.79 L 18.04 561" clip-path="url(#pee3e00de6a)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
+    <path d="M 47.5200 572.7900
+L 29.4919 565.5800" clip-path="url(#pee3e00de6a)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_323">
     <path d="M 136.43 587.3 L 152.3 576.42" clip-path="url(#pee3e00de6a)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linejoin: miter"/>
