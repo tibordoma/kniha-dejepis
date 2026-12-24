@@ -78,6 +78,9 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 
 **Otvorené**
 
-- Venuša z Moravian: v knihe je kalendárny vek asi 27 000 rokov, prepočítaný z rádiouhlíkových 23 000. Zaužívaný údaj je nižší.
 - Kapitola 15, Na cestách: tapiséria z Bayeux je v Londýne do júla 2027, potom vetu upraviť.
 - Kapitola 39, popis košických železiarní: premenovanie na Nippon Steel Slovakia je len ohlásené.
+
+## [2026-12-24] úprava | Vek Venuše z Moravian
+
+- Na pokyn autora kniha uvádza oba údaje, 23 000 aj 27 000 rokov, a vysvetľuje, prečo sa líšia. Meranie: mamutie kosti z Moravian-Podkovice, 22 680 ± 400 BP (Ľ. Kaminská, SAV). Prepočet krivkou IntCal20: 26 100 – 27 700 rokov, vlastný výpočet, preto SPORNÉ.

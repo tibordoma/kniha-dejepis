@@ -7,7 +7,7 @@ Kapitola: [[kapitoly/kap-02-pravek]]. Licencie sú opísané z popisov v knihe, 
 | `ch02/02-03-chauvet-kone.jpg` | Thomas T | podľa popisu: CC BY-SA 2.0 | 1824×1840 | Kone, pratury a nosorožce z jaskyne Chauvet na verne zhotovenej replike v pavilóne Anthropos v Brne. … |
 | `ch02/02-01-ludske-druhy.svg` | – | vlastná kresba | SVG | Približné obdobia, z ktorých poznáme nálezy jednotlivých druhov ľudí a ich predchodcov. Sivou sú druhy mimo … |
 | `ch02/02-02-mapa-sirenie-cloveka.svg` | – | vlastná kresba | SVG | Šírenie človeka rozumného z Afriky do sveta. Dátumy sú približné a s novými nálezmi sa posúvajú |
-| `ch02/02-04-venusa-moravany.jpg` | – | licencia v popise chýba | 300×400 | Venuša z Moravian nad Váhom, vyrezaná z mamutieho kla pred asi 23 000 rokmi. Foto: Martin Hlauka (Pescan) |
+| `ch02/02-04-venusa-moravany.jpg` | – | licencia v popise chýba | 300×400 | Venuša z Moravian nad Váhom, vyrezaná z mamutieho kla. Jej vek sa uvádza ako 23 000 alebo 27 000 rokov. Foto: Martin Hlauka (Pescan) |
 | `ch02/02-06-karahan-tepe.jpg` | TobeyTravels | podľa popisu: CC BY-SA 4.0 | 1280×960 | Sieň s piliermi vysekanými do skaly v Karahan Tepe na juhovýchode Turecka, stará asi 11 000 rokov. Vpravo … |
 | `ch02/02-05-mapa-polnohospodarstvo.svg` | – | vlastná kresba | SVG | Hlavné centrá, v ktorých nezávisle vzniklo poľnohospodárstvo, s plodinami a približnou dobou vzniku. Šípka … |
 | `ch02/02-07-jomon-nadoba.jpg` | Netherzone | podľa popisu: CC BY-SA 4.0 | 1920×2560 | Nádoba kultúry Džómon so zdobením pripomínajúcim plamene. Japonskí lovci a zberači vyrábali keramiku … |

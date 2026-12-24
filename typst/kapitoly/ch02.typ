@@ -90,12 +90,12 @@ Najstaršie známe figurálne umenie sveta dnes nepochádza z Európy, ale z Ind
 
 Popri maľbách patria k najznámejším pamiatkam mladého paleolitu takzvané venuše -- sošky žien s výrazne zdôraznenými tvarmi, vyrezané z kameňa, kostí či mamutoviny alebo vymodelované z hliny. Našli sa od Francúzska až po Sibír a väčšina z nich vznikla v období pred 35~000 až 20~000 rokmi. Jednou z najznámejších je Venuša z Willendorfu v Rakúsku. Neďaleko nás leží moravské nálezisko Dolní Věstonice, odkiaľ pochádza Věstonická venuša, jedna z najstarších sošiek z pálenej hliny na svete.
 
-Svoju venušu má aj Slovensko. Pri Moravanoch nad Váhom neďaleko Piešťan sa v roku 1930 pri orbe našla drobná soška ženy vyrezaná z mamutieho kla, vysoká necelých osem centimetrov (obrázok~@fig:venusa). Venuša z Moravian je stará zrejme okolo 27~000 rokov, hoci sa pri nej zvyčajne uvádza o štyri tisícročia menej, lebo rádiouhlíkové roky nie sú celkom to isté čo kalendárne, a patrí k najvzácnejším pamiatkam na území Slovenska. Okolie Moravian, kde lovci mamutov opakovane táborili na svahoch nad Váhom, patrí k najbohatším paleolitickým náleziskám v strednej Európe.
+Svoju venušu má aj Slovensko. Pri Moravanoch nad Váhom neďaleko Piešťan sa v roku 1930 pri orbe našla drobná soška ženy vyrezaná z mamutieho kla, vysoká necelých osem centimetrov (obrázok~@fig:venusa). Venuša z Moravian patrí k najvzácnejším pamiatkam na území Slovenska, no v jej veku sa zdroje rozchádzajú. Zvyčajne sa uvádza asi 23~000 rokov, inde sa dočítate o 27~000. Obe čísla pritom vychádzajú z toho istého merania mamutích kostí z náleziska: prvé sú rádiouhlíkové roky, druhé tie isté roky prepočítané na kalendárne. Okolie Moravian, kde lovci mamutov opakovane táborili na svahoch nad Váhom, patrí k najbohatším paleolitickým náleziskám v strednej Európe.
 
 #figure(
   image("../obrazky/ch02/02-04-venusa-moravany.jpg", height: 7cm),
   placement: auto,
-  caption: [Venuša z Moravian nad Váhom, vyrezaná z mamutieho kla zrejme pred 27~000 rokmi. Foto: Martin Hlauka (Pescan)],
+  caption: [Venuša z Moravian nad Váhom, vyrezaná z mamutieho kla. Jej vek sa uvádza ako 23~000 alebo 27~000 rokov. Foto: Martin Hlauka (Pescan)],
 ) <fig:venusa>
 
 #na-cestach[
