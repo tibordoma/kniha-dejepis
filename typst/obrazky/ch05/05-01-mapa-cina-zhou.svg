@@ -238,7 +238,7 @@
      <use xlink:href="#Lato-Italic-75" transform="translate(130.609375 0)"/>
      <use xlink:href="#Lato-Italic-3b" transform="translate(162.96875 0)"/>
     </g>
-   </g><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(123.613767 94.459171) scale(0.062 -0.062)">
+   </g><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(123.613767 94.034) scale(0.062 -0.062)">
      <use xlink:href="#Lato-Bold-22"/>
      <use xlink:href="#Lato-Bold-1e" transform="translate(54.84375 0)"/>
      <use xlink:href="#Lato-Bold-21" transform="translate(116.75 0)"/>
@@ -248,7 +248,7 @@
      <use xlink:href="#Lato-Bold-28" transform="translate(383.796875 0)"/>
      <use xlink:href="#Lato-Bold-72c" transform="translate(447.5 0)"/>
     </g>
-    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(126.522923 100.292015) scale(0.062 -0.062)">
+    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(126.522923 100.717) scale(0.062 -0.062)">
      <use xlink:href="#Lato-Bold-1e"/>
      <use xlink:href="#Lato-Bold-15" transform="translate(61.90625 0)"/>
      <use xlink:href="#Lato-Bold-1b" transform="translate(111.3125 0)"/>
@@ -257,7 +257,7 @@
      <use xlink:href="#Lato-Bold-19" transform="translate(276.609375 0)"/>
      <use xlink:href="#Lato-Bold-3" transform="translate(353.65625 0)"/>
     </g>
-   </g><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(9.812885 153.559129) scale(0.062 -0.062)">
+   </g><g><g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(9.812885 153.159) scale(0.062 -0.062)">
      <use xlink:href="#Lato-Bold-24"/>
      <use xlink:href="#Lato-Bold-11" transform="translate(60 0)"/>
      <use xlink:href="#Lato-Bold-6" transform="translate(89.65625 0)"/>
@@ -275,7 +275,7 @@
      <use xlink:href="#Lato-Bold-19" transform="translate(855.28125 0)"/>
      <use xlink:href="#Lato-Bold-72c" transform="translate(932.328125 0)"/>
     </g>
-    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(27.751713 159.391973) scale(0.062 -0.062)">
+    <g style="fill: #ffffff; stroke: #ffffff; stroke-width: 1698; stroke-linejoin: round" transform="translate(27.751713 159.793) scale(0.062 -0.062)">
      <use xlink:href="#Lato-Bold-1e"/>
      <use xlink:href="#Lato-Bold-15" transform="translate(61.90625 0)"/>
      <use xlink:href="#Lato-Bold-1b" transform="translate(111.3125 0)"/>
@@ -629,7 +629,7 @@
    </g>
    <g id="text_14">
     <!-- SPRAŠOVÁ -->
-    <g style="fill: #6b655e" transform="translate(123.613767 94.459171) scale(0.062 -0.062)">
+    <g style="fill: #6b655e" transform="translate(123.613767 94.034) scale(0.062 -0.062)">
      <defs>
       <path id="Lato-Bold-22" d="M 2979 3786 Q 2941 3718 2897 3688 Q 2854 3658 2790 3658 Q 2723 3658 2644 3707 Q 2566 3757 2457 3817 Q 2349 3878 2203 3928 Q 2058 3978 1859 3978 Q 1680 3978 1545 3934 Q 1411 3891 1320 3814 Q 1229 3738 1184 3630 Q 1139 3523 1139 3395 Q 1139 3232 1230 3123 Q 1322 3014 1472 2937 Q 1622 2861 1814 2800 Q 2006 2739 2208 2670 Q 2410 2602 2602 2510 Q 2794 2419 2944 2280 Q 3094 2141 3185 1939 Q 3277 1738 3277 1450 Q 3277 1136 3169 862 Q 3062 589 2856 385 Q 2650 182 2352 65 Q 2054 -51 1670 -51 Q 1450 -51 1235 -8 Q 1021 35 824 115 Q 627 195 454 307 Q 282 419 147 557 L 400 970 Q 432 1014 483 1044 Q 534 1075 592 1075 Q 672 1075 765 1009 Q 858 944 986 864 Q 1114 784 1285 718 Q 1456 653 1696 653 Q 2064 653 2265 827 Q 2467 1002 2467 1328 Q 2467 1510 2376 1625 Q 2285 1741 2134 1819 Q 1984 1898 1792 1952 Q 1600 2006 1401 2070 Q 1203 2134 1011 2224 Q 819 2314 668 2458 Q 518 2602 427 2818 Q 336 3034 336 3350 Q 336 3603 437 3843 Q 538 4083 730 4268 Q 922 4454 1203 4566 Q 1485 4678 1850 4678 Q 2259 4678 2604 4550 Q 2950 4422 3194 4192 L 2979 3786 z" transform="scale(0.015625)"/>
       <path id="Lato-Bold-1e" d="M 2019 2301 Q 2256 2301 2432 2360 Q 2608 2419 2725 2529 Q 2842 2640 2899 2798 Q 2957 2957 2957 3152 Q 2957 3338 2899 3488 Q 2842 3638 2726 3744 Q 2611 3850 2435 3906 Q 2259 3962 2019 3962 L 1376 3962 L 1376 2301 L 2019 2301 z M 2019 4627 Q 2483 4627 2822 4518 Q 3162 4410 3382 4214 Q 3603 4019 3710 3747 Q 3818 3475 3818 3152 Q 3818 2816 3706 2536 Q 3594 2256 3370 2054 Q 3146 1853 2808 1741 Q 2470 1629 2019 1629 L 1376 1629 L 1376 0 L 515 0 L 515 4627 L 2019 4627 z" transform="scale(0.015625)"/>
@@ -647,7 +647,7 @@
      <use xlink:href="#Lato-Bold-72c" transform="translate(447.5 0)"/>
     </g>
     <!-- PLOŠINA -->
-    <g style="fill: #6b655e" transform="translate(126.522923 100.292015) scale(0.062 -0.062)">
+    <g style="fill: #6b655e" transform="translate(126.522923 100.717) scale(0.062 -0.062)">
      <defs>
       <path id="Lato-Bold-15" d="M 3226 710 L 3226 0 L 515 0 L 515 4627 L 1376 4627 L 1376 710 L 3226 710 z" transform="scale(0.015625)"/>
      </defs>
@@ -662,7 +662,7 @@
    </g>
    <g id="text_15">
     <!-- TIBETSKÁ NÁHORNÁ -->
-    <g style="fill: #6b655e" transform="translate(9.812885 153.559129) scale(0.062 -0.062)">
+    <g style="fill: #6b655e" transform="translate(9.812885 153.159) scale(0.062 -0.062)">
      <defs>
       <path id="Lato-Bold-24" d="M 3747 3920 L 2352 3920 L 2352 0 L 1491 0 L 1491 3920 L 96 3920 L 96 4627 L 3747 4627 L 3747 3920 z" transform="scale(0.015625)"/>
       <path id="Lato-Bold-6" d="M 2246 672 Q 2486 672 2649 729 Q 2813 787 2910 883 Q 3008 979 3051 1107 Q 3094 1235 3094 1379 Q 3094 1530 3046 1650 Q 2998 1770 2896 1854 Q 2794 1939 2632 1984 Q 2470 2029 2243 2029 L 1376 2029 L 1376 672 L 2246 672 z M 1376 3962 L 1376 2624 L 2061 2624 Q 2502 2624 2728 2784 Q 2954 2944 2954 3293 Q 2954 3654 2749 3808 Q 2544 3962 2109 3962 L 1376 3962 z M 2109 4627 Q 2563 4627 2886 4540 Q 3210 4454 3416 4294 Q 3622 4134 3718 3907 Q 3814 3680 3814 3395 Q 3814 3232 3766 3083 Q 3718 2934 3617 2804 Q 3517 2675 3361 2569 Q 3206 2464 2992 2390 Q 3946 2176 3946 1360 Q 3946 1066 3834 816 Q 3722 566 3507 385 Q 3293 205 2979 102 Q 2666 0 2262 0 L 515 0 L 515 4627 L 2109 4627 z" transform="scale(0.015625)"/>
@@ -687,7 +687,7 @@
      <use xlink:href="#Lato-Bold-72c" transform="translate(932.328125 0)"/>
     </g>
     <!-- PLOŠINA -->
-    <g style="fill: #6b655e" transform="translate(27.751713 159.391973) scale(0.062 -0.062)">
+    <g style="fill: #6b655e" transform="translate(27.751713 159.793) scale(0.062 -0.062)">
      <use xlink:href="#Lato-Bold-1e"/>
      <use xlink:href="#Lato-Bold-15" transform="translate(61.90625 0)"/>
      <use xlink:href="#Lato-Bold-1b" transform="translate(111.3125 0)"/>

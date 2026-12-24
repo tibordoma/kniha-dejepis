@@ -375,7 +375,7 @@ Kým sa Gréci hádali o to, ako spravovať svoje malé obce, na východe vyrás
 
 #mapa(
   image("../obrazky/ch06/06-09-mapa-perzia.svg", width: 100%),
-  [Perzská ríša v čase najväčšieho rozsahu za Dareia~I. a Kráľovská cesta zo Sárd do Súz. Hranice sú len približné],
+  [Perzská ríša v čase najväčšieho rozsahu za Dareia~I. a Kráľovská cesta zo Sárd do Súz. Patrila k nej aj Trácia a Macedónia, ktorej kráľ sa Peržanom podriadil okolo roku 512 pred~n.~l. Hranice sú len približné],
 ) <map:perzia>
 
 Kýros sa do pamäti národov zapísal nezvyčajne dobre: podrobeným ponechával ich bohov, zvyky aj miestnych vládcov, ak sa podriadili. Judejcom, ktorých do Babylonu odvliekol Nabukadnezar, dovolil vrátiť sa domov a obnoviť jeruzalemský chrám, a preto ho prorok Izaiáš nazýva Hospodinovým pomazaným -- jediného nežida v Biblii. Grécky spisovateľ Xenofón o ňom neskôr napísal román o výchove ideálneho panovníka. Kýros podľa Herodota zahynul v roku 530 pred~n.~l. vo vojne s kočovnými Massagetmi pri Kaspickom mori a jeho skromná kamenná hrobka v Pasargadách stojí dodnes.

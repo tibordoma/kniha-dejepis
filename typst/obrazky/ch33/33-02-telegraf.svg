@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.92pt" height="387.1584pt" viewBox="0 0 457.92 387.1584" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="457.92pt" height="387.1584pt" viewBox="0 0 457.92 387.1584" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -462,8 +461,7 @@
     <path d="M 427.92 52.87 L 429.92 53.87 L 427.92 54.87 z" clip-path="url(#p9b84c0bf29)" style="fill: #2e4a62; stroke: #2e4a62; stroke-width: 0.8; stroke-linecap: round"/>
    </g>
    <g id="line2d_34">
-    <path d="M 25.4500 106.5900
-L 15.4715 64.0800" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 25.4500 106.5900 L 15.4715 64.0800" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_35">
     <path d="M 35.73 168.18 L 54.32 167.27" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
@@ -472,30 +470,25 @@ L 15.4715 64.0800" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a8
     <path d="M 23.48 176.34 L 29.83 184.05" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_37">
-    <path d="M 238.4900 101.9500
-L 229.3739 60.9400" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 238.4900 101.9500 L 229.3739 60.9400" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_38">
     <path d="M 229.87 176.34 L 237.58 184.05" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_39">
-    <path d="M 301.5400 171.8100
-L 291.0831 179.8700" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 301.5400 171.8100 L 291.0831 179.8700" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_40">
     <path d="M 332.38 115.56 L 367.31 113.75" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_41">
-    <path d="M 319.6800 76.5500
-L 319.6800 55.9300" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 319.6800 76.5500 L 319.6800 55.9300" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_42">
-    <path d="M 381.3700 70.2000
-L 370.3539 87.9700" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 381.3700 70.2000 L 370.3539 87.9700" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="line2d_43">
-    <path d="M 437.6200 60.2200
-L 446.7920 40.0400" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
+    <path d="M 437.6200 60.2200 L 446.7920 40.0400" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a837a; stroke-width: 0.5; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <!-- Morseov telegraf (1844) – princíp (zjednodušene) -->
@@ -738,7 +731,7 @@ L 446.7920 40.0400" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a
    </g>
    <g id="text_7">
     <!-- desiatky až -->
-    <g style="fill: #8a837a" transform="translate(151.334937 89.7526) scale(0.068 -0.068)">
+    <g style="fill: #8a837a" transform="translate(151.334937 89.556) scale(0.068 -0.068)">
      <defs>
       <path id="Lato-Regular-62" d="M 1053 3242 L 1053 0 L 483 0 L 483 3242 L 1053 3242 z M 1174 4259 Q 1174 4176 1140 4104 Q 1107 4032 1051 3976 Q 995 3920 920 3888 Q 845 3856 762 3856 Q 678 3856 606 3888 Q 534 3920 480 3976 Q 426 4032 394 4104 Q 362 4176 362 4259 Q 362 4342 394 4417 Q 426 4493 480 4549 Q 534 4605 606 4637 Q 678 4669 762 4669 Q 845 4669 920 4637 Q 995 4605 1051 4549 Q 1107 4493 1140 4417 Q 1174 4342 1174 4259 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-2d" d="M 2208 1459 Q 1814 1446 1537 1396 Q 1261 1347 1086 1267 Q 912 1187 833 1078 Q 755 970 755 835 Q 755 707 796 614 Q 838 522 910 462 Q 982 403 1080 376 Q 1178 349 1290 349 Q 1440 349 1565 379 Q 1690 410 1800 467 Q 1910 525 2011 605 Q 2112 685 2208 787 L 2208 1459 z M 368 2784 Q 637 3043 947 3171 Q 1258 3299 1635 3299 Q 1907 3299 2118 3209 Q 2330 3120 2474 2960 Q 2618 2800 2691 2573 Q 2765 2346 2765 2074 L 2765 0 L 2512 0 Q 2429 0 2384 27 Q 2339 54 2314 134 L 2250 442 Q 2122 323 2000 232 Q 1878 141 1744 78 Q 1610 16 1458 -17 Q 1306 -51 1120 -51 Q 931 -51 764 1 Q 598 54 475 160 Q 352 266 280 427 Q 208 589 208 810 Q 208 1002 313 1179 Q 419 1357 656 1494 Q 893 1632 1273 1720 Q 1654 1808 2208 1821 L 2208 2074 Q 2208 2451 2045 2644 Q 1882 2838 1568 2838 Q 1357 2838 1214 2785 Q 1072 2733 968 2667 Q 864 2602 789 2549 Q 714 2496 640 2496 Q 582 2496 540 2526 Q 499 2557 470 2602 L 368 2784 z" transform="scale(0.015625)"/>
@@ -759,7 +752,7 @@ L 446.7920 40.0400" clip-path="url(#p9b84c0bf29)" style="fill: none; stroke: #8a
      <use xlink:href="#Lato-Regular-9f4" transform="translate(436.828125 0)"/>
     </g>
     <!-- stovky km -->
-    <g style="fill: #8a837a" transform="translate(152.617375 96.8926) scale(0.068 -0.068)">
+    <g style="fill: #8a837a" transform="translate(152.617375 97.090) scale(0.068 -0.068)">
      <use xlink:href="#Lato-Regular-76"/>
      <use xlink:href="#Lato-Regular-7c" transform="translate(43.296875 0)"/>
      <use xlink:href="#Lato-Regular-6f" transform="translate(78.890625 0)"/>

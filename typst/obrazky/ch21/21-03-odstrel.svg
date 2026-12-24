@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="415.8pt" height="185.463673pt" viewBox="0 0 415.8 185.463673" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="415.8pt" height="185.463673pt" viewBox="0 0 415.8 185.463673" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -418,7 +417,7 @@
    </g>
    <g id="text_6">
     <!-- vývrt Ø 3 – 4 cm, -->
-    <g style="fill: #3a3530" transform="translate(184.358712 161.26394) scale(0.0655 -0.0655)">
+    <g style="fill: #3a3530" transform="translate(184.358712 160.905) scale(0.0655 -0.0655)">
      <defs>
       <path id="Lato-Regular-9e5" d="M 3248 3242 L 1440 -957 Q 1411 -1021 1368 -1059 Q 1325 -1098 1235 -1098 L 813 -1098 L 1405 189 L 67 3242 L 560 3242 Q 634 3242 677 3205 Q 720 3168 736 3123 L 1603 1082 Q 1654 947 1690 800 Q 1734 950 1786 1085 L 2627 3123 Q 2646 3174 2692 3208 Q 2739 3242 2797 3242 L 3248 3242 z M 2665 4637 L 1920 3811 Q 1875 3763 1831 3742 Q 1788 3722 1721 3722 L 1382 3722 L 1856 4496 Q 1900 4570 1953 4603 Q 2006 4637 2108 4637 L 2665 4637 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-1c" d="M 1690 714 Q 2061 490 2560 490 Q 2931 490 3232 613 Q 3533 736 3744 968 Q 3955 1200 4070 1534 Q 4186 1869 4186 2291 Q 4186 2694 4082 3016 Q 3978 3338 3786 3568 L 1690 714 z M 3504 3827 Q 3312 3962 3075 4030 Q 2838 4099 2560 4099 Q 2192 4099 1891 3974 Q 1590 3850 1377 3618 Q 1165 3386 1049 3050 Q 934 2714 934 2291 Q 934 1859 1054 1521 Q 1174 1184 1395 950 L 3504 3827 z M 4134 4042 Q 4464 3728 4643 3283 Q 4822 2838 4822 2291 Q 4822 1776 4659 1345 Q 4496 915 4198 604 Q 3901 294 3483 123 Q 3066 -48 2560 -48 Q 2218 -48 1917 32 Q 1616 112 1360 262 L 1040 -173 Q 973 -269 878 -309 Q 784 -349 691 -349 L 442 -349 L 1053 483 Q 694 797 497 1257 Q 301 1718 301 2291 Q 301 2806 464 3236 Q 627 3667 924 3979 Q 1222 4291 1638 4464 Q 2054 4637 2560 4637 Q 2928 4637 3249 4544 Q 3571 4451 3837 4278 L 4096 4634 Q 4160 4720 4211 4757 Q 4262 4794 4365 4794 L 4685 4794 L 4134 4042 z" transform="scale(0.015625)"/>
@@ -446,7 +445,7 @@
      <use xlink:href="#Lato-Regular-137" transform="translate(739 0)"/>
     </g>
     <!-- hĺbka 0,5 – 1 m -->
-    <g style="fill: #3a3530" transform="translate(187.191076 168.838913) scale(0.0655 -0.0655)">
+    <g style="fill: #3a3530" transform="translate(187.191076 169.197) scale(0.0655 -0.0655)">
      <defs>
       <path id="Lato-Regular-5f" d="M 1024 2810 Q 1232 3030 1485 3161 Q 1738 3293 2067 3293 Q 2333 3293 2536 3205 Q 2739 3117 2875 2955 Q 3011 2794 3081 2566 Q 3152 2339 3152 2064 L 3152 0 L 2579 0 L 2579 2064 Q 2579 2432 2411 2635 Q 2243 2838 1901 2838 Q 1648 2838 1429 2716 Q 1210 2595 1024 2387 L 1024 0 L 451 0 L 451 4714 L 1024 4714 L 1024 2810 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-93a" d="M 1040 4714 L 1040 0 L 470 0 L 470 4714 L 1040 4714 z M 1971 5926 L 928 5011 Q 880 4966 835 4956 Q 790 4947 726 4947 L 316 4947 L 1056 5824 Q 1110 5894 1166 5910 Q 1222 5926 1328 5926 L 1971 5926 z" transform="scale(0.015625)"/>

@@ -45,11 +45,11 @@
     <path d="M 26.85 141.33 L 27.14 140.94 L 31.25 138.54 L 32.77 138.15 L 33.72 138.41 L 34.92 138.49 L 35.49 137.72 L 36.17 137.22 L 36.59 136.59 L 37.33 135.89 L 39.47 135.89 L 43.92 135 L 43.37 135.57 L 39.3 136.68 L 40.95 137.05 L 42.72 136.71 L 44.74 136.59 L 45.16 135.98 L 45.54 134.79 L 45.84 134.71 L 46.19 134.74 L 47.25 135.03 L 51.12 137.26 L 52.13 137.41 L 55.09 136.66 L 55.68 136.49 L 56.56 137.15 L 58.46 139.65 L 57.72 139.53 L 55.65 137.34 L 55.38 138.32 L 53.94 139.93 L 55.46 140.83 L 56.76 141.22 L 57.38 142.25 L 57.74 143.16 L 59.06 142.9 L 60.09 141.82 L 59.67 141.11 L 59.37 140.41 L 59.82 140.42 L 60.65 141.07 L 63.02 143.5 L 63.87 144.05 L 64.85 144.06 L 67.03 143.59 L 67.6 143.74 L 70.45 143.15 L 70.76 143.8 L 71.15 144.43 L 73.46 143.94 L 77.01 144.22 L 79.99 143.72 L 82.42 142.66 L 83.7 143 L 63.25 150.74 L 51.31 158.3 L 46.2 172.23 L 42.27 186.27 L 49.7 202.87 L 63 214.15 L 63.36 225.74 L 54.1 226.4 L 51.09 216 L 38.29 200.32 L 34.96 182.64 L 39.1 167.19 L 34.07 155.12 L 26.85 141.33" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 2.7,1.8; stroke-dashoffset: 0; stroke: #9a6a16; stroke-width: 0.9"/>
    </g>
    <g id="LineCollection_3">
-    <path d="M 107.92 84.46 L 114.7 67.88 L 139.45 57.36 L 168.27 55.07 L 194.74 59.36 L 217.19 77.64 L 234.53 100.05 L 257.12 119.05 L 273 138.16 L 276.68 155.16 L 271.23 158.82 L 267.53 157.11 L 267.15 156.76 L 266.8 156.21 L 267.36 155.82 L 267.93 155.66 L 269.12 156.03 L 269.8 155.46 L 269.47 154.61 L 268.28 154.16 L 266.68 154.32 L 267.17 155.08 L 265.7 155.93 L 265.45 156.97 L 265.75 158.17 L 266 159.9 L 265.42 160.76 L 265 161.19 L 262.99 161.41 L 262.09 162.24 L 261.47 162.45 L 260.37 162.87 L 259.1 162.67 L 256.38 161.62 L 255.53 161.62 L 254.43 162.16 L 254.43 162.23 L 247.03 159.82 L 229.38 154.84 L 206.74 139.69 L 182.18 121.31 L 155.88 103.86 L 132.23 97.46 L 108.05 88.2 L 108.32 87.38 L 108.08 86.29 L 108.08 85.54 L 107.97 84.53 L 107.92 84.46" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 7.5,3; stroke-dashoffset: 0; stroke: #b5532f; stroke-width: 1.5"/>
-    <path d="M 256.63 162.94 L 256.67 162.78 L 256.97 162.46 L 257.54 163.05 L 257.72 163.28 L 256.63 162.94" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 7.5,3; stroke-dashoffset: 0; stroke: #b5532f; stroke-width: 1.5"/>
+    <path d="M 107.90 84.87 L 114.64 67.94 L 127.06 62.76 L 139.37 57.44 L 153.78 56.38 L 168.16 55.14 L 181.37 57.35 L 194.63 59.42 L 217.11 77.67 L 234.50 100.04 L 257.14 119.00 L 273.08 138.08 L 275.41 153.02 L 269.03 159.93 L 261.79 163.99 L 253.58 163.03 L 247.16 159.78 L 229.49 154.81 L 206.80 139.69 L 194.41 130.57 L 182.19 121.33 L 168.94 112.68 L 155.87 103.90 L 144.01 100.75 L 132.20 97.50 L 120.21 93.05 L 108.29 88.49 L 107.90 84.87 z" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 7.5,3; stroke-dashoffset: 0; stroke: #b5532f; stroke-width: 1.5"/>
+    <path d="" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 7.5,3; stroke-dashoffset: 0; stroke: #b5532f; stroke-width: 1.5"/>
    </g>
    <g id="LineCollection_4">
-    <path d="M 160.82 92.44 L 170.38 79.6 L 191.42 73.82 L 206.79 83.67 L 220.16 97.7 L 232.79 115.94 L 245.89 136.9 L 254.18 153.71 L 247.03 159.82 L 229.38 154.84 L 209.22 141.08 L 187.01 121.29 L 165.43 104 L 160.82 92.44" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 2.25,2.25; stroke-dashoffset: 0; stroke: #2e4a62; stroke-width: 1.5"/>
+    <path d="M 160.79 92.48 L 170.33 78.21 L 191.27 68.10 L 206.62 79.38 L 220.07 96.27 L 232.80 115.92 L 245.96 136.86 L 254.29 153.65 L 247.16 159.78 L 229.49 154.81 L 209.29 141.07 L 187.03 121.31 L 165.41 104.03 L 160.79 92.48 z" clip-path="url(#p521825bb03)" style="fill: none; stroke-dasharray: 2.25,2.25; stroke-dashoffset: 0; stroke: #2e4a62; stroke-width: 1.5"/>
    </g>
    <g id="patch_3">
     <path d="M 2.99 256.46 L 2.99 1.44" style="fill: none; stroke: #b9b2a6; stroke-width: 0.6; stroke-linejoin: miter; stroke-linecap: square"/>
@@ -646,7 +646,7 @@
      <path d="M 191.23 219.6 L 197.43 219.6 L 203.63 219.6" style="fill: none; stroke-dasharray: 7.5,3; stroke-dashoffset: 0; stroke: #b5532f; stroke-width: 1.5"/>
     </g>
     <g id="text_15">
-     <!-- Akkadská ríša (asi 2300 pred n. l.) -->
+     <!-- Akkadská ríša (asi 2250 pred n. l.) -->
      <g transform="translate(208.591371 221.775) scale(0.062 -0.062)">
       <defs>
        <path id="Lato-Regular-3" d="M 3021 1702 L 2301 3568 Q 2269 3651 2233 3761 Q 2198 3872 2166 3997 Q 2099 3738 2029 3565 L 1309 1702 L 3021 1702 z M 4314 0 L 3834 0 Q 3750 0 3699 41 Q 3648 83 3622 147 L 3194 1254 L 1136 1254 L 707 147 Q 688 90 633 45 Q 579 0 499 0 L 19 0 L 1853 4586 L 2480 4586 L 4314 0 z" transform="scale(0.015625)"/>
@@ -691,8 +691,8 @@
       <use xlink:href="#Lato-Regular-62" transform="translate(743.03125 0)"/>
       <use xlink:href="#Lato-Regular-2" transform="translate(767.03125 0)"/>
       <use xlink:href="#Lato-Regular-191" transform="translate(792.625 0)"/>
-      <use xlink:href="#Lato-Regular-192" transform="translate(850.625 0)"/>
-      <use xlink:href="#Lato-Regular-18f" transform="translate(908.625 0)"/>
+      <use xlink:href="#Lato-Regular-191" transform="translate(850.625 0)"/>
+      <use xlink:href="#Lato-Regular-194" transform="translate(908.625 0)"/>
       <use xlink:href="#Lato-Regular-18f" transform="translate(966.625 0)"/>
       <use xlink:href="#Lato-Regular-2" transform="translate(1024.625 0)"/>
       <use xlink:href="#Lato-Regular-72" transform="translate(1050.21875 0)"/>

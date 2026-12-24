@@ -32,6 +32,7 @@ Mehmed~II., Muradov syn, sa stal sultánom v roku 1451 ako devätnásťročný. 
 
 #mapa(
   image("../obrazky/ch18/18-01-mapa-osmani.svg", width: 100%),
+  placement: auto,
   [Rast Osmanskej ríše od roku 1300 po rok 1500 s najdôležitejšími bitkami. Okolo roku 1400 je zachytená tesne pred porážkou pri Ankare, po ktorej v Anatólii nakrátko prišla o väčšinu dobytých území. Valašsko, Moldavsko a Krymský chanát mali vlastných vládcov, no sultánovi platili tribút alebo ho uznávali za svojho pána],
 ) <map:osmani>
 
@@ -62,6 +63,7 @@ Po sedemtýždňovom ostreľovaní zaútočil Mehmed 29. mája pred svitaním. N
 
 #figure(
   image("../obrazky/ch18/18-04-mehmed.jpg", width: 42%),
+  placement: auto,
   caption: [Sultán Mehmed~II. na portréte benátskeho maliara Gentile Belliniho z roku 1480. Sultán si maliara vyžiadal od Benátok a Bellini žil na jeho dvore v Istanbule vyše roka. Národná galéria v Londýne. Voľné dielo],
 ) <fig:mehmed>
 

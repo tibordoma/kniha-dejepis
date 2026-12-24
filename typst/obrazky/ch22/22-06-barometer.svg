@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.278629pt" height="201.7152pt" viewBox="0 0 446.278629 201.7152" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="446.278629pt" height="201.7152pt" viewBox="0 0 446.278629 201.7152" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -47,7 +46,7 @@
    </g>
    <g id="text_1">
     <!-- prázdno -->
-    <g style="fill: #3a3530" transform="translate(67.9584 24.115179) scale(0.071 -0.071)">
+    <g style="fill: #3a3530" transform="translate(67.9584 23.864) scale(0.071 -0.071)">
      <defs>
       <path id="Lato-Regular-72" d="M 1024 781 Q 1181 570 1366 483 Q 1552 397 1782 397 Q 2237 397 2480 720 Q 2723 1043 2723 1642 Q 2723 1958 2667 2185 Q 2611 2413 2505 2558 Q 2400 2704 2246 2771 Q 2093 2838 1898 2838 Q 1619 2838 1409 2710 Q 1200 2582 1024 2349 L 1024 781 z M 995 2739 Q 1200 2992 1469 3145 Q 1738 3299 2083 3299 Q 2365 3299 2592 3192 Q 2819 3085 2979 2875 Q 3139 2666 3225 2355 Q 3312 2045 3312 1642 Q 3312 1283 3216 974 Q 3120 666 2939 440 Q 2758 214 2497 84 Q 2237 -45 1910 -45 Q 1613 -45 1400 56 Q 1187 157 1024 336 L 1024 -1098 L 451 -1098 L 451 3242 L 794 3242 Q 915 3242 944 3123 L 995 2739 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-75" d="M 992 2592 Q 1146 2925 1370 3112 Q 1594 3299 1917 3299 Q 2019 3299 2113 3276 Q 2208 3254 2282 3206 L 2240 2781 Q 2221 2701 2144 2701 Q 2099 2701 2012 2720 Q 1926 2739 1818 2739 Q 1664 2739 1544 2694 Q 1424 2650 1329 2562 Q 1235 2474 1160 2344 Q 1085 2214 1024 2048 L 1024 0 L 451 0 L 451 3242 L 778 3242 Q 870 3242 905 3206 Q 941 3171 954 3085 L 992 2592 z" transform="scale(0.015625)"/>
@@ -66,7 +65,7 @@
      <use xlink:href="#Lato-Regular-6f" transform="translate(297.5625 0)"/>
     </g>
     <!-- (vákuum) -->
-    <g style="fill: #3a3530" transform="translate(67.9584 31.442046) scale(0.071 -0.071)">
+    <g style="fill: #3a3530" transform="translate(67.9584 31.693) scale(0.071 -0.071)">
      <defs>
       <path id="Lato-Regular-150" d="M 784 2013 Q 784 1328 958 681 Q 1133 35 1469 -547 Q 1520 -646 1494 -699 Q 1469 -752 1421 -784 L 1168 -938 Q 928 -570 760 -208 Q 592 154 488 518 Q 384 883 336 1252 Q 288 1622 288 2013 Q 288 2400 336 2771 Q 384 3142 488 3505 Q 592 3869 760 4230 Q 928 4592 1168 4963 L 1421 4806 Q 1469 4774 1494 4721 Q 1520 4669 1469 4573 Q 1133 3990 958 3344 Q 784 2698 784 2013 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-88" d="M 3229 3242 L 1907 0 L 1395 0 L 74 3242 L 538 3242 Q 608 3242 653 3206 Q 698 3171 714 3123 L 1536 1037 Q 1574 918 1603 806 Q 1632 694 1658 582 Q 1683 694 1712 806 Q 1741 918 1782 1037 L 2614 3123 Q 2634 3174 2678 3208 Q 2723 3242 2784 3242 L 3229 3242 z" transform="scale(0.015625)"/>

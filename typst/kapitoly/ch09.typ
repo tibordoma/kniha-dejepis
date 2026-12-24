@@ -88,7 +88,7 @@ V roku 114 sa Traián vypravil proti Parthom, dobyl Arménsko a Mezopotámiu, vs
   supplement: [Mapa],
   gap: 1.5em,
   placement: auto,
-  caption: [Rímska ríša v roku 117 n.~l., v čase svojho najväčšieho rozsahu. Hranicu na Rýne a Dunaji strážil limes, sústava pevností a strážnych veží],
+  caption: [Rímska ríša v roku 117 n.~l., v čase svojho najväčšieho rozsahu. Hranicu na Rýne a Dunaji strážil limes, sústava pevností a strážnych veží. Hadriánov val v~Británii pribudol až od roku 122],
 ) <map:risa>
 
 Jeho nástupca Hadrián pochopil, že ríša je príliš veľká: Mezopotámiu a Arménsko vydal Parthom a namiesto výbojov sa sústredil na obranu toho, čo Rím mal. Väčšinu svojej vlády strávil na cestách: navštívil takmer všetky provincie, kontroloval pevnosti, cvičil s vojakmi a jedol s nimi ich jedlo. V Británii dal od roku 122 postaviť naprieč ostrovom múr dlhý osemdesiat rímskych míľ, asi stosedemnásť kilometrov, spočiatku sčasti z drnu, neskôr celý kamenný, s pevnosťami, strážnymi vežami a bránami (obrázok~@fig:hadrianov-val). Hadriánov val neslúžil ako neprekonateľná hradba, ale ako hranica, ktorá kontrolovala pohyb ľudí a obchod a ukazovala, kde sa končí rímsky svet. Na pevnine strážil hranicu limes, ktorý tvorili rieky, valy, palisády a reťaz pevností a strážnych veží. Hadrián bol vášnivý obdivovateľ gréckej kultúry, ako prvý cisár nosil bradu podľa vzoru gréckych filozofov, písal básne a sám navrhoval stavby. Jeho ľúbostný vzťah s mladým Grékom Antinoom, ktorý sa v roku 130 utopil v Níle, nevzbudzoval medzi súčasníkmi pohoršenie. Pohoršovalo ich skôr to, ako cisár po jeho smrti smútil: založil na jeho počesť mesto v Egypte a dal Antinoa uctievať ako boha.

@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="404.64pt" height="149.924987pt" viewBox="0 0 404.64 149.924987" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="404.64pt" height="149.924987pt" viewBox="0 0 404.64 149.924987" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -207,7 +206,7 @@
    </g>
    <g id="text_4">
     <!-- 2. protizávažie padá, -->
-    <g style="fill: #3a3530" transform="translate(164.466356 6.678234) scale(0.066 -0.066)">
+    <g style="fill: #3a3530" transform="translate(164.466356 6.439) scale(0.066 -0.066)">
      <defs>
       <path id="Lato-Bold-191" d="M 3139 736 Q 3267 736 3342 664 Q 3418 592 3418 474 L 3418 0 L 243 0 L 243 262 Q 243 342 276 430 Q 310 518 384 589 L 1789 1997 Q 1965 2176 2104 2339 Q 2243 2502 2336 2662 Q 2429 2822 2478 2987 Q 2528 3152 2528 3334 Q 2528 3501 2480 3627 Q 2432 3754 2344 3840 Q 2256 3926 2133 3969 Q 2010 4013 1856 4013 Q 1715 4013 1595 3973 Q 1475 3933 1382 3861 Q 1290 3789 1226 3693 Q 1162 3597 1130 3482 Q 1075 3334 988 3286 Q 902 3238 739 3264 L 323 3338 Q 371 3670 508 3921 Q 646 4173 852 4341 Q 1059 4509 1326 4593 Q 1594 4678 1901 4678 Q 2221 4678 2486 4584 Q 2752 4490 2941 4317 Q 3130 4144 3235 3901 Q 3341 3658 3341 3360 Q 3341 3104 3265 2886 Q 3190 2669 3064 2470 Q 2938 2272 2768 2086 Q 2598 1901 2413 1709 L 1370 643 Q 1520 688 1669 712 Q 1818 736 1952 736 L 3139 736 z" transform="scale(0.015625)"/>
       <path id="Lato-Bold-37" d="M 2451 2445 Q 2317 2608 2158 2675 Q 2000 2742 1818 2742 Q 1638 2742 1494 2675 Q 1350 2608 1248 2472 Q 1146 2336 1091 2126 Q 1037 1917 1037 1632 Q 1037 1344 1083 1144 Q 1130 944 1216 817 Q 1302 691 1427 635 Q 1552 579 1706 579 Q 1952 579 2125 681 Q 2298 784 2451 973 L 2451 2445 z M 3242 4755 L 3242 0 L 2758 0 Q 2602 0 2560 144 L 2493 461 Q 2294 234 2036 93 Q 1779 -48 1437 -48 Q 1168 -48 944 64 Q 720 176 558 389 Q 397 602 309 915 Q 221 1229 221 1632 Q 221 1997 320 2310 Q 419 2624 604 2854 Q 790 3085 1049 3214 Q 1309 3344 1632 3344 Q 1907 3344 2102 3257 Q 2298 3171 2451 3024 L 2451 4755 L 3242 4755 z" transform="scale(0.015625)"/>
@@ -234,7 +233,7 @@
      <use xlink:href="#Lato-Bold-137" transform="translate(882.59375 0)"/>
     </g>
     <!-- rameno sa dvíha, prak sa vymršťuje -->
-    <g style="fill: #3a3530" transform="translate(143.03595 13.239047) scale(0.066 -0.066)">
+    <g style="fill: #3a3530" transform="translate(143.03595 13.478) scale(0.066 -0.066)">
      <defs>
       <path id="Lato-Bold-91d" d="M 1210 3283 L 1210 0 L 419 0 L 419 3283 L 1210 3283 z M 1945 4678 L 1155 3843 Q 1094 3779 1038 3755 Q 982 3731 892 3731 L 419 3731 L 873 4509 Q 921 4592 985 4635 Q 1049 4678 1177 4678 L 1945 4678 z" transform="scale(0.015625)"/>
       <path id="Lato-Bold-68" d="M 1181 4755 L 1181 2032 L 1328 2032 Q 1408 2032 1454 2053 Q 1501 2074 1549 2138 L 2365 3146 Q 2416 3213 2478 3248 Q 2541 3283 2640 3283 L 3363 3283 L 2342 2064 Q 2234 1920 2106 1843 Q 2173 1795 2225 1731 Q 2278 1667 2326 1594 L 3421 0 L 2707 0 Q 2614 0 2547 30 Q 2480 61 2435 141 L 1597 1386 Q 1552 1459 1504 1481 Q 1456 1504 1360 1504 L 1181 1504 L 1181 0 L 390 0 L 390 4755 L 1181 4755 z" transform="scale(0.015625)"/>

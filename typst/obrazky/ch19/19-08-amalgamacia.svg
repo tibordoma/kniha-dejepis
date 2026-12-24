@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="393.894337pt" height="185.832pt" viewBox="0 0 393.894337 185.832" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="393.894337pt" height="185.832pt" viewBox="0 0 393.894337 185.832" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -1161,7 +1160,7 @@
    </g>
    <g id="text_16">
     <!-- vačky na hriadeli -->
-    <g style="fill: #3a3530" transform="translate(8.387544 20.018669) scale(0.0615 -0.0615)">
+    <g style="fill: #3a3530" transform="translate(8.387544 19.829) scale(0.0615 -0.0615)">
      <use xlink:href="#Lato-Regular-88"/>
      <use xlink:href="#Lato-Regular-2d" transform="translate(50.5 0)"/>
      <use xlink:href="#Lato-Regular-8c2" transform="translate(100.203125 0)"/>
@@ -1181,7 +1180,7 @@
      <use xlink:href="#Lato-Regular-62" transform="translate(702.828125 0)"/>
     </g>
     <!-- dvíhajú stupy -->
-    <g style="fill: #3a3530" transform="translate(8.387544 26.136477) scale(0.0615 -0.0615)">
+    <g style="fill: #3a3530" transform="translate(8.387544 26.326) scale(0.0615 -0.0615)">
      <use xlink:href="#Lato-Regular-37"/>
      <use xlink:href="#Lato-Regular-88" transform="translate(56 0)"/>
      <use xlink:href="#Lato-Regular-91d" transform="translate(107.59375 0)"/>

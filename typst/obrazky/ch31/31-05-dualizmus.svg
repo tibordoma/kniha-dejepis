@@ -1,7 +1,6 @@
-<?xml version="1.0" encoding="utf-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="457.92pt" height="385.344pt" viewBox="0 0 457.92 385.344" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<?xml version='1.0' encoding='UTF-8' standalone='no'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="457.92pt" height="385.344pt" viewBox="0 0 457.92 385.344" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
@@ -443,7 +442,7 @@
    </g>
    <g id="text_9">
     <!-- spoločná armáda -->
-    <g style="fill: #8a837a" transform="translate(203.835594 118.111) scale(0.068 -0.068)">
+    <g style="fill: #8a837a" transform="translate(203.835594 117.907) scale(0.068 -0.068)">
      <use xlink:href="#Lato-Regular-76"/>
      <use xlink:href="#Lato-Regular-72" transform="translate(43.296875 0)"/>
      <use xlink:href="#Lato-Regular-6f" transform="translate(99.34375 0)"/>
@@ -461,7 +460,7 @@
      <use xlink:href="#Lato-Regular-2d" transform="translate(689.25 0)"/>
     </g>
     <!-- a vojnové námorníctvo -->
-    <g style="fill: #8a837a" transform="translate(195.143812 125.1915) scale(0.068 -0.068)">
+    <g style="fill: #8a837a" transform="translate(195.143812 125.396) scale(0.068 -0.068)">
      <defs>
       <path id="Lato-Regular-8d0" d="M 2621 1974 Q 2621 2173 2565 2337 Q 2509 2502 2401 2622 Q 2294 2742 2140 2808 Q 1987 2874 1792 2874 Q 1382 2874 1144 2635 Q 906 2397 848 1974 L 2621 1974 z M 3082 454 Q 2976 326 2829 232 Q 2682 138 2514 77 Q 2346 16 2166 -14 Q 1987 -45 1811 -45 Q 1475 -45 1192 68 Q 909 182 702 401 Q 496 621 381 944 Q 266 1267 266 1686 Q 266 2026 370 2320 Q 474 2614 669 2830 Q 864 3046 1145 3169 Q 1427 3293 1779 3293 Q 2070 3293 2318 3195 Q 2566 3098 2747 2914 Q 2928 2730 3030 2459 Q 3133 2189 3133 1843 Q 3133 1709 3104 1664 Q 3075 1619 2995 1619 L 829 1619 Q 838 1312 913 1085 Q 989 858 1123 706 Q 1258 554 1443 478 Q 1629 403 1859 403 Q 2074 403 2229 452 Q 2384 502 2496 560 Q 2608 618 2683 667 Q 2758 717 2813 717 Q 2883 717 2922 662 L 3082 454 z M 2723 4637 L 1978 3811 Q 1933 3763 1889 3742 Q 1846 3722 1779 3722 L 1440 3722 L 1914 4496 Q 1958 4570 2011 4603 Q 2064 4637 2166 4637 L 2723 4637 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-91d" d="M 1056 3242 L 1056 0 L 483 0 L 483 3242 L 1056 3242 z M 1715 4637 L 970 3811 Q 925 3763 881 3742 Q 838 3722 771 3722 L 432 3722 L 906 4496 Q 950 4570 1003 4603 Q 1056 4637 1158 4637 L 1715 4637 z" transform="scale(0.015625)"/>
@@ -1111,7 +1110,7 @@
    </g>
    <g id="text_23">
     <!-- napr. Čechy, Morava, Sliezsko, Halič, Bukovina, -->
-    <g style="fill: #3a3530" transform="translate(15.768 293.043775) scale(0.068 -0.068)">
+    <g style="fill: #3a3530" transform="translate(15.768 292.735) scale(0.068 -0.068)">
      <defs>
       <path id="Lato-Regular-13a" d="M 355 352 Q 355 435 385 508 Q 416 582 469 636 Q 522 691 595 723 Q 669 755 752 755 Q 835 755 908 723 Q 982 691 1036 636 Q 1091 582 1123 508 Q 1155 435 1155 352 Q 1155 266 1123 194 Q 1091 122 1036 67 Q 982 13 908 -17 Q 835 -48 752 -48 Q 669 -48 595 -17 Q 522 13 469 67 Q 416 122 385 194 Q 355 266 355 352 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-76d" d="M 3802 947 Q 3853 947 3891 906 L 4138 640 Q 3856 314 3454 131 Q 3053 -51 2483 -51 Q 1991 -51 1587 120 Q 1184 291 899 600 Q 615 909 458 1341 Q 301 1773 301 2291 Q 301 2810 464 3242 Q 627 3674 923 3984 Q 1219 4294 1632 4465 Q 2045 4637 2544 4637 Q 3034 4637 3408 4480 Q 3783 4323 4067 4054 L 3863 3770 Q 3843 3738 3813 3717 Q 3783 3696 3731 3696 Q 3674 3696 3590 3758 Q 3507 3821 3373 3897 Q 3239 3974 3037 4036 Q 2835 4099 2541 4099 Q 2186 4099 1891 3976 Q 1597 3853 1384 3619 Q 1171 3386 1053 3050 Q 935 2714 935 2291 Q 935 1862 1058 1526 Q 1181 1190 1394 958 Q 1607 726 1896 604 Q 2186 483 2522 483 Q 2727 483 2891 507 Q 3056 531 3195 582 Q 3335 634 3455 712 Q 3575 790 3693 899 Q 3747 947 3802 947 z M 3622 5814 L 2861 4947 L 2329 4947 L 1568 5814 L 1984 5814 Q 2022 5814 2075 5804 Q 2128 5795 2166 5741 L 2557 5258 L 2595 5200 L 2633 5258 L 3021 5738 Q 3062 5795 3115 5804 Q 3168 5814 3206 5814 L 3622 5814 z" transform="scale(0.015625)"/>
@@ -1168,7 +1167,7 @@
      <use xlink:href="#Lato-Regular-137" transform="translate(2009.125 0)"/>
     </g>
     <!-- Dolné Rakúsko, Tirolsko, Kraňsko, Dalmácia -->
-    <g style="fill: #3a3530" transform="translate(15.768 300.062119) scale(0.068 -0.068)">
+    <g style="fill: #3a3530" transform="translate(15.768 300.371) scale(0.068 -0.068)">
      <defs>
       <path id="Lato-Regular-9" d="M 4560 2291 Q 4560 1776 4397 1353 Q 4234 931 3936 630 Q 3638 330 3220 165 Q 2803 0 2298 0 L 586 0 L 586 4586 L 2298 4586 Q 2803 4586 3220 4421 Q 3638 4256 3936 3953 Q 4234 3651 4397 3228 Q 4560 2806 4560 2291 z M 3923 2291 Q 3923 2714 3808 3046 Q 3693 3379 3481 3609 Q 3270 3840 2969 3961 Q 2669 4083 2298 4083 L 1206 4083 L 1206 502 L 2298 502 Q 2669 502 2969 624 Q 3270 746 3481 974 Q 3693 1203 3808 1536 Q 3923 1869 3923 2291 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-24" d="M 3686 4064 L 2202 4064 L 2202 0 L 1584 0 L 1584 4064 L 96 4064 L 96 4586 L 3686 4586 L 3686 4064 z" transform="scale(0.015625)"/>
@@ -1358,7 +1357,7 @@
    </g>
    <g id="text_29">
     <!-- ako kráľ uhorský -->
-    <g style="fill: #9a6a16" transform="translate(368.3748 39.567781) scale(0.07 -0.07)">
+    <g style="fill: #9a6a16" transform="translate(368.3748 38.956) scale(0.07 -0.07)">
      <use xlink:href="#Lato-Regular-2d"/>
      <use xlink:href="#Lato-Regular-68" transform="translate(49.703125 0)"/>
      <use xlink:href="#Lato-Regular-6f" transform="translate(97.65625 0)"/>
@@ -1377,7 +1376,7 @@
      <use xlink:href="#Lato-Regular-9e5" transform="translate(665.453125 0)"/>
     </g>
     <!-- (korunovaný -->
-    <g style="fill: #9a6a16" transform="translate(380.701362 47.050672) scale(0.07 -0.07)">
+    <g style="fill: #9a6a16" transform="translate(380.701362 47.051) scale(0.07 -0.07)">
      <use xlink:href="#Lato-Regular-150"/>
      <use xlink:href="#Lato-Regular-68" transform="translate(26.703125 0)"/>
      <use xlink:href="#Lato-Regular-6f" transform="translate(74.65625 0)"/>
@@ -1391,7 +1390,7 @@
      <use xlink:href="#Lato-Regular-9e5" transform="translate(489.359375 0)"/>
     </g>
     <!-- 8. 6. 1867) -->
-    <g style="fill: #9a6a16" transform="translate(385.449331 54.488172) scale(0.07 -0.07)">
+    <g style="fill: #9a6a16" transform="translate(385.449331 55.100) scale(0.07 -0.07)">
      <use xlink:href="#Lato-Regular-476"/>
      <use xlink:href="#Lato-Regular-13a" transform="translate(58 0)"/>
      <use xlink:href="#Lato-Regular-2" transform="translate(81.59375 0)"/>

@@ -168,7 +168,7 @@ Juhovýchodná Ázia ležala na križovatke námorných ciest medzi Indiou a Č�
 
 #mapa(
   image("../obrazky/ch14/14-08-mapa-juhovychod.svg", width: 100%),
-  [India a juhovýchodná Ázia okolo roku 1200: Dillísky sultanát, Čólovia, Khmérska ríša a Šrívidžaja ovládajúca Malacký prieliv],
+  [India a juhovýchodná Ázia na začiatku 13. storočia: Dillísky sultanát, radžputské kráľovstvá, Čólovia, Khmérska ríša a Šrívidžaja ovládajúca Malacký prieliv. Hranice sú len približné],
 ) <map:juhovychod>
 
 Na ostrove Jáva dala dynastia Šailendrovcov okolo roku 800 postaviť Borobudur, najväčšiu budhistickú stavbu na svete. Je to stupňovitá pyramída z andezitových kameňov, ukladaných bez malty, ktorá sa zvonku dá obísť po deviatich poschodiach. Pútnik, ktorý stúpal nahor a obchádzal ich v smere hodinových ručičiek, prešiel okolo vyše dvetisíc reliéfov, ktoré zobrazujú svet túžob, Budhov život a cestu k osvieteniu. Na vrchole, v kruhových terasách, stojí sedemdesiatdva zvonovitých stúp s mriežkovanými stenami, v každej socha Budhu, a uprostred veľká stúpa, symbol konečného vyslobodenia. Po prenesení centra moci na východ Jávy a príchode islamu bol Borobudur na stáročia opustený a zarástol džungľou. Znovu ho odkryli až v roku 1814 na pokyn britského guvernéra Jávy Stamforda Rafflesa, toho istého, ktorý o päť rokov neskôr založil moderný Singapur.

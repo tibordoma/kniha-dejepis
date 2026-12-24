@@ -511,7 +511,7 @@
    </g>
    <g id="text_15">
     <!-- Závažia ďalej od stredu = -->
-    <g style="fill: #9a6a16" transform="translate(275.525393 180.380904) scale(0.061 -0.061)">
+    <g style="fill: #9a6a16" transform="translate(275.525393 179.993) scale(0.061 -0.061)">
      <defs>
       <path id="Lato-Regular-38" d="M 2563 2470 Q 2403 2685 2217 2769 Q 2032 2854 1802 2854 Q 1350 2854 1107 2531 Q 864 2208 864 1610 Q 864 1293 918 1067 Q 973 842 1078 696 Q 1184 550 1337 483 Q 1491 416 1686 416 Q 1968 416 2177 544 Q 2387 672 2563 906 L 2563 2470 z M 3133 4714 L 3133 0 L 2794 0 Q 2672 0 2640 118 L 2589 512 Q 2381 262 2115 108 Q 1850 -45 1501 -45 Q 1222 -45 995 62 Q 768 170 608 378 Q 448 586 361 896 Q 275 1206 275 1610 Q 275 1968 371 2277 Q 467 2586 646 2813 Q 826 3040 1086 3169 Q 1347 3299 1674 3299 Q 1971 3299 2184 3198 Q 2397 3098 2563 2918 L 2563 4714 L 3133 4714 z M 4023 4720 Q 4093 4720 4110 4686 Q 4128 4653 4128 4614 Q 4128 4582 4117 4529 Q 4106 4477 4077 4382 Q 4048 4288 3997 4144 Q 3946 4000 3866 3789 Q 3834 3718 3787 3696 Q 3741 3674 3661 3674 L 3463 3674 L 3645 4720 L 4023 4720 z" transform="scale(0.015625)"/>
       <path id="Lato-Regular-1b7" d="M 480 1837 L 3232 1837 L 3232 1405 L 480 1405 L 480 1837 z M 480 2909 L 3232 2909 L 3232 2477 L 480 2477 L 480 2909 z" transform="scale(0.015625)"/>
@@ -543,7 +543,7 @@
      <use xlink:href="#Lato-Regular-1b7" transform="translate(1027.890625 0)"/>
     </g>
     <!-- vahadlo sa kýve pomalšie = -->
-    <g style="fill: #9a6a16" transform="translate(275.525393 186.814975) scale(0.061 -0.061)">
+    <g style="fill: #9a6a16" transform="translate(275.525393 186.815) scale(0.061 -0.061)">
      <use xlink:href="#Lato-Regular-88"/>
      <use xlink:href="#Lato-Regular-2d" transform="translate(50.5 0)"/>
      <use xlink:href="#Lato-Regular-5f" transform="translate(100.203125 0)"/>
@@ -572,7 +572,7 @@
      <use xlink:href="#Lato-Regular-1b7" transform="translate(1131.09375 0)"/>
     </g>
     <!-- hodiny idú pomalšie. -->
-    <g style="fill: #9a6a16" transform="translate(275.525393 193.219975) scale(0.061 -0.061)">
+    <g style="fill: #9a6a16" transform="translate(275.525393 193.608) scale(0.061 -0.061)">
      <use xlink:href="#Lato-Regular-5f"/>
      <use xlink:href="#Lato-Regular-6f" transform="translate(55.796875 0)"/>
      <use xlink:href="#Lato-Regular-37" transform="translate(112.5 0)"/>

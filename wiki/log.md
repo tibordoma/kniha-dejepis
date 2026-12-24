@@ -91,3 +91,13 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 - Zjednotené v celej knihe: zložené číslovky spolu (dvestotridsať), rozpätia so spojovníkom (päť- až desaťtisíc), 2. pád Konštantínopola, okľuka, kamikadze.
 - Čiarka pred „a“ ako pauza v rozprávaní zostala, patrí k hlasu knihy. „Žiadny“ zostalo, ako bolo.
 - Porovnaných asi 4300 údajov medzi kapitolami, tabuľky a životné dáta aj strojovo. Jediný vecný rozdiel: príchod ľudí do Ameriky (kapitola 2: pred viac ako 15 000 rokmi, zhrnutie kapitoly 10: pred 14 000), zjednotené na 15 000.
+
+## [2026-12-24] oprava | Hranice na starších mapách
+
+- Skontrolovaných 21 máp kapitol 3 až 18, opravených 20 a k tomu mapa Podunajska v kapitole 9. Čo bolo zle, podľa akých zdrojov sa opravilo a čo je sporné, je v [[pramene/hranice-map]].
+- Najväčšie chyby: Čechy a Morava v Poľsku (15-09), Petra a Volubilis mimo Rímskej ríše (09-01), Atény v Macedónii (07-05), Trácia mimo Perzie (06-09), Rím v Mezopotámii okolo roku 100 (05-05), Valašsko ako osmanské územie (18-01), chýbajúci Tibet (16-02).
+- Doplnené popisy máp v kapitolách 5, 6, 7, 9, 13, 14, 16 a 18.
+
+## [2026-12-24] oprava | Dvojriadkové názvy na mapách a schémach
+
+- Podnet autora: v dvojriadkových názvoch obrys druhého riadka zakrýval písmená prvého. Vo všetkých mapách a schémach (vyše 90 súborov) sú obrysy pod písmenami a riadky majú väčší rozostup. Nové obrázky robiť rovnako.

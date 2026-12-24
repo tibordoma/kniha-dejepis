@@ -185,7 +185,7 @@ Tak sa otvorila sieť ciest, ktorú nemecký geograf Ferdinand von Richthofen v 
 
 #mapa(
   image("../obrazky/ch05/05-05-mapa-hodvabna-cesta.svg", width: 100%),
-  [Hodvábna cesta a námorné obchodné cesty okolo roku 100 n.~l. Hranice ríš sú len približné],
+  [Hodvábna cesta a námorné obchodné cesty okolo roku 100 n.~l. K~ríši Chan sú pripočítané aj oázy okolo púšte Taklamakan, ktoré vtedy spravovala. Hranice ríš sú len približné],
 ) <map:hodvab>
 
 #vedeli-ste[
