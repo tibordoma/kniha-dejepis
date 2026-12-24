@@ -66,3 +66,18 @@ Chronologický záznam, najnovšie dole. Každý záznam sa začína `## [dátum
 - Drsná Kilíkia je presunutá zo ziskov do roku 100 k ziskom do roku 44.
 - Popis mapy vysvetľuje, že na východe sú vyfarbené len provincie.
 - Neoverené ostalo postavenie Cypru po roku 48 pred n. l.
+
+## [2026-12-24] kontrola | Overenie faktov v celej knihe
+
+- Všetkých 42 kapitol prečítaných celých, rizikové tvrdenia overené v prameňoch a odbornej literatúre: výroky, ukážky z prameňov, mýty, počty, prvenstvá, dátumy, technika. Pracovali na tom agenti na pokyn autora, návrhy posúdil a do textu zapísal model.
+- 313 úprav textu. Čo sa opravilo, z akého zdroja a čo ostalo neoverené, je na stránke každej kapitoly v časti „Overenie faktov“.
+- Do literatúry pribudli pramene, spolu ich je 405 (predtým 181). Čo ktorý dokladá, je v [[pramene/prehlad]]. Citácie: najviac 2 na odsek.
+- Opravené pôvodné citácie: `blaskovic1989` (neexistujúci titul nahradený skutočným dielom, vydavateľ chýba), `smyth1926` (rok vydania 1922), presunuté `hodges1983`, `williams1997` a `thomas1961`, vypustená `snyder2010`.
+- Najväčší zásah: úvodná scéna kapitoly 17. Že Mongoli v roku 1241 plienili Spiš, nemá doklad v listinách, scéna je preto o strachu a čakaní.
+- Mapy a schémy: 12-01 (Sicília Ostrogótom, Vizigóti inou farbou než Východorímska ríša), 12-05 (hranica po Rýne), 06-10, 10-02, 08-09, 12-08, 16-05 a názvy Téby a Súzy v kapitole 3.
+
+**Otvorené**
+
+- Venuša z Moravian: v knihe je kalendárny vek asi 27 000 rokov, prepočítaný z rádiouhlíkových 23 000. Zaužívaný údaj je nižší.
+- Kapitola 15, Na cestách: tapiséria z Bayeux je v Londýne do júla 2027, potom vetu upraviť.
+- Kapitola 39, popis košických železiarní: premenovanie na Nippon Steel Slovakia je len ohlásené.

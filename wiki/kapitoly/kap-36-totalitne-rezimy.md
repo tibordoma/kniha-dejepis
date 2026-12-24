@@ -60,17 +60,42 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `galbraith1955` – Pád sa zastavil až v júli 1932, keď index klesol na 41 bodov, teda o takmer deväť desatín, a na úroveň z roku 1929 sa vrátil až v roku 1954
-- `snyder2010` – Zatkli v nich asi milión šesťstotisíc ľudí, ktorí nemuseli nič urobiť: stačilo udanie suseda, vtip o Stalinovi alebo príbuzný v zahraničí
-- `thomas1961` – Keď si však dnes povieme Guernica, nevybavia sa nám čísla, ale obraz: Pablo Picasso namaľoval ešte v tom istom roku obrovské čiernobiele plátno Guernica, plné kriku ľudí a zvierat, ktoré sa stalo najslávnejším …
-- `chamberlain1939` – ukážka: Neville Chamberlain, rozhlasový prejav, 27. septembra 1938, vlastný preklad
-- `taylor1961` – Historici sa dodnes prú, či by Európa mala v roku 1938 lepšiu šancu ako o rok neskôr, keď bola vojna aj tak nevyhnutná
+- `galbraith1955` – pôvodná citácia knihy
+- `thomas1961` – pôvodná citácia knihy
+- `chamberlain1939` – pôvodná citácia knihy
+- `taylor1961` – pôvodná citácia knihy
+- `rudnytskyi2015` – demografický odhad 3,9 milióna nadmerných úmrtí na Ukrajine (v rámci rozpätia knihy)
+- `getty1993` – zatknutí 1 575 259 a zastrelení 681 692 v rokoch 1937 – 1938 podľa archívov tajnej polície; aj 1 802 392 vyvezených kulakov
+- `dvorsky2025` – 2171 československých dobrovoľníkov, z toho 421 Slovákov, mnohí prichádzali z Francúzska a iných krajín; Májek
+- `shirer1960` – Masaříkova správa o noci v Mníchove: 1.30, „rozsudok“, Chamberlainovo zívanie, mlčiaci Daladier, Légerova odpoveď
+- `frankl2019` – deportácie tisícov Židov v novembri 1938 do územia nikoho pri novej hranici
+- `lacko2010` – nálet na Spišskú Novú Ves 24. marca 1939 o 17.15 a jeho obete
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-36]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Nálet nebol ráno, ale okolo piatej popoludní, a bol odvetou za slovenské nálety. Oprava vracia aj správne poradie. Zdroj: https://www.upn.gov.sk/publikacieweb/zrod-slovenskeho-statu-v-kronikach-slovenskej-armady.pdf, s. 30 – 32 – „Dnes po obede v 17.15 hod.… Bombardovanie bolo prevedené v 17.15 hod.“, menovite päť vojakov; Cséfalvay, Vojenská história 2/2004 …
+- Veta je Henleinovo zhrnutie Hitlerových pokynov z berlínskeho stretnutia 28. marca 1938, nie prejav k vlastným ľuďom. Stačí vypustiť dve slová. (pravdepodobné) Zdroj: Shirer, The Rise and Fall of the Third Reich (citované na goodreads.com/notes/50853153…): „As Henlein himself summarized the Fuehrer’s views, We must always demand so much that we can never be satisfied“; zhodne štúdia v repozitári …
+- Poľské uniformy patria k iným fingovaným incidentom tej noci. Naujocks, ktorý prepad viedol, pri Gliwiciach uniformy nespomína a mŕtveho opisuje v civile. (pravdepodobné) Zdroj: https://nuremberg.law.harvard.edu/documents/1202-affidavit-concerning-the-staging?mode=text – uniformy pri „another border incident“; pri Gliwiciach „He was in civilian clothes“. Populárne prehľady uniformy opakujú.
+- Múzeum zatvorili v novembri 2024 a v roku 2026 ho nahradilo múzeum „genocídy sovietskeho ľudu“. Čitateľa by sme poslali do múzea, ktoré neexistuje. Zdroj: https://en.zona.media/article/2026/02/20/gulagmuseum – „the former Gulag History Museum in Moscow, which was shut down by authorities in November 2024… will abandon the topic of Soviet state terror“; zhodne The Art Newspaper 14. 5. 2026.
+- Zhoda nie je úplná: baskickí bádatelia okolo Xabiera Iruja (University of Nevada, Reno) dodnes obhajujú oveľa vyššie číslo. Zdroj: https://library.unr.edu/places/basque-library/gernika/the-bombing-of-gernika/material-destruction-and-death-toll – „we can only know that the deaths were more than 2,000“.
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Streľba v Polomke v novembri 1932 a dvaja mŕtvi: na sieti som nenašiel nijaký použiteľný zdroj.
+- Májek ako veliteľ guľometnej roty: Dvorský potvrdzuje učiteľa z Ružomberka a smrť 23. 11. 1936, veliteľskú funkciu nespomína.
+- Či má petrohradské Múzeum politických dejín Ruska expozíciu o terore aj dnes.
+- Posledná veta Masaříkovho záznamu („… prestala existovať“) a štvrtá hodina ráno: zvyšok záznamu som videl, túto vetu v pôvodnom znení nie.
+- V Košútoch dvaja zomreli po streľbe a tretí po bodnutí bajonetom (TASR). Kniha píše, že četníci troch „zabili“, to nechávam.
 
 ## Otvorené otázky
 

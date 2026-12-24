@@ -68,27 +68,46 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `pomeranz2000` – Továrne, parné lode, železnice, telegraf a nové zbrane, o ktorých rozprávajú kapitoly o priemyselnej revolúcii a o veku pary a elektriny, dali Európanom a Američanom náskok, aký nikto pred nimi nemal
-- `bairoch1982` – Čína bola najľudnatejšou ríšou sveta a India a Čína spolu podľa odhadov hospodárskeho historika Paula Bairocha vyrábali ešte v polovici 18. storočia viac ako polovicu všetkého priemyselného tovaru na svete, najmä látok …
-- `lin1839` – ukážka: Lin Ce-sü, list kráľovnej Viktórii, 1839, vlastný preklad
-- `teng1954` – ukážka: Lin Ce-sü, list kráľovnej Viktórii, 1839, vlastný preklad
-- `platt2012` – Zahynulo v ňom podľa väčšiny odhadov dvadsať až tridsať miliónov ľudí, väčšinou civilistov, ktorí zomreli pri masakroch, od hladu a na choroby
-- `meidzi1868` – ukážka: Prísaha piatich článkov, 6. apríla 1868, vlastný preklad
-- `jansen2000` – ukážka: Prísaha piatich článkov, 6. apríla 1868, vlastný preklad
-- `seth2010` – Popravili ho v marci 1910 a o päť mesiacov neskôr, 29. augusta 1910, Japonsko Kóreu anektovalo
-- `dalrymple2006` – Synov a vnukov Bahádura Šáha zastrelil britský dôstojník bez súdu, posledného Mughala odsúdili a poslali do vyhnanstva v Barme, kde zomrel
-- `karabell2003` – Negrelli presadil priamu trasu cez púšť a jazerá bez plavebných komôr, no zomrel v roku 1858, rok pred začatím stavby
-- `headrick1981` – A nové zbrane, pušky nabíjané zozadu a od roku 1884 Maximov guľomet, dali malým európskym oddielom prevahu nad oveľa početnejšími africkými armádami
-- `pakenham1991` – Hranice, jazyky úradov a mnohé spory, ktoré koloniálna éra zanechala, ovplyvňujú život v Afrike dodnes
-- `hochschild1998` – Odhady sa pohybujú od jedného či dvoch miliónov po desať miliónov a historici sa o ne sporia
-- `jeal2007` – Stanleyho životopisec Tim Jeal však zistil, že v Stanleyho denníku sú listy zo dňa stretnutia vytrhnuté a Livingstone vo svojich listoch a denníkoch o vete nepíše
-- `belloc1898` – ukážka: Hilaire Belloc, Moderný cestovateľ, 1898, vlastný preklad
+- `pomeranz2000` – pôvodná citácia knihy
+- `bairoch1982` – pôvodná citácia knihy
+- `lin1839` – pôvodná citácia knihy
+- `teng1954` – pôvodná citácia knihy
+- `platt2012` – pôvodná citácia knihy
+- `meidzi1868` – pôvodná citácia knihy
+- `jansen2000` – pôvodná citácia knihy
+- `seth2010` – pôvodná citácia knihy
+- `dalrymple2006` – pôvodná citácia knihy
+- `karabell2003` – pôvodná citácia knihy
+- `headrick1981` – pôvodná citácia knihy
+- `pakenham1991` – pôvodná citácia knihy
+- `hochschild1998` – pôvodná citácia knihy
+- `jeal2007` – pôvodná citácia knihy
+- `belloc1898` – pôvodná citácia knihy
+- `hugo1861` – priamy výrok o dvoch zbojníkoch
+- `vanheyningen2010` – čísla obetí v bielych aj čiernych táboroch a ich neistotu, pôvod vypaľovania fariem
+- `trotha1904` – znenie Trothovho rozkazu
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-32]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Zmluva ópium výslovne spomína v článku IV (náhrada za zničené ópium) a kniha to o vetu skôr sama hovorí. Nevyriešila len to, či je obchod s ním dovolený. Zdroj: https://worldjpn.net/documents/texts/pw/18420829.T1E.html, čl. IV: „the sum of Six Millions of Dollars, as the value of the Opium which was delivered up at Canton in the month of March 1839“
+- Za prvú zrážku vojny sa pokladá stretnutie pri Kowloone 4. septembra 1839, vyše sto kilometrov od Kantonu. Zdroj: https://visualizingcultures.mit.edu/opiumwars01/ow1essay03.html; https://en.wikipedia.org/wiki/BattleofKowloon
+- S vypaľovaním fariem začal už Kitchenerov predchodca lord Roberts, Kitchener ho rozšíril. Zdroj: https://sajs.co.za/article/view/10148/15358: „the burning of Boer farms by the British troops, first initiated by Lord Roberts. The clearances were expanded by Lord Kitchener“
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Koľko peňazí z námorníctva išlo na Letný palác (kniha: 3 až 12 miliónov liang) a že severná flotila po roku 1888 nekúpila novú loď: zdroje na sieti sa veľmi rozchádzajú, odbornú prácu som nevidel.
+- Hladomor 1876 – 1878: rozsah 5 – 10 miliónov sedí s bežnými odhadmi (5,5 – 9,6 mil.) aj s prídelmi nižšími než vo väzení, vhodný odborný text s číslami som však v plnom znení nevidel, preto citáciu nenavrhujem.
+- Kapitola má už 15 citácií, preto navrhujem len tri nové.
 
 ## Otvorené otázky
 

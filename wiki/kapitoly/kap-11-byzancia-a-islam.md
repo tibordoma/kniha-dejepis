@@ -64,16 +64,42 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `dewing1914` – ukážka: Prokopios z Kaisareie, Vojny, I, 24, 33 – 37, vlastný preklad
-- `stewart1888` – ukážka: Prokopios z Kaisareie, O stavbách, I, 1, 45 – 46, vlastný preklad
-- `bekker1840` – ukážka: Konštantín VII. Porfyrogennétos, O spravovaní ríše, kap. 13, vlastný preklad z gréčtiny
-- `rosen1831` – ukážka: Al-Chvárizmí, Stručná kniha o počítaní pomocou doplnenia a vyrovnania, úvod, vlastný preklad
+- `dewing1914` – pôvodná citácia knihy
+- `stewart1888` – pôvodná citácia knihy
+- `bekker1840` – pôvodná citácia knihy
+- `rosen1831` – pôvodná citácia knihy
+- `dewing1916` – Belisariov triumf po asi 600 rokoch
+- `birmingham2015` – datovanie pergamenu
+- `haldon2006` – názvy tekutého ohňa, ropa ako základ
+- `harbeck2013` – DNA moru v bavorských hroboch zo 6. storočia
+- `mordechai2019` – spochybnenie masových strát
+- `crone2007` – spor o obchod Mekky (kože namiesto korenín)
+- `bulliet1973` – zánik vozov a cenový rozdiel asi 20 % podľa Diokleciánovho ediktu
+- `gutas1998` – Dom múdrosti ako knižnica, prekladateľské hnutie
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-11]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Prokopios uvádza asi šesťsto rokov. Zdroj: Prokopios, Vojny IV, 9, preklad Dewing (gutenberg.org/ebooks/16765): „a period of about six hundred years had now passed since anyone had attained these honours“.
+- Franská Galia, vizigótska severovýchodná Hispánia a veľká časť Mauretánie mu nepatrili; ukazuje to aj mapa 11-01. Zdroj: Mapa 11-01 v tej istej kapitole (rozsah ríše v roku 565).
+- Datovaný je pergamen, nie písmo; kedy presne text vznikol, univerzita s istotou netvrdí. Zdroj: birmingham.ac.uk, Birmingham Qur'an: 568 – 645 s pravdepodobnosťou 95,4 %; na otázku, či datovali aj atrament: „No“; rukopis katalogizujú do polovice 7. storočia.
+- Názov grécky oheň pochádza zo Západu z čias križiackych výprav, nie od Arabov. Zdroj: The Medieval Review o Haldonovej štúdii (scholarworks.iu.edu): „what the Byzantines called "liquid" or "sea fire" and Westerners "Greek fire"“; Southern Cross University (2026): „the term medieval Crusaders applied to Byzantine … …
+- Preklad je nepresný: príkaz dáva anjel Konštantínovi, nie Konštantín svojim deťom. Pointa citátu tým zosilnie. Zdroj: Bekker 1840, kap. 13 (archive.org/details/dethematibusetd00hiergoog): „παραγγελίας δὲ μεγάλας καὶ περὶ τούτου παρὰ τοῦ αὐτοῦ ἀγγέλου ἐδέξατο“; lat. „monita et praecepta gravia ea de re ab eodem angelo accepit … ut apud solos Christianos et …
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Riadok 206: „Ikonoborectvo zničilo väčšinu starších byzantských obrazov.“ Brubakerová a Haldon (2011) tradičný obraz ničenia spochybňujú, k ich presnému záveru som sa však nedostal.
+- Riadok 47: že Theodorina matka bola herečkou; Prokopios v Tajných dejinách hovorí len o otcovi, strážcovi medveďov, a o sestrách na javisku.
+- Riadok 195: teplota plameňa vyše tisíc stupňov pri Haldonovej rekonštrukcii.
 
 ## Otvorené otázky
 

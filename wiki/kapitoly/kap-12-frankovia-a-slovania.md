@@ -56,18 +56,48 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `valla1440` – V roku 1440 ju taliansky humanista Lorenzo Valla podrobil rozboru, aký sa dovtedy s listinami nerobil
-- `turner1880` – ukážka: Einhard, Život Karola Veľkého, 28, vlastný preklad
-- `brehaut1916` – ukážka: Gregor z Tours, Dejiny Frankov, II, 27, vlastný preklad
-- `dewing1924` – ukážka: Prokopios z Kaisareie, Vojny, VII, 14, 22 – 28, vlastný preklad
-- `krusch1888` – ukážka: Fredegarova kronika, IV, 68, vlastný preklad z latinčiny
-- `ingram1823` – ukážka: Anglosaská kronika, rok 793, vlastný preklad
+- `valla1440` – pôvodná citácia knihy
+- `turner1880` – pôvodná citácia knihy
+- `brehaut1916` – pôvodná citácia knihy
+- `dewing1924` – pôvodná citácia knihy
+- `krusch1888` – pôvodná citácia knihy
+- `ingram1823` – pôvodná citácia knihy
+- `hardy2017` – skutočné znenie Gregorovho výroku
+- `gnecchi2022` – pôvod avarskej elity
+- `symeon1885` – pätnásť vozov avarského pokladu
+- `williams2009` – téglikovú oceľ v mečoch Ulfberht a jej cestu po Volge
+- `reynolds1994` – feudálny systém ako konštrukcia neskorších učencov
+- `curta2001` – Curtova téza o vzniku Slovanov na byzantskej hranici
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-12]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Sám Rekkared prestúpil už v roku 587, v roku 589 prijal katolícku vieru celý národ na sneme v Tolede. Zdroj: en.wikipedia.org/wiki/ReccaredI a heslo Reccared vo Waceovom slovníku (ccel.org): január 587 osobný prestup, máj 589 Tretí toledský snem.
+- V Bédovi tento výrok nie je. Gregor tam hovorí „Bene, nam et angelicam habent faciem“; známa podoba je neskoršia parafráza. Zdroj: Beda, HE II, 1 (dcc.dickinson.edu): „At ille: ‘Bene,’ inquit; ‘nam et angelicam habent faciem, et tales angelorum in caelis decet esse coheredes.’“
+- Brown začal kopať v lete 1938 na menších mohylách, loď našiel v máji 1939. Zdroj: nationaltrust.org.uk, History of archaeology at Sutton Hoo: „initial excavation at Sutton Hoo took place in June and July of 1938“, loď od mája 1939.
+- Nadväzuje na predchádzajúcu opravu. Zdroj: ako vyššie
+- Korunovácie v Cáchach trvali od roku 936 do roku 1531, teda 595 rokov. Zdroj: aachenerdom.de: „Between 936 and 1531, the coronations of 30 kings and 12 queens … took place in Aachen.“
+- Čítanie podľa siluety slov je typografická legenda, výskum čítania ju opustil: oko rozoznáva písmená, viacero naraz. Zdroj: K. Larson, The Science of Word Recognition (learn.microsoft.com): „all the reading research psychologists I know support some version of the parallel letter recognition model … It appears to be a grand misunderstanding.“ Tiež Pelli a kol., …
+- Rovnaká vec ako na riadku 118. Zdroj: ako pri riadku 118
+- Rozbory DNA z roku 2022 ukázali, že avarská elita prišla z mongolskej stepi, nie zo Strednej Ázie. Zdroj: Gnecchi-Ruscone a kol., Cell 185 (2022), abstrakt: „Northeast Asian ancestry matching the profile of preceding Mongolian Steppe populations, particularly a genome available from the Rouran period“.
+- V Želovciach preskúmali 870 hrobov, v Devínskej Novej Vsi 889. Zdroj: Hošek – Haramza, Archeologické rozhledy 70/3 (2018): „burial ground (with 870 graves)“; Eisner 1952 pre Devínsku Novú Ves: 862 kostrových a 27 žiarových hrobov.
+- Pätnásť vozov neuvádzajú franské letopisy, ale severoanglické anály zachované v diele Symeona z Durhamu k roku 795. Zdroj: Symeonis monachi opera omnia II (1885), k roku 795: „sublatis inde xv. plaustris auro argentoque palliisque olosericis preciosis repletis, quorum quodque quatuor trahebant boves“ (archive.org/details/symeonismonachiopera2).
+- Fínske Ruotsi je Švédsko, Švéd je ruotsalainen. Odvodenie mena Rus je prevládajúci, nie istý výklad. Zdroj: en.wiktionary.org/wiki/Ruotsi; en.wikipedia.org/wiki/Rus(name): odvodenie z Ruotsi zastáva väčšina, existujú aj iné výklady.
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Riadok 92: že Karola volali Veľkým už súčasníci; doložené je to u jeho vnuka Nitharda, inak ide skôr o neskorší zvyk.
+- Riadok 191: poloha avarského Ringu v Panónii; jeho miesto nie je známe.
+- Riadok 148: poradie a rozsah tvrdení o najstaršom texte vo francúzštine (Štrasburské prísahy) som na sieti samostatne neoveroval, je všeobecne prijímané.
 
 ## Otvorené otázky
 

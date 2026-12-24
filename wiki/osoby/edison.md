@@ -15,4 +15,4 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-32-azia-a-afrika-v-case-imperii]] (1×) – Kórea: krajina pustovníkov medzi susedmi
   - úryvok: „Dodala ich americká spoločnosť Thomasa Edisona, ktorého vynálezy opisuje kapitola o veku pary a elektriny.“
 - [[kapitoly/kap-33-vek-pary-a-elektriny]] (26×) – úvod; Elektrina: od Faradayho po vojnu prúdov; Telefón a rádio: hlas cez drôt, signály bez neho; Rok 1900: kino, svetlo a viera v pokrok
-  - úryvok: „Hostí sprevádzal tridsaťdvaročný vynálezca Thomas Alva Edison, mierne hluchý muž v pracovnom obleku, ktorý si zvykol v laboratóriu spávať na stole.“
+  - úryvok: „Hostí sprevádzal tridsaťdvaročný vynálezca Thomas Alva Edison, nedoslýchavý muž v pracovnom obleku, ktorý si zvykol v laboratóriu spávať na stole.“

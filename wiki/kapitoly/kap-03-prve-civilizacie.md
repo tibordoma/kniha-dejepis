@@ -62,19 +62,50 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `kramer1956` – Píše sa to v texte, ktorý je starý takmer štyri tisícročia
-- `robinson2012` – Vďaka nej dokázal rozpoznané hlásky spojiť do slov a slovám porozumieť
-- `george1999` – ukážka: Epos o Gilgamešovi, starobabylonská verzia (asi 18. storočie pred n. l.), vlastný preklad
-- `roth1997` – ukážka: Chammurapiho zákonník, úvod a § 196 – 199, 229 – 230, vlastný preklad
-- `lichtheim1976` – ukážka: Veľký hymnus na Atona, Amarna (14. storočie pred n. l.), vlastný preklad
-- `cline2014` – Americký archeológ Eric Cline to prirovnáva k dnešnej globalizovanej ekonomike, v ktorej môže kríza na jednom mieste ochromiť celý svet
-- `oppenheim1967` – ukážka: list zákazníka Nanniho obchodníkovi Ea-nasirovi, Ur, asi 1750 pred n. l., vlastný preklad
+- `godley1920` – Herodotos II, 124-125: stotisíc mužov po tri mesiace a 1600 talentov za reďkovky, cibuľu a cesnak.
+- `kramer1956` – pôvodná citácia knihy
+- `robinson2012` – pôvodná citácia knihy
+- `george1999` – pôvodná citácia knihy
+- `roth1997` – pôvodná citácia knihy
+- `lichtheim1976` – pôvodná citácia knihy
+- `cline2014` – pôvodná citácia knihy
+- `oppenheim1967` – pôvodná citácia knihy
+- `baadsgaard2011` – CT dvoch lebiek z Uru: obete zabil úder ostrým nástrojom, nie jed.
+- `dalley2013` – Hypotéza, že visuté záhrady boli Sinacheribove v Ninive.
+- `fall2014` – Trenie na vlhkom piesku klesá vďaka vodným mostíkom, priveľa vody ho opäť zvýši.
+- `tallet2021` – Mererov denník: štyridsať mužov, vápenec z Tury do Gízy, priebeh ciest po dňoch.
+- `strudwick2005` – Mená pracovných čiat písané červenou farbou na blokoch.
+- `sapirhen2015` – Vyhýbanie sa bravčovému bolo rozšírené aj v nížinách mimo Filištínska.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-03]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Lístkov boli desiatky, nie tisíce: vence majú 20, 18 a 14 kusov plus vŕbové lístky. Zdroj: https://collections.penn.museum/collections/object/158826 a príbuzné záznamy (výpis z katalógu vo vyhľadávaní, stránku samu som neotvoril): „There are 20 gold (poplar) leaves, separated by two strands of carnelian and lapis beads“; druhý …
+- Predstava, že talión nahradil krvnú pomstu, je starší učebnicový výklad. Staršie zákonníky (Ur-Nammu, Ešnunna) za tie isté zranenia pýtali peniaze, čo uvádza aj sama kapitola na riadku 163. (pravdepodobné) Zdroj: Ur-Nammuov zákonník: „If a man knocks out the eye of another man, he shall weigh out half a mina of silver“ (https://www.worldhistory.org/CodeofUr-Nammu/); K. Schmid, Tübingen, …
+- Kapitola 2 opisuje oveľa staršie veľké stavby z kameňa: Göbekli Tepe a múr s vežou v Jerichu. Zdroj: ch02.typ, riadky 113 a 128 (Jericho okolo 8000 pred n. l.: „mohutný kamenný múr a vežu vysokú vyše osem metrov“)
+- „Opilci Menkaureovi“ sú z blokov Menkaureovho chrámu, nie z vnútra pyramídy; v útrobách sú len mená z Chufuových odľahčovacích komôr. (pravdepodobné) Zdroj: https://www.sbl-site.org/wp-content/uploads/2024/11/StrudwickPyramid.pdf, č. 81, s. 154-155: „These texts were usually painted in red on blocks … The crew ‚The drunks of Menkaure‘“, s odkazom na Reisnerovo vydanie Menkaureových chrámov …
+- Určenie múmie KV60A oznámil Z. Hawass, viacerí egyptológovia ho nepokladajú za dokázané a zhodu nepotvrdila publikovaná analýza DNA. Zdroj: https://archive.archaeology.org/online/features/hatshepsut/ (výňatok z vyhľadávania: S. Ikram to nazýva „a tentative identification“); https://en.wikipedia.org/wiki/KV60: „doubt has been cast on the validity of this attribution; the tooth …
+- Herodotos hovorí, že prešli dva roky a v treťom oboplávali Heraklove stĺpy. Zdroj: Herodotos 4.42, https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D4%3Achapter%3D42: „after two years had passed, it was in the third that they rounded the pillars of Heracles“
+- Pravdivý detail o slnku plavbu podporuje, no nedokazuje; iný prameň o nej niet a zhoda medzi odborníkmi nie je. Zdroj: https://www.livius.org/sources/content/herodotus/herodotus-on-the-first-circumnavigation-of-africa a https://www.badancient.com/claims/phoenicians-africa/ (výňatky z vyhľadávania: Hdt. 4.42 je jediný nezávislý prameň)
+- Nejedenie bravčového nebolo rozlišovacím znakom Izraelitov: rovnako málo prasacích kostí je aj v nížinách mimo Filištínska. Zdroj: Sapir-Hen, Meiri, Finkelstein 2015, abstrakt (Crossref 10.2458/azurc.57.18564): „avoiding pork was a widespread phenomenon of much of the Iron Age in both the highland and the lowlands outside of Philistia“
+- Gramatická chyba: podmet je Judsko (stredný rod). Zdroj: text kapitoly
+- Kapitola sama opisuje prechodné obdobia, keď bol Egypt rozdrobený (riadky 268, 315, 317, 369). Zdroj: ch03.typ, popis obrázka 03-13: „svetlou prechodné obdobia rozdrobenosti“
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Doslovný text Schmidovej štúdie o talióne sa nepodarilo otvoriť, preto má oprava na riadku 209 istotu len „pravdepodobná“.
+- Presné miesto nálezu nápisu „Opilci Menkaureovi“ (Menkaureov chrám) som videl len nepriamo, cez Strudwickov odkaz na Reisnera.
+- Rok Chufuovej vlády v Mererovom denníku: literatúra uvádza 27. aj 26., text možno nechať.
+- Počet pohrebných pahorkov na Bahrajne (asi 75 000 pôvodne, vyše 11 000 v zápise UNESCO): stránka UNESCO bola blokovaná.
 
 ## Otvorené otázky
 

@@ -13,7 +13,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-17-slovensko-v-uhorsku]] (5×) – Uhorsko Arpádovcov: kráľovstvo a Zlatá bula; Hostia a šoltýsi: nové mestá a dediny; Matúš Čák a Anjouovci: boj o trón po Arpádovcoch
   - úryvok: „Zomrela v roku 1231 ako dvadsaťštyriročná a jej meno nesie aj Dóm svätej Alžbety v Košiciach.“
 - [[kapitoly/kap-20-reformacia]] (1×) – Reformácia na Slovensku: mestá a Pentapolitana
-  - úryvok: „Päť východoslovenských slobodných kráľovských miest, Košice, Prešov, Bardejov, Levoča a Sabinov, prijalo v roku 1549 spoločné vyznanie viery, Confessio Pentapolitana, ktoré zostavil bardejovský rektor Leonard Stöckel.“
+  - úryvok: „Päť východoslovenských slobodných kráľovských miest, Košice, Prešov, Bardejov, Levoča a Sabinov, prijalo v roku 1549 spoločné vyznanie viery, Confessio Pentapolitana, ktoré tradícia pripisuje bardejovskému rektorovi Leonardovi Stöckelovi, no bádatelia o jeho autorstve pochybujú.“
 - [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (1×) – Univerzita, Komenský a lýceá: súťaž o vzdelanie
   - úryvok: „Ďalšia jezuitská univerzita vznikla v roku 1657 v Košiciach.“
 - [[kapitoly/kap-29-narody-sa-prebudzaju]] (1×) – Slovenské povstanie 1848 – 1849: dobrovoľníci a sklamanie
@@ -25,7 +25,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-36-totalitne-rezimy]] (3×) – Kríza v Československu: hlad, štrajky a streľba; Slovensko 1938 – 1939: od autonómie k Slovenskému štátu; Rok 1939: posledné mesiace mieru
   - úryvok: „Doma pomáhali verejné práce: štát staval cesty a železnice, napríklad trať z Červenej Skaly do Margecian, ktorá spojila Horehronie s Košicami, a nemálo práce priniesli aj nové továrne, ktoré na Slovensku postavil Baťa.“
 - [[kapitoly/kap-38-druha-svetova-vojna]] (5×) – Holokaust: vraždenie v priemyselnom rozsahu; Koniec vojny v Európe: od Jalty po Berlín
-  - úryvok: „Len z Košíc a okolia odišlo päť transportov s takmer šestnásťtisíc ľuďmi a z košických Židov sa po vojne vrátilo len niekoľko stoviek.“
+  - úryvok: „Len z Košíc a okolia odišlo päť transportov s takmer šestnásťtisíc ľuďmi a po vojne sa do mesta vrátili len asi dve tisícky preživších.“
 - [[kapitoly/kap-39-studena-vojna]] (1×) – Február 1948: od volieb k politickým procesom
   - úryvok: „Pri Košiciach postavili obrovské Východoslovenské železiarne, ktoré prvé železo vyrobili v júni 1965.“
 - [[kapitoly/kap-42-digitalny-vek]] (5×) – úvod; Hospodárstvo Slovenska: autá a dlhé dobiehanie Európy; Rok 2026: kde sa táto kniha končí

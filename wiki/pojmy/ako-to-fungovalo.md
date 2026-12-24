@@ -85,7 +85,7 @@ Zoznam vysvetlených mechanizmov. Pred písaním nového rámčeka sem nazrieť,
 | 20 | Ako sa stratilo desať dní | Katolícka obnova: Trident a jezuiti |
 | 20 | Ako bojovala švédska pechota | Tridsaťročná vojna: z Pražského hradu do Vestfálska |
 | 21 | Prečo mala pevnosť tvar hviezdy | Život na pohraničí: dvojité dane a pevnosti |
-| 21 | Trhacia práca v bani | Strelný prach v bani: prvý doložený odstrel na svete |
+| 21 | Trhacia práca v bani | Strelný prach v bani: pokus v Banskej Štiavnici |
 | 22 | Prečo planéty na oblohe cúvajú | Kopernik: Slnko v strede |
 | 22 | Tri Keplerove zákony | Tycho a Kepler: elipsy namiesto kruhov |
 | 22 | Násobenie sčítaním | Tycho a Kepler: elipsy namiesto kruhov |

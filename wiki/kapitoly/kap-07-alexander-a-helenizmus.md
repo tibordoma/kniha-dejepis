@@ -61,15 +61,47 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `robert1968` – ukážka: Nápis Klearcha v Ai-Chanume (asi 300 – 250 pred n. l.), vlastný preklad
-- `jowett1871` – ukážka: Platón, Ústava VII, 514a – 517a, skrátené, vlastný preklad
-- `chinnock1884` – ukážka: Arrianos, Alexandrovo ťaženie VII, 9 – 10, Alexandrova reč k vojakom v Opide (324 pred n. l.), skrátené, vlastný preklad
+- `robert1968` – pôvodná citácia knihy
+- `jowett1871` – pôvodná citácia knihy
+- `chinnock1884` – pôvodná citácia knihy
+- `morgan1914` – Vitruvius IX, úvod, 9–12: koruna a „Heuréka!“
+- `welles1963` – XVII, 40: šírka úžiny pri Tyre; XVII, 44 rozžeravený piesok
+- `bartsiokas2015` – zranené koleno muža z hrobu I
+- `sachs1988` – denník na rok 331: zatmenie 13. a bitka 24. ulúlu, „Alexander, king of the world, came into Babylon“
+- `bagnall2002` – vlhké podnebie Alexandrie, zánik bez jediného vinníka, nedôvera k počtom zvitkov
+- `freeth2006` – čap a drážka, posun osí 1,1 mm, Hipparchova teória, saros a metónsky ciferník
+- `freeth2021` – nápisy opisujú pohyby všetkých piatich planét; 30 zachovaných kolies
+- `hicks1925` – X, 11: chlieb, voda a hrniec syra; X, 125: smrť sa nás netýka; VI o Diogenovi
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-07]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Aristotelovo tvrdenie o pádoch vyvracal pokusom už Ján Filoponos v 6. storočí. Galileo ním definitívne pohol. Zdroj: https://plato.stanford.edu/entries/philoponus/ : „Philoponus repudiates this view by appealing to the same kind of experiment that Galileo was to carry out centuries later“.
+- Šírku úžiny neudáva Arrianos, ale Diodóros (a Curtius). Od Arriana (II, 21) je výška hradieb 150 stôp. Zdroj: Diodóros XVII, 40, 4, http://penelope.uchicago.edu/Thayer/E/Roman/Texts/DiodorusSiculus/17C.html : „it lay four furlongs [stadiá] away from the coast“; v Arrianovi II, 18–24 (https://www.gutenberg.org/ebooks/46976) šírka nie je, len „one …
+- Tabuľky o robotníkoch z čias Dareia I. (tzv. fortifikačné) neležali pod popolom paláca. Našli sa v dvoch miestnostiach bašty v hradbe na severovýchodnom okraji terasy, kam požiar nedošiel. Zdroj: https://isac.uchicago.edu/node/2474 (cez vyhľadávač): tabuľky z marca 1933 „at the northeastern corner of the platform“, v malých miestnostiach bašty hradby, z rokov 509–493; https://en.wikipedia.org/wiki/PersepolisAdministrativeArchives : …
+- Zlepené dve správy: o nose píše Cassius Dio a spája ho s dotykom, veniec spomína Suetonius a o nose mlčí. Zdroj: Cassius Dio LI, 16, 5, http://penelope.uchicago.edu/Thayer/E/Roman/Texts/CassiusDio/51.html : „viewed the body of Alexander and actually touched it, whereupon, it is said, a piece of the nose was broken off“.
+- Prvenstvo je neisté: okolo roku 200 pred n. l. s ňou súperili Čchang-an a Pátaliputra a odhady sa rozchádzajú. Na r. 110 kapitola hovorí len o najväčšom meste helenistického sveta. Zdroj: https://en.wikipedia.org/wiki/Listoflargestcitiesthroughouthistory (súhrn odhadov Chandlera, Modelského a Morrisa): Alexandria 300 000 až 600 000, Pátaliputra 350 000, Čchang-an okolo 400 000.
+- Zrkadlo na majáku nespomína nijaký antický autor. Poznajú ho až stredoveké arabské správy, plné zázrakov. Zdroj: https://bmcr.brynmawr.edu/2026/2026.08.21/ : „It remains unclear how this light was produced, even though our accounts speak of a mirror on top of the tower that could see as far as Constantinople“; …
+- Objem valca poznali už pred ním. Archimedovým objavom je povrch a objem gule. Zdroj: Dictionary of Scientific Biography, https://mathshistory.st-andrews.ac.uk/DSB/Archimedes.pdf : O guli a valci I, 23 („The surface of any sphere is equal to four times the greatest circle in it“) a I, 34 (objem gule a pomer 3 : 2 k valcu).
+- U Vitruvia je poradie opačné: striebro, zlato a až nakoniec koruna. Zdroj: Vitruvius IX, úvod, 11–12, https://www.gutenberg.org/ebooks/20239 (Morgan): „dropped the mass of silver into it … likewise dropped the mass of gold … Finally, filling the vessel again and dropping the crown itself“.
+- Počet zubov hlavného kolesa sa len odhaduje (223 až 226, Wright 216 až 231). Presných 223 zubov sa pripisuje inému kolesu, ktoré poháňalo ciferník saros, a čitateľ by si číslo mylne spojil s 223 mesiacmi v ďalšom odseku. Zdroj: https://arxiv.org/pdf/2104.06181 : koleso b1 „Karakalos (223-226 teeth), Price (225 teeth), Wright (216-231 teeth) and Freeth et al. (223-224 teeth)“; koleso e3 má 223 zubov „related to the 223 synodic months of one Saros cycle“.
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Palica v Eratosthenovom meraní: podrobný opis (Kleomédés) hovorí o dutých slnečných hodinách, studňu spomínajú iní autori. Je to ustálené zjednodušenie, nechal by som ho.
+- Skrutka na vodu poháňaná kľukou (r. 268): z antiky poznám doklady len na šliapanie po plášti; zdroj som nehľadal do konca.
+- Vojaci pri Hyfasise „prešli desaťtisíce kilometrov“: odhady trasy do roku 326 bývajú okolo 17 až 20 tisíc, slovo je teda na hrane.
+- Múseion ako dielo Ptolemaia I. s Démétriom z Faléra: bežný výklad, Bagnall (2002) ho pokladá za neistý.
+- Presný tvar Filónovho vzorca (stonásobok hmotnosti v mínach): súčiniteľ 1,1 a tretiu odmocninu potvrdzuje článok v ABSA, zvyšok som videl len z druhej ruky.
 
 ## Otvorené otázky
 

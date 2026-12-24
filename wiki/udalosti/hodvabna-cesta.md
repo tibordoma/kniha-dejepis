@@ -15,7 +15,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-11-byzancia-a-islam]] (1×) – Zákonník, mor a hodvábne húsenice
   - úryvok: „Hodváb bol v Byzancii nesmierne drahý, pretože sa kupoval od perzských obchodníkov, ktorí ho privážali z Číny po Hodvábnej ceste, a tajomstvo jeho výroby Číňania prísne strážili.“
 - [[kapitoly/kap-16-mongoli-a-cierna-smrt]] (2×) – Pax Mongolica: Hodvábna cesta v rukách chánov; Čierna smrť: mor, ktorý zabil tretinu Európy
-  - úryvok: „Je to prehnané, no Hodvábna cesta, ktorá predtým viedla cez desiatky štátov s vlastnými clami a vojnami, bola po prvý raz v dejinách v rukách jednej moci.“
+  - úryvok: „Hneď dodal, že je to nadsádzka, no Hodvábna cesta, ktorá predtým viedla cez desiatky štátov s vlastnými clami a vojnami, bola po prvý raz v dejinách v rukách jednej moci.“
 - [[kapitoly/kap-18-na-prahu-novoveku]] (1×) – Vzostup Osmanov: z Anatólie na Balkán
   - úryvok: „Z východu prišiel Timur, o ktorom rozpráva kapitola o Mongoloch, Hodvábnej ceste a čiernej smrti, a 28. júla 1402 porazil Bajezida pri Ankare a zajal ho.“
 - [[kapitoly/kap-23-velmoci-17-storocia]] (1×) – Rusko: od Ivana Hrozného po okno do Európy

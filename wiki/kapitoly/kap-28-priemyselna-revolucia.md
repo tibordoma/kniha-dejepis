@@ -67,17 +67,38 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `allen2009` – Allen
-- `sadler1832` – ukážka: Výpoveď Elizabeth Bentleyovej pred výborom Michaela Sadlera, 4. júna 1832, vlastný preklad
-- `engels1845` – ukážka: Friedrich Engels, Postavenie robotníckej triedy v Anglicku, 1845, vlastný preklad
-- `floud1990` – Až v druhej polovici 19. storočia, s kanalizáciou, vodovodmi a lepšou výživou, začala výška opäť stúpať
-- `pomeranz2000` – Historici tomuto rozchodu medzi západnou Európou a Áziou hovoria veľká divergencia
+- `maddison2001` – HDP na obyvateľa: Spojené kráľovstvo 1707 a 4921, Čína 600 a 552 dolárov z roku 1990.
+- `allen2009` – pôvodná citácia knihy
+- `sadler1832` – pôvodná citácia knihy
+- `engels1845` – pôvodná citácia knihy
+- `floud1990` – pôvodná citácia knihy
+- `pomeranz2000` – pôvodná citácia knihy
+- `boswell1791` – Boultonov výrok o sile, ktorý Boswell počul v Soho v roku 1776.
+- `hobsbawm1952` – Pôvod výrazu „collective bargaining by riot“ a výklad ludditov.
+- `patera2024` – Vysoké pece na drevené uhlie prevládali na Spiši a v Gemeri až do polovice 90. rokov 19. storočia.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-28]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Patent z roku 1769 platil 14 rokov. Zákon z roku 1775 ho predĺžil na 25 rokov od svojho prijatia, teda do roku 1800, nie o 25 rokov. Zdroj: https://goobi.tib.eu/viewer/fulltext/1029262349/37 (Treatise on the Cornish Pumping Engine): „an Act of Parliament, in 1775, for twenty-five years from that date“; Cardiff (orca.cardiff.ac.uk/88178): patent platil do roku 1800
+- Netreba „vraj“: výrok zapísal Boswell, ktorému ho Boulton pri návšteve v roku 1776 povedal. Zdroj: https://www.gutenberg.org/cache/epub/9072/pg9072.txt: „I shall never forget Mr. Bolton's expression to me: 'I sell here, Sir, what all the world desires to have--POWER.'“
+- Za prvú továreň sa bežne pokladá Lombeho hodvábna pradiareň v Derby z roku 1721 s asi tristo robotníkmi a spoločným pohonom. Cromford bol prvou bavlnárskou a vzorom pre ostatné. Zdroj: https://derwentvalleymills.org/?p=812: „Lombe's mill contained many elements of the modern factory… by 1730, 300 people are said to have been at work“; …
+- To isté tvrdenie v zhrnutí. Zdroj: ako vyššie
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Výrok o „hrúbke starého šilingu“: list z roku 1776 sa v literatúre pripisuje raz Boultonovi, raz Wattovi. Text („podľa Watta“) som preto nechal; bezpečnejšie by bolo „podľa spoločníkov“.
+- Pudlovacia pec v Chvatimechu už v roku 1839 (v texte je správne „vraj“).
+- Že prví inšpektori z roku 1833 boli prví štátni inšpektori práce na svete.
 
 ## Otvorené otázky
 

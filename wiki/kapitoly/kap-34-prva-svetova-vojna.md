@@ -62,13 +62,42 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `owen1920` – ukážka: Wilfred Owen, Dulce et Decorum Est, 1917, vlastný preklad
+- `owen1920` – pôvodná citácia knihy
+- `dash2011` – Dashovo pátranie po pôvode príbehu (článok je sám prameňom vety): Soaresov román, dokument z roku 2003, mlčanie súdnych výpovedí
+- `falkenhayn1920` – Priamo Falkenhaynove „neskoršie slová“: Francúzsko by pri obrane týchto cieľov vykrvácalo. Pôvodný dokument z roku 1915 sa nenašiel, kniha to správne podáva ako jeho …
+- `fitzgerald2008` – asi 90 000 mŕtvych po plyne a vyše 1,3 milióna zasiahnutých
+- `hronsky1997` – dva ruské vpády na územie Slovenska, vyše sto obsadených obcí v Šariši a severovýchod Zemplína, zimné boje v Karpatoch, pád Przemyślu
+- `vavrus2019` – vzbura náhradného práporu 71. pluku, 44 popravených, okolnosti súdu
+- `spreeuwenberg2018` – dolná hranica 17,4 milióna aj staršie odhady 50 až 100 miliónov
+- `seglova2018` – zhromaždenie v budove Tatra banky, vyše 200 prítomných, z nich vyše sto zapísaných, prijatie deklarácie
+- `ksinan2006` – meteorologická služba vo Francúzsku, zostrelenie a núdzové pristátie v Srbsku
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-34]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Meteorologickú službu Štefánik budoval vo Francúzsku (Brias pri Artois, Dugny) na jar a v lete 1915, nie v Srbsku. V Srbsku 4. októbra 1915 lietadlo zasiahla strela a núdzovo pristál. Zdroj: https://www.vhu.sk/8508-sk/milan-rastislav-stefanik-a-francuzska-letecka-misia-v-srbsku/ – Kšiňan 2006: „Vybudoval meteorologickú stanicu v Briase… generál Foch ho poveril zorganizovaním meteorologickej služby v Dugny“; „jeho lietadlo …
+- Retiazky viseli cez ústa a bradu, oči chránili oceľové štítky so štrbinami. Masky zaviedli až v júli 1917, preto „neskôr“. Zdroj: https://tankmuseum.org/article/stickler-splatter-mask – „Officially approved on 9 July 1917… two steel curved plates plus a nose section covered in leather, below which hung chain mail to protect the mouth and chin“; zhodne Australian War …
+- Poradie výstrelov je sporné, časť autorov tvrdí, že prvá bola zasiahnutá Žofia. Stačí zmeniť jedno slovo. (pravdepodobné) Zdroj: https://www.rferl.org/a/sarajevo-archduke-ferdinand-assassination/25437916.html a https://www.history.com/news/the-assassination-of-archduke-franz-ferdinand – prehľady si v poradí odporujú (videné len ako úryvky vo výsledkoch vyhľadávania).
+- Británia mala v Berlíne veľvyslanectvo a Goschen bol veľvyslanec, čo je iná hodnosť ako vyslanec. Zdroj: https://www.gutenberg.org/ebooks/56360 (The Scrap of Paper, 1914, s úplným znením depeše) – „Sir E. Goschen, British Ambassador at Berlin“
+- Britky (nad 30 rokov) dostali volebné právo ešte počas vojny, 6. februára 1918. Zdroj: https://www.nationalarchives.gov.uk/education/resources/suffragettes-on-file/representation-of-the-people-act/ a parliament.uk – „received Royal Assent on 6 February 1918“.
+- Číslo stojí na odhadoch a rozprávaniach, systematické sčítanie neexistuje. Samotný „Biely piatok“ 1916 bernskí klimatológovia znížili z 10 000 na približne 2 000 obetí. (pravdepodobné) Zdroj: Vergara 2021, https://labisalp.usi.ch/storage/app/media/Working%20Papers/wp-2021-ii-3-vergara.pdf – odhady v literatúre „range from 40,000 to 80,000“, poznanie je „principally founded on… war narratives“ (videný úryvok vo vyhľadávaní, plný …
+- Fokker synchronizátor nevymyslel: patent mal Franz Schneider už v roku 1913 a Raymond Saulnier v roku 1914. Fokkerova firma prvá vyrobila fungujúci a nasadila ho. Zdroj: https://en.wikipedia.org/wiki/Synchronizationgear a https://aerospaceweb.org/question/weapons/q0303.shtml – Schneiderov patent z 15. 7. 1913, Saulnierov z apríla 1914.
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- „V posledných hodinách pred jedenástou“ padlo takmer 3000 vojakov: číslo 2738 sa v literatúre vzťahuje na celý 11. november, zdroj som nevidel.
+- Obete arménskej genocídy „milión až poldruha milióna podľa väčšiny odhadov“: rozpätie je bežné, presný súhrnný zdroj som neoveroval.
+- 1914-1918-online (encyklopédia FU Berlin) sieť blokuje, preto z nej nič necitujem.
+- Pamätník popraveným v Trenčíne potvrdzuje TASR (pylón s menami), presné miesto „v kasárňach“ tiež len TASR.
 
 ## Otvorené otázky
 

@@ -65,16 +65,43 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `luther1521` – Keď Luther vo Wormse odmietol odvolať (porovnaj
-- `goodrick1912` – ukážka: Hans Jakob Christoffel von Grimmelshausen, Simplicius Simplicissimus, I, 4, 1668, vlastný preklad
-- `wilson2009` – Wilson odhaduje, že vo Svätej ríši rímskej zahynulo okolo piatich miliónov ľudí, asi pätina obyvateľov
-- `luther1545` – ukážka: Martin Luther, predslov k prvému zväzku svojich latinských spisov, 1545, spomienka na objav, vlastný preklad
+- `luther1521` – pôvodná citácia knihy
+- `goodrick1912` – pôvodná citácia knihy
+- `wilson2009` – pôvodná citácia knihy
+- `luther1545` – pôvodná citácia knihy
+- `gotthard2017` – Rörerova poznámka je zrejme staršia než Melanchthonov text, no Rörer nebol očitým svedkom
+- `edwards1994` – podiel Lutherových spisov na letákoch a cenu letákov
+- `westfalsky1648` – čl. V mieru z Osnabrücku: norma 1. január 1624, koniec nútenia poddaných, uznanie reformovaných
+- `csepregi2003` – spochybnenie Stöckelovho autorstva
+- `krahling2020` – obmedzenia artikulárnych kostolov
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-20]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Rörerova poznámka, o ktorej rámček píše o pár riadkov nižšie, je zrejme staršia než Melanchthonov text a vznikla ešte za Lutherovho života. Tvrdenia „v prameňoch z Lutherovho života sa neobjavuje“ a „ako prvý ho opísal Melanchthon“ preto neplatia. Zdroj: https://www.spektrum.de/news/hammer-geschichte-gab-es-den-thesenanschlag-wirklich/1507163: „Es liegt also nahe, dass Rörer den Verweis auf den Thesenanschlag noch zu Lebzeiten Luthers vermerkte“; bpb.de: „er könnte die Notiz also Jahre vor …
+- Doplnenie k predchádzajúcej oprave; Rörer prišiel do Wittenbergu až v roku 1522, očitým svedkom nebol. Zdroj: ako vyššie; https://pages.uoregon.edu/dluebke/Reformations441/441Week01--Exercise95Theses-Pro.html: „The earliest reference comes from a handwritten note … by Georg Rörer“
+- Cena sliepky (asi osem fenigov) sa vzťahuje na štvorhárkový spis s 32 stranami. Osemstranový leták z jedného hárku, o ktorom je tu reč, stál jeden až dva fenigy. Zdroj: M. U. Edwards, Printing, Propaganda, and Martin Luther (UC Press 1994), kap. 1, https://publishing.cdlib.org/ucpressebooks/public/book/printing-propaganda-and-martin-luther.html: „one or two pennies (Pfennig) per sheet … eight pennies for …
+- Tretina je starší odhad, novšie spočítanie vydaní ho nepotvrdzuje; doložený je podiel asi 20 percent všetkých letákov 1500 – 1530. (pravdepodobné) Zdroj: Edwards 1994, tamže: „By Hans-Joachim Köhler's calculation, Luther's works made up 20 percent of all the pamphlets published during the period 1500 to 1530“
+- Dubois pochádzal z Amiensu a po masakri sa usadil v Ženeve. Že bol v Paríži, sa len predpokladá. Zdroj: Musée cantonal des Beaux-Arts Lausanne, http://www.mcba.ch/en/collection/the-saint-bartholomews-day-massacre: „this Protestant from Amiens who took refuge in Geneva after the massacre“; dossier múzea: autor „may have been an eyewitness“
+- Zásada „koho vláda, toho náboženstvo“ sa v roku 1648 práve obmedzila: rozhodoval stav z 1. januára 1624 a panovník stratil právo nútiť poddaných k prestupu alebo vysťahovaniu. Zdroj: https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-5460: „it canceled the rulers' right to order subjects to choose between religious conformity and emigration (Art. V, §34)“
+- Novší výskum Stöckelovo autorstvo vyznania podaného v roku 1549 vylučuje; Guitman ho pripisuje skôr bardejovskému farárovi Radaschinovi a známe znenie kladie do rokov 1559 – 1560. Zdroj: Csepregi, Archiv für Reformationsgeschichte 94 (2003), abstrakt: „its alleged author, Leonhard Stöckel, could not possibly have written the confession of the Five-City Federation that was submitted in 1549“; B. Guitman, dizertácia PPKE …
+- Jednotný predpis o vzhľade neexistoval a zákaz kamenných základov sa v odbornej literatúre nenašiel; doložené sú okraj obce, zákaz veže a na hornom Uhorsku netrvanlivý materiál. (pravdepodobné) Zdroj: Krähling – Danielisz, Historický časopis 68/1 (2020), s. 39 – 41, https://www.sav.sk/journals/uploads/02111346Krähling%20Danielisz.pdf: „could not be built from durable materials … often built on the outskirts … tower construction was …
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Väčšina obyvateľov dnešného Slovenska protestantská okolo roku 1600 – bežný odhad slovenskej literatúry, konkrétny prameň s číslom sa online nenašiel.
+- Prvé vydanie spisu Kresťanskej šľachte rozpredané „za niekoľko dní“ – kniha má „vraj“, ponechané.
+- Katarína von Bora v sudoch od sleďov – kniha správne píše „podľa tradície“.
+- Medaila „Boh zafúkal a oni sa rozpŕchli“ – známa holandská medaila, podrobnosti razby sa nedohľadávali.
 
 ## Otvorené otázky
 

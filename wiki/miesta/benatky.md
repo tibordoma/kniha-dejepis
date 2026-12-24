@@ -11,7 +11,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 ## V knihe
 
 - [[kapitoly/kap-06-grecko-a-perzia]] (1×) – Periklovské Atény: zlatý vek a peloponézska vojna
-  - úryvok: „Parthenón prežil dve tisícročia ako chrám, kresťanský kostol aj mešita, až kým ho v roku 1687 pri obliehaní Benátčanmi nezasiahla delová guľa, ktorá vyhodila do vzduchu turecký sklad strelného prachu vo vnútri.“
+  - úryvok: „Parthenón prežil dve tisícročia ako chrám, kresťanský kostol aj mešita, až kým ho v roku 1687 pri obliehaní Benátčanmi nezasiahla bomba z mažiara, ktorá vyhodila do vzduchu turecký sklad strelného prachu vo vnútri.“
 - [[kapitoly/kap-11-byzancia-a-islam]] (1×) – Hagia Sofia: kupola zavesená na nebi
   - úryvok: „Použili ju stavitelia byzantských a ruských chrámov, Benátčania v Bazilike svätého Marka, Michelangelo v Chráme svätého Petra v Ríme aj stavitelia barokových kostolov v celej Európe vrátane Slovenska.“
 - [[kapitoly/kap-12-frankovia-a-slovania]] (1×) – Karol Veľký: obnovenie cisárstva na Západe

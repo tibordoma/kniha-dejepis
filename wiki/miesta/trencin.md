@@ -15,7 +15,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-13-velka-morava-a-uhorsko]] (2×) – Gejza a Štefan: vznik Uhorského kráľovstva
   - úryvok: „Zo zoborského kláštora pochádzali aj pustovníci Svorad a Benedikt, ktorí patrili k prvým svätým Uhorska a žili v 11. storočí v jaskyni na Skalke pri Trenčíne.“
 - [[kapitoly/kap-17-slovensko-v-uhorsku]] (5×) – Vpád Tatárov: spúšť a obnova krajiny; Matúš Čák a Anjouovci: boj o trón po Arpádovcoch; Matej Korvín: renesančný kráľ a Čierny pluk
-  - úryvok: „Na území Slovenska sa ubránili hrady v Bratislave, Komárne, Nitre a Trenčíne a pravdepodobne aj Spišský hrad.“
+  - úryvok: „Na území Slovenska sa ubránil hrad v Trenčíne a zrejme aj hrady v Bratislave, Komárne a Nitre.“
 - [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (4×) – Stavovské povstania: od Bocskaya po Thökölyho; Od Viedne po Satmár: koniec osmanskej nadvlády a posledné povstanie; Jánošík: kuruc, zbojník, legenda
   - úryvok: „Povstalci však nemali dosť peňazí ani zahraničnú pomoc a v roku 1708 utrpeli rozhodujúcu porážku pri Trenčíne.“
 - [[kapitoly/kap-34-prva-svetova-vojna]] (7×) – Západný front: od Marny po Verdun; Slováci na fronte: Halič, Karpaty a Soča

@@ -58,15 +58,40 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `insag1992` – Nad reaktorom nebola ochranná obálka, ktorá by rádioaktívne látky zachytila, a horiaci grafit ich desať dní vynášal do ovzdušia
-- `krapfl2013` – Revolúcia, ktorú svet nazval nežnou alebo zamatovou, trvala šesť týždňov a nezahynul v nej nikto
-- `deklaracia1992` – ukážka: Deklarácia Slovenskej národnej rady o zvrchovanosti Slovenskej republiky, 17. júla 1992, v pôvodnom znení
+- `insag1992` – pôvodná citácia knihy
+- `krapfl2013` – pôvodná citácia knihy
+- `deklaracia1992` – pôvodná citácia knihy
+- `gorbacov2006` – Výrok o Černobyle ako možnej skutočnej príčine rozpadu ZSSR a jeho zdôvodnenie (citácia je už v oprave)
+- `jasek2015` – Počty podpisov Navrátilovej petície (štúdia Róberta Letza)
+- `sarotte2014` – Múr sa otvoril náhodou: zmätená tlačová konferencia Schabowského a rozhodnutie veliteľa na Bornholmer Straße
+- `komisia1992` – Komisia nedokázala vysvetliť pôvod správy o mŕtvom študentovi ani to, kto prípadne akciu riadil
+- `rychlik2022` – Väčšina obyvateľov si úplné rozdelenie neželala
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-41]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Ľudia nestáli mlčky: o 18.00 zaspievali štátnu a pápežskú hymnu, začali ruženec a postupne zapaľovali sviečky. Zdroj: https://www.upn.gov.sk/data/svieckova-manifestacia/svieckova%20-manifestacia-25-marec-1988-studia.pdf, s. 8 – „O 18:00 ľudia na námestí zaspievali štátnu hymnu, po nej pápežskú hymnu, začali sa modliť modlitbu ruženca a postupne si …
+- Zásah sa začal už počas ohlásenej polhodiny, nie po nej. So sirénami vrážali do davu policajné autá, vodné delá nasadili až o 18.26 a ľudia vydržali do ohláseného konca o 18.30. Zdroj: tá istá štúdia ÚPN, s. 8 – „Autá VB so zapnutými sirénami a majákmi začali prudko jazdiť po námestí, nabiehať a vrážať do ľudí … boli o 18:26 hod nasadené dve vodné delá. Zhromaždenie však vydržalo zotrvať … do ohláseného skončenia o 18:30“
+- Výrok o príčine rozpadu je pravý, dôvod však Gorbačov uviedol iný: havária otvorila cestu slobode slova a starý systém ju neprežil. Zatajovanie v tom istom článku popieral. Veta v zhrnutí (hodnotenie autora) môže zostať. Zdroj: https://www.namibian.com.na/turning-point-at-chernobyl/ (pretlač z Project Syndicate) – „perhaps the real cause of the collapse of the Soviet Union“; „opened the possibility of much greater freedom of expression, to the point that the …
+- V Lipsku znelo 9. októbra „Wir sind das Volk“, teda my sme ľud, od ktorého sa vláda odvodzuje. „Sme jeden národ“ (Wir sind ein Volk) prišlo až v novembri a znamenalo zjednotenie. Zdroj: https://collections.vam.ac.uk/item/O191012 – prvé heslo z 9. 10. 1989 sa v novembri zmenilo na „Wir sind ein Volk“; https://www.deutschland.de/en/topic/politics/german-reunification-we-are-the-people
+- Dražská povedala vymyslený príbeh prvý raz 18. novembra predpoludním, Uhl ho odovzdal Slobodnej Európe v ten istý deň večer. Zdroj: https://psp.cz/eknih/1990fs/tisky/t123606.htm (správa komisie Federálneho zhromaždenia) – prvé rozprávanie 18. 11. 1989 o 11.15, Uhl do Slobodnej Európy o 22.15
+- Na Námestí SNP sa rečnilo z tribúny. Balkón patrí k Prahe (Melantrich na Václavskom námestí). (pravdepodobné) Zdroj: https://www.upn.gov.sk/publikacieweb/november-89.pdf, s. 139 – fotografia „Príprava tribúny na demonštráciu na bratislavskom Nám. SNP“; https://www.teraz.sk/slovensko/jan-budaj-november-1989/106585-clanok.html – Budaj moderoval na tribúnach
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Počet hlasov 92 v Snemovni ľudu 25. 11. 1992 potvrdzuje len novinový článok (CNN Prima News, 2022); potrebných 90 hlasov je isté. Rychlík potvrdzuje tesnú väčšinu.
+- Hlasovanie o Deklarácii zvrchovanosti (113 zo 147) je potvrdené z TASR, stenozáznam som nevidel.
+- Správa komisie SNR hovorí po Sviečkovej manifestácii o 138 predvedených; číslo 141 v knihe je oficiálny údaj, ktorý preberá ÚPN. Netreba meniť.
+- Pamätná doska na Hviezdoslavovom námestí v časti Na cestách.
 
 ## Otvorené otázky
 

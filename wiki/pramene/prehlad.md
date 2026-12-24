@@ -1,189 +1,411 @@
 # Pramene knihy
 
-Všetkých 181 položiek z `typst/literatura.bib`. Pri importe sa pramene **neotvárali**: tabuľka hovorí, kde sa citujú, nie čo naozaj dokladajú. Keď sa prameň otvorí a overí, dostane vlastnú stránku `pramene/<kľúč>.md` podľa vzoru v `CLAUDE.md`.
+Všetkých 405 položiek z `typst/literatura.bib`. V stĺpci „Čo dokladá“ je to, čo sa v prameni pri overovaní 24. 12. 2026 naozaj našlo a kde sa to videlo. Pomlčka znamená, že prameň je v knihe od začiatku a pri overovaní sa **neotváral**.
 
-Veta, pri ktorej sa prameň cituje, je na stránke príslušnej kapitoly v časti „Pramene“.
-
-| Kľúč | Autor | Názov | Rok | Kapitoly |
-|---|---|---|---|---|
-| `spindler1993` | Spindler, Konrad | Der Mann im Eis: Die Ötztaler Mumie verrät die Geheimnisse der Steinzeit | 1993 | 1 |
-| `godley1920` | Herodotos | Herodotus, with an English Translation, Vol. I: Books I and II | 1920 | 1 |
-| `robert1968` | Robert, Louis | De Delphes à l'Oxus: inscriptions grecques nouvelles de la Bactriane | 1968 | 7 |
-| `carr1961` | Carr, Edward Hallett | What Is History? | 1961 | 1 |
-| `valla1440` | Valla, Lorenzo | On the Donation of Constantine | 2007 | 1, 12 |
-| `watson1993` | Sima, Qian | Records of the Grand Historian: Han Dynasty | 1993 | 1, 5 |
-| `kramer1956` | Kramer, Samuel Noah | History Begins at Sumer: Thirty-Nine Firsts in Recorded History | 1981 | 3 |
-| `robinson2012` | Robinson, Andrew | Cracking the Egyptian Code: The Revolutionary Life of Jean-François Champollion | 2012 | 3 |
-| `george1999` | George, Andrew R. | The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian | 1999 | 3 |
-| `roth1997` | Roth, Martha T. | Law Collections from Mesopotamia and Asia Minor | 1997 | 3 |
-| `lichtheim1976` | Lichtheim, Miriam | Ancient Egyptian Literature. Volume II: The New Kingdom | 1976 | 3 |
-| `cline2014` | Cline, Eric H. | 1177 B.C.: The Year Civilization Collapsed | 2014 | 3 |
-| `oppenheim1967` | Oppenheim, A. Leo | Letters from Mesopotamia: Official, Business, and Private Letters on Clay Tablets from Two Millennia | 1967 | 3 |
-| `doniger1981` | O'Flaherty, Wendy Doniger | The Rig Veda: An Anthology | 1981 | 4 |
-| `miller1986` | Miller, Barbara Stoler | The Bhagavad-Gita: Krishna's Counsel in Time of War | 1986 | 4 |
-| `rhysdavids1881` | Rhys Davids, Thomas William | Buddhist Suttas | 1881 | 4 |
-| `thapar1961` | Thapar, Romila | Aśoka and the Decline of the Mauryas | 1961 | 4 |
-| `legge1861` | Legge, James | The Chinese Classics, Vol. I: Confucian Analects, The Great Learning, and The Doctrine of the Mean | 1861 | 5 |
-| `legge1891` | Legge, James | The Texts of Taoism | 1891 | 5 |
-| `tsunoda1951` | Tsunoda, Ryusaku and Goodrich, L. Carrington | Japan in the Chinese Dynastic Histories: Later Han Through Ming Dynasties | 1951 | 5 |
-| `kenyon1891` | Aristotelés | The Athenian Constitution | 1891 | 6 |
-| `smyth1926` | Aischylos | Aeschylus, with an English Translation, Vol. I: Suppliant Maidens, Persians, Prometheus, Seven Against Thebes | 1926 | 6 |
-| `jowett1881` | Thukydidés | Thucydides Translated into English | 1881 | 6 |
-| `jowett1871` | Platón | The Dialogues of Plato | 1871 | 7 |
-| `chinnock1884` | Arrianos | The Anabasis of Alexander | 1884 | 7 |
-| `roberts1912` | Livius, Titus | The History of Rome | 1912 | 8 |
-| `long1862` | Marcus Aurelius | The Thoughts of the Emperor M. Aurelius Antoninus | 1862 | 9 |
-| `shipley1924` | Augustus | Res Gestae Divi Augusti | 1924 | 9 |
-| `rolfe1914` | Suetonius | The Lives of the Caesars | 1914 | 8 |
-| `bennett1925` | Frontinus, Sextus Iulius | The Stratagems and The Aqueducts of Rome | 1925 | 9 |
-| `morgan1914` | Vitruvius | The Ten Books on Architecture | 1914 | 9 |
-| `gibbon1776` | Gibbon, Edward | The History of the Decline and Fall of the Roman Empire | 1776 | 9 |
-| `jones1923` | Strabón | The Geography of Strabo, Vol. II | 1923 | 9 |
-| `ramsay1918` | Juvenalis | Juvenal and Persius | 1918 | 9 |
-| `firth1900` | Plinius mladší | The Letters of the Younger Pliny, Second Series | 1900 | 9 |
-| `cary1927` | Cassius Dio | Roman History, Vol. IX | 1927 | 9 |
-| `church1876` | Tacitus | Annals of Tacitus | 1876 | 9 |
-| `fremantle1893` | Hieronymus | The Principal Works of St. Jerome | 1893 | 9 |
-| `mcdevitte1869` | Caesar, Gaius Iulius | Caesar's Gallic War | 1869 | 8 |
-| `stephens1841` | Stephens, John Lloyd | Incidents of Travel in Central America, Chiapas, and Yucatan | 1841 | 10 |
-| `brasseur1864` | Landa, Diego de | Relation des choses de Yucatan de Diego de Landa | 1864 | 10 |
-| `dewing1914` | Prokopios z Kaisareie | History of the Wars, Books I and II | 1914 | 11 |
-| `stewart1888` | Prokopios z Kaisareie | Of the Buildings of Justinian | 1888 | 11 |
-| `bekker1840` | Konštantín VII. Porfyrogennétos | De thematibus et de administrando imperio | 1840 | 11, 13 |
-| `rosen1831` | Muhammad ibn Músá al-Chvárizmí | The Algebra of Mohammed ben Musa | 1831 | 11 |
-| `turner1880` | Einhard | Life of Charlemagne | 1880 | 12 |
-| `brehaut1916` | Gregor z Tours | History of the Franks | 1916 | 12 |
-| `dewing1924` | Prokopios z Kaisareie | History of the Wars, Books VI (continued) and VII | 1924 | 12 |
-| `krusch1888` | Fredegar | Chronicarum quae dicuntur Fredegarii Scholastici libri IV | 1888 | 12 |
-| `ingram1823` | – | The Saxon Chronicle, with an English Translation | 1823 | 12, 15 |
-| `pastrnek1902` | Pastrnek, František | Dějiny slovanských apoštolů Cyrilla a Methoda s rozborem a otiskem hlavních pramenů | 1902 | 13 |
-| `endlicher1849` | Endlicher, Stephanus Ladislaus | Rerum Hungaricarum monumenta Arpadiana | 1849 | 13, 17 |
-| `giles1898` | Giles, Herbert A. | Chinese Poetry in English Verse | 1898 | 14 |
-| `waley1928` | Sei Šónagon | The Pillow-Book of Sei Shōnagon | 1928 | 14 |
-| `pelliot1902` | Pelliot, Paul | Mémoires sur les coutumes du Cambodge par Tcheou Ta-kouan | 1902 | 14 |
-| `thatcher1905` | Thatcher, Oliver J. and McNeal, Edgar Holmes | A Source Book for Mediæval History | 1905 | 15 |
-| `yule1903` | Marco Polo | The Book of Ser Marco Polo the Venetian | 1903 | 15 |
-| `browne1906` | Browne, Edward G. | A Literary History of Persia, Vol. II: From Firdawsí to Sa'di | 1906 | 16 |
-| `rockhill1900` | Viliam z Rubruku | The Journey of William of Rubruck to the Eastern Parts of the World, 1253 – 55 | 1900 | 16 |
-| `rigg1903` | Boccaccio, Giovanni | The Decameron | 1903 | 16 |
-| `mollay1971` | Mollay, Karl | Die Denkwürdigkeiten der Helene Kottannerin (1439 – 1440) | 1971 | 17 |
-| `barrett1931` | – | The Trial of Jeanne d'Arc | 1931 | 18 |
-| `riggs1954` | Kritobulos | History of Mehmed the Conqueror | 1954 | 18 |
-| `richter1883` | Leonardo da Vinci | The Literary Works of Leonardo da Vinci | 1883 | 18 |
-| `maudslay1908` | Díaz del Castillo, Bernal | The True History of the Conquest of New Spain, Vol. II | 1910 | 18 |
-| `robertson1906` | Pigafetta, Antonio | Magellan's Voyage around the World | 1906 | 19 |
-| `leonportilla1962` | León-Portilla, Miguel | The Broken Spears: The Aztec Account of the Conquest of Mexico | 1962 | 19 |
-| `luther1521` | Luther, Martin | Luther's Works, Vol. 32: Career of the Reformer II | 1958 | 20 |
-| `drake1957` | Galilei, Galileo | Discoveries and Opinions of Galileo | 1957 | 22 |
-| `goodrick1912` | Grimmelshausen, Hans Jakob Christoffel von | The Adventurous Simplicissimus | 1912 | 20 |
-| `wilson2009` | Wilson, Peter H. | Europe's Tragedy: A History of the Thirty Years War | 2009 | 20 |
-| `keatinge1896` | Komenský, Ján Amos | The Great Didactic | 1896 | 21 |
-| `blaskovic1989` | Blaškovič, Jozef | Rozsah osmanskej moci na južnom Slovensku | 1989 | 21 |
-| `keynes1947` | Keynes, John Maynard | Newton, the Man | 1947 | 22 |
-| `stukeley1936` | Stukeley, William | Memoirs of Sir Isaac Newton's Life | 1936 | 22 |
-| `charles1649` | Karol I. | King Charls His Speech Made upon the Scaffold at Whitehall-Gate | 1649 | 23 |
-| `johnson1724` | Johnson, Charles | A General History of the Robberies and Murders of the Most Notorious Pyrates | 1724 | 23 |
-| `goldgar2007` | Goldgar, Anne | Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age | 2007 | 23 |
-| `pawson1975` | Pawson, Michael and Buisseret, David | Port Royal, Jamaica | 1975 | 23 |
-| `backhouse1914` | Backhouse, Edmund and Bland, J. O. P. | Annals and Memoirs of the Court of Peking | 1914 | 24 |
-| `equiano1789` | Equiano, Olaudah | The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African | 1789 | 24 |
-| `eltis2010` | Eltis, David and Richardson, David | Atlas of the Transatlantic Slave Trade | 2010 | 24 |
-| `maddison2001` | Maddison, Angus | The World Economy: A Millennial Perspective | 2001 | 24 |
-| `kant1784` | Kant, Immanuel | Beantwortung der Frage: Was ist Aufklärung? | 1784 | 25 |
-| `smith1776` | Smith, Adam | An Inquiry into the Nature and Causes of the Wealth of Nations | 1776 | 25 |
-| `declaration1776` | Continental Congress | The Unanimous Declaration of the Thirteen United States of America | 1776 | 26 |
-| `adams1876` | Adams, John and Adams, Abigail | Familiar Letters of John Adams and His Wife Abigail Adams, during the Revolution | 1876 | 26 |
-| `hamilton2006` | Hamilton, Donny L. | Pirates and Merchants: Port Royal, Jamaica | 2006 | 23 |
-| `blaskovics1993` | Blaskovics, József | Az újvári ejálet török adóösszeírásai | 1993 | 21 |
-| `lascasas1951` | Las Casas, Bartolomé de | Historia de las Indias | 1951 | 19 |
-| `luther1545` | Luther, Martin | Preface to the Complete Edition of Luther's Latin Writings | 1960 | 20 |
-| `alvarez2009` | Alvarez, Gonzalo and Ceballos, Francisco C. and Quinteiro, Celsa | The Role of Inbreeding in the Extinction of a European Royal Dynasty | 2009 | 23 |
-| `harrison2017` | Harrison, Henrietta | The Qianlong Emperor's Letter to George III and the Early-Twentieth-Century Origins of Ideas about Traditional China's Foreign Relations | 2017 | 24 |
-| `sieyes1789` | Sieyès, Emmanuel-Joseph | Qu'est-ce que le Tiers-État? | 1789 | 27 |
-| `ddhc1789` | Assemblée nationale constituante | Déclaration des droits de l'homme et du citoyen du 26 août 1789 | 1789 | 27 |
-| `robespierre1794` | Robespierre, Maximilien | Sur les principes de morale politique qui doivent guider la Convention nationale dans l'administration intérieure de la République | 1794 | 27 |
-| `alder2002` | Alder, Ken | The Measure of All Things: The Seven-Year Odyssey and Hidden Error That Transformed the World | 2002 | 27 |
-| `raoult2006` | Raoult, Didier and Dutour, Olivier and Houhamdi, Linda and Jankauskas, Rimantas and Fournier, Pierre-Edouard and Ardagna, Yann and Drancourt, Michel and Signoli, Michel and La, Vu Dang and Macia, Yves and Aboudharam, Gérard | Evidence for Louse-Transmitted Diseases in Soldiers of Napoleon's Grand Army in Vilnius | 2006 | 27 |
-| `doyle2002` | Doyle, William | The Oxford History of the French Revolution | 2002 | 27 |
-| `roberts2014` | Roberts, Andrew | Napoleon the Great | 2014 | 27 |
-| `dubois2004` | Dubois, Laurent | Avengers of the New World: The Story of the Haitian Revolution | 2004 | 27 |
-| `allen2009` | Allen, Robert C. | The British Industrial Revolution in Global Perspective | 2009 | 28 |
-| `sadler1832` | House of Commons | Report from the Committee on the Bill to Regulate the Labour of Children in the Mills and Factories of the United Kingdom | 1832 | 28 |
-| `engels1845` | Engels, Friedrich | Die Lage der arbeitenden Klasse in England | 1845 | 28 |
-| `floud1990` | Floud, Roderick and Wachter, Kenneth and Gregory, Annabel | Height, Health and History: Nutritional Status in the United Kingdom, 1750 – 1980 | 1990 | 28 |
-| `pomeranz2000` | Pomeranz, Kenneth | The Great Divergence: China, Europe, and the Making of the Modern World Economy | 2000 | 28, 32 |
-| `kollar1824` | Kollár, Ján | Slávy dcera ve třech zpěvích | 1824 | 29 |
-| `stur1846` | Štúr, Ľudovít | Nárečja slovenskuo alebo potreba písaňja v tomto nárečí | 1846 | 29 |
-| `ziadosti1848` | – | Žiadosti slovenského národa | 1848 | 29 |
-| `douglass1852` | Douglass, Frederick | Oration, Delivered in Corinthian Hall, Rochester, July 5th, 1852 | 1852 | 30 |
-| `lincoln1863` | Lincoln, Abraham | Address Delivered at the Dedication of the Cemetery at Gettysburg | 1863 | 30 |
-| `bismarck1862` | Bismarck, Otto von | Rede vor der Budgetkommission des preußischen Abgeordnetenhauses am 30. September 1862 | 1862 | 31 |
-| `setonwatson1908` | Seton-Watson, Robert William | Racial Problems in Hungary | 1908 | 31 |
-| `bairoch1982` | Bairoch, Paul | International Industrialization Levels from 1750 to 1980 | 1982 | 32 |
-| `lin1839` | Lin Ce-sü | Letter to Queen Victoria | 1839 | 32 |
-| `teng1954` | Teng, Ssu-yü and Fairbank, John K. | China's Response to the West: A Documentary Survey, 1839 – 1923 | 1954 | 32 |
-| `spence1990` | Spence, Jonathan D. | The Search for Modern China | 1990 | 37 |
-| `platt2012` | Platt, Stephen R. | Autumn in the Heavenly Kingdom: China, the West, and the Epic Story of the Taiping Civil War | 2012 | 32 |
-| `meidzi1868` | Cisár Meidži | Gokadžó no goseimon (Prísaha piatich článkov) | 1868 | 32 |
-| `jansen2000` | Jansen, Marius B. | The Making of Modern Japan | 2000 | 32, 37 |
-| `seth2010` | Seth, Michael J. | A History of Korea: From Antiquity to the Present | 2010 | 18, 32, 37 |
-| `ledyard1998` | Ledyard, Gari K. | The Korean Language Reform of 1446 | 1998 | 18 |
-| `hawley2005` | Hawley, Samuel | The Imjin War: Japan's Sixteenth-Century Invasion of Korea and Attempt to Conquer China | 2005 | 24 |
-| `dalrymple2006` | Dalrymple, William | The Last Mughal: The Fall of a Dynasty, Delhi, 1857 | 2006 | 32 |
-| `karabell2003` | Karabell, Zachary | Parting the Desert: The Creation of the Suez Canal | 2003 | 32 |
-| `headrick1981` | Headrick, Daniel R. | The Tools of Empire: Technology and European Imperialism in the Nineteenth Century | 1981 | 32 |
-| `pakenham1991` | Pakenham, Thomas | The Scramble for Africa, 1876 – 1912 | 1991 | 32 |
-| `hochschild1998` | Hochschild, Adam | King Leopold's Ghost: A Story of Greed, Terror, and Heroism in Colonial Africa | 1998 | 32 |
-| `jeal2007` | Jeal, Tim | Stanley: The Impossible Life of Africa's Greatest Explorer | 2007 | 32 |
-| `belloc1898` | Belloc, Hilaire | The Modern Traveller | 1898 | 32 |
-| `darwin1859` | Darwin, Charles | On the Origin of Species by Means of Natural Selection | 1859 | 33 |
-| `standage1998` | Standage, Tom | The Victorian Internet: The Remarkable Story of the Telegraph and the Nineteenth Century's On-line Pioneers | 1998 | 33 |
-| `kingslake1989` | Kingslake, Rudolf | A History of the Photographic Lens | 1989 | 33 |
-| `jonnes2003` | Jonnes, Jill | Empires of Light: Edison, Tesla, Westinghouse, and the Race to Electrify the World | 2003 | 33 |
-| `geison1995` | Geison, Gerald L. | The Private Science of Louis Pasteur | 1995 | 33 |
-| `kovac1998` | Kováč, Dušan | Dejiny Slovenska | 1998 | 29, 31, 38 |
-| `hobsbawm1962` | Hobsbawm, Eric J. | The Age of Revolution: Europe 1789 – 1848 | 1962 | 29 |
-| `deak1979` | Deák, István | The Lawful Revolution: Louis Kossuth and the Hungarians, 1848 – 1849 | 1979 | 29 |
-| `mcpherson1988` | McPherson, James M. | Battle Cry of Freedom: The Civil War Era | 1988 | 30 |
-| `hacker2011` | Hacker, J. David | A Census-Based Count of the Civil War Dead | 2011 | 30 |
-| `hounshell1984` | Hounshell, David A. | From the American System to Mass Production, 1800 – 1932 | 1984 | 30 |
-| `lynch2006` | Lynch, John | Simón Bolívar: A Life | 2006 | 30 |
-| `clark2006` | Clark, Christopher | Iron Kingdom: The Rise and Downfall of Prussia, 1600 – 1947 | 2006 | 31 |
-| `taylor1948` | Taylor, A. J. P. | The Habsburg Monarchy 1809 – 1918 | 1948 | 31 |
-| `owen1920` | Owen, Wilfred | Poems | 1920 | 34 |
-| `figes1996` | Figes, Orlando | A People's Tragedy: The Russian Revolution 1891 – 1924 | 1996 | 35 |
-| `keynes1919` | Keynes, John Maynard | The Economic Consequences of the Peace | 1919 | 35 |
-| `fergusson1975` | Fergusson, Adam | When Money Dies: The Nightmare of the Weimar Collapse | 1975 | 35 |
-| `mango1999` | Mango, Andrew | Atatürk | 1999 | 35 |
-| `galbraith1955` | Galbraith, John Kenneth | The Great Crash 1929 | 1955 | 36 |
-| `snyder2010` | Snyder, Timothy | Bloodlands: Europe Between Hitler and Stalin | 2010 | 36 |
-| `thomas1961` | Thomas, Hugh | The Spanish Civil War | 1961 | 36 |
-| `chamberlain1939` | Chamberlain, Neville | In Search of Peace: Speeches 1937 – 1938 | 1939 | 36 |
-| `taylor1961` | Taylor, A. J. P. | The Origins of the Second World War | 1961 | 36 |
-| `brown1989` | Brown, Judith M. | Gandhi: Prisoner of Hope | 1989 | 37 |
-| `mckenzie1920` | McKenzie, Frederick Arthur | Korea's Fight for Freedom | 1920 | 37 |
-| `rabe1998` | Rabe, John | The Good Man of Nanking: The Diaries of John Rabe | 1998 | 37 |
-| `yergin1991` | Yergin, Daniel | The Prize: The Epic Quest for Oil, Money, and Power | 1991 | 37 |
-| `hodges1983` | Hodges, Andrew | Alan Turing: The Enigma | 1983 | 38 |
-| `rhodes1986` | Rhodes, Richard | The Making of the Atomic Bomb | 1986 | 38 |
-| `vrba1963` | Vrba, Rudolf and Bestic, Alan | I Cannot Forgive | 1963 | 38 |
-| `hirohito1945` | Hirohito | Imperial Rescript on the Termination of the War (Daitōa sensō shūketsu no shōsho) | 1945 | 38 |
-| `gaddis2005` | Gaddis, John Lewis | The Cold War: A New History | 2005 | 39 |
-| `london1968` | London, Artur | L'Aveu: Dans l'engrenage du procès de Prague | 1968 | 39 |
-| `williams1997` | Williams, Kieran | The Prague Spring and its Aftermath: Czechoslovak Politics, 1968 – 1970 | 1997 | 39 |
-| `truman1947` | Truman, Harry S. | Address of the President to Congress, Recommending Assistance to Greece and Turkey | 1947 | 39 |
-| `nehru1947` | Nehru, Jawaharlal | Tryst with Destiny: Speech to the Constituent Assembly | 1947 | 40 |
-| `dikotter2010` | Dikötter, Frank | Mao's Great Famine: The History of China's Most Devastating Catastrophe, 1958 – 1962 | 2010 | 40 |
-| `lee2000` | Lee, Kuan Yew | From Third World to First: The Singapore Story 1965 – 2000 | 2000 | 40 |
-| `cumings1997` | Cumings, Bruce | Korea's Place in the Sun: A Modern History | 1997 | 40 |
-| `insag1992` | International Nuclear Safety Advisory Group | The Chernobyl Accident: Updating of INSAG-1 (INSAG-7) | 1992 | 41 |
-| `krapfl2013` | Krapfl, James | Revolution with a Human Face: Politics, Culture, and Community in Czechoslovakia, 1989 – 1992 | 2013 | 41 |
-| `deklaracia1918` | Slovenská národná rada | Deklarácia slovenského národa | 1918 | 35 |
-| `deklaracia1992` | Slovenská národná rada | Deklarácia Slovenskej národnej rady o zvrchovanosti Slovenskej republiky | 1992 | 41 |
-| `bernerslee1991` | Berners-Lee, Tim | WorldWideWeb: Summary | 1991 | 42 |
-| `russell2021` | Russell, Stuart and Norvig, Peter | Artificial Intelligence: A Modern Approach | 2021 | 42 |
-| `lorimer1908` | Lorimer, John Gordon | Gazetteer of the Persian Gulf, Oman and Central Arabia. Vol. II: Geographical and Statistical | 1908 | 37 |
-| `carter2012` | Carter, Robert A. | Sea of Pearls: Seven Thousand Years of the Industry that Shaped the Gulf | 2012 | 37 |
-| `kamenec1991` | Kamenec, Ivan | Po stopách tragédie | 1991 | 38 |
-| `eurostat2026` | Eurostat | Gross domestic product (GDP) and main components per capita, annual data (nama\_10\_pc); GDP per capita in PPS (tec00114) | 2026 | 42 |
-| `nbs2023` | Národná banka Slovenska | Štrukturálne výzvy 2023 | 2023 | 42 |
+| Kľúč | Autor | Názov | Rok | Kapitoly | Čo dokladá a kde sa to videlo |
+|---|---|---|---|---|---|
+| `spindler1993` | Spindler, Konrad | Der Mann im Eis: Die Ötztaler Mumie verrät die Geheimnisse der Steinzeit | 1993 | 1 | – |
+| `godley1920` | Herodotos | Herodotus, with an English Translation, Vol. I: Books I and II | 1920 | 1, 3, 6 | Herodotos II, 124-125: stotisíc mužov po tri mesiace a 1600 talentov za reďkovky, cibuľu a cesnak. (https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0126%3Abook%3D2%3Achapter%3D125 (preklad Godley 1920): „how much was …); Herodotos I, 30–33 a 86: rozhovor Solóna s Kroisom (Godleyho zv. I obsahuje knihy I–II) (Text knihy I v inom preklade: https://classics.mit.edu/Herodotus/history.1.i.html) |
+| `robert1968` | Robert, Louis | De Delphes à l'Oxus: inscriptions grecques nouvelles de la Bactriane | 1968 | 7 | – |
+| `carr1961` | Carr, Edward Hallett | What Is History? | 1961 | 1 | – |
+| `valla1440` | Valla, Lorenzo | On the Donation of Constantine | 2007 | 1, 12 | – |
+| `watson1993` | Sima, Qian | Records of the Grand Historian: Han Dynasty | 1993 | 1, 5 | – |
+| `kramer1956` | Kramer, Samuel Noah | History Begins at Sumer: Thirty-Nine Firsts in Recorded History | 1981 | 3 | – |
+| `robinson2012` | Robinson, Andrew | Cracking the Egyptian Code: The Revolutionary Life of Jean-François Champollion | 2012 | 3 | – |
+| `george1999` | George, Andrew R. | The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian | 1999 | 3 | – |
+| `roth1997` | Roth, Martha T. | Law Collections from Mesopotamia and Asia Minor | 1997 | 3 | – |
+| `lichtheim1976` | Lichtheim, Miriam | Ancient Egyptian Literature. Volume II: The New Kingdom | 1976 | 3 | – |
+| `cline2014` | Cline, Eric H. | 1177 B.C.: The Year Civilization Collapsed | 2014 | 3 | – |
+| `oppenheim1967` | Oppenheim, A. Leo | Letters from Mesopotamia: Official, Business, and Private Letters on Clay Tablets from Two Millennia | 1967 | 3 | – |
+| `doniger1981` | O'Flaherty, Wendy Doniger | The Rig Veda: An Anthology | 1981 | 4 | – |
+| `miller1986` | Miller, Barbara Stoler | The Bhagavad-Gita: Krishna's Counsel in Time of War | 1986 | 4 | – |
+| `rhysdavids1881` | Rhys Davids, Thomas William | Buddhist Suttas | 1881 | 4 | – |
+| `thapar1961` | Thapar, Romila | Aśoka and the Decline of the Mauryas | 1961 | 4 | – |
+| `legge1861` | Legge, James | The Chinese Classics, Vol. I: Confucian Analects, The Great Learning, and The Doctrine of the Mean | 1861 | 5 | – |
+| `legge1891` | Legge, James | The Texts of Taoism | 1891 | 5 | – |
+| `tsunoda1951` | Tsunoda, Ryusaku and Goodrich, L. Carrington | Japan in the Chinese Dynastic Histories: Later Han Through Ming Dynasties | 1951 | 5 | – |
+| `kenyon1891` | Aristotelés | The Athenian Constitution | 1891 | 6 | Aténske zriadenie 21 (https://www.gutenberg.org/ebooks/26095 : „to the end that the new citizens might not be exposed by the habitual use of family names, but …) |
+| `smyth1926` | Aischylos | Aeschylus, with an English Translation, Vol. I: Suppliant Maidens, Persians, Prometheus, Seven Against Thebes | 1922 | 6 | – |
+| `jowett1881` | Thukydidés | Thucydides Translated into English | 1881 | 6 | – |
+| `jowett1871` | Platón | The Dialogues of Plato | 1871 | 7 | – |
+| `chinnock1884` | Arrianos | The Anabasis of Alexander | 1884 | 7 | – |
+| `roberts1912` | Livius, Titus | The History of Rome | 1912 | 8 | – |
+| `long1862` | Marcus Aurelius | The Thoughts of the Emperor M. Aurelius Antoninus | 1862 | 9 | – |
+| `shipley1924` | Augustus | Res Gestae Divi Augusti | 1924 | 9 | – |
+| `rolfe1914` | Suetonius | The Lives of the Caesars | 1914 | 8 | – |
+| `bennett1925` | Frontinus, Sextus Iulius | The Stratagems and The Aqueducts of Rome | 1925 | 9 | – |
+| `morgan1914` | Vitruvius | The Ten Books on Architecture | 1914 | 7, 9 | Vitruvius IX, úvod, 9–12: koruna a „Heuréka!“ (https://www.gutenberg.org/ebooks/20239) |
+| `gibbon1776` | Gibbon, Edward | The History of the Decline and Fall of the Roman Empire | 1776 | 9 | – |
+| `jones1923` | Strabón | The Geography of Strabo, Vol. II | 1923 | 9 | – |
+| `ramsay1918` | Juvenalis | Juvenal and Persius | 1918 | 9 | – |
+| `firth1900` | Plinius mladší | The Letters of the Younger Pliny, Second Series | 1900 | 9 | – |
+| `cary1927` | Cassius Dio | Roman History, Vol. IX | 1927 | 9 | – |
+| `church1876` | Tacitus | Annals of Tacitus | 1876 | 9 | – |
+| `fremantle1893` | Hieronymus | The Principal Works of St. Jerome | 1893 | 9 | – |
+| `mcdevitte1869` | Caesar, Gaius Iulius | Caesar's Gallic War | 1869 | 8 | – |
+| `stephens1841` | Stephens, John Lloyd | Incidents of Travel in Central America, Chiapas, and Yucatan | 1841 | 10 | – |
+| `brasseur1864` | Landa, Diego de | Relation des choses de Yucatan de Diego de Landa | 1864 | 10 | – |
+| `dewing1914` | Prokopios z Kaisareie | History of the Wars, Books I and II | 1914 | 11 | – |
+| `stewart1888` | Prokopios z Kaisareie | Of the Buildings of Justinian | 1888 | 11 | – |
+| `bekker1840` | Konštantín VII. Porfyrogennétos | De thematibus et de administrando imperio | 1840 | 11, 13 | – |
+| `rosen1831` | Muhammad ibn Músá al-Chvárizmí | The Algebra of Mohammed ben Musa | 1831 | 11 | – |
+| `turner1880` | Einhard | Life of Charlemagne | 1880 | 12 | – |
+| `brehaut1916` | Gregor z Tours | History of the Franks | 1916 | 12 | – |
+| `dewing1924` | Prokopios z Kaisareie | History of the Wars, Books VI (continued) and VII | 1924 | 12 | – |
+| `krusch1888` | Fredegar | Chronicarum quae dicuntur Fredegarii Scholastici libri IV | 1888 | 12 | – |
+| `ingram1823` |  | The Saxon Chronicle, with an English Translation | 1823 | 12, 15 | – |
+| `pastrnek1902` | Pastrnek, František | Dějiny slovanských apoštolů Cyrilla a Methoda s rozborem a otiskem hlavních pramenů | 1902 | 13 | – |
+| `endlicher1849` | Endlicher, Stephanus Ladislaus (ed.) | Rerum Hungaricarum monumenta Arpadiana | 1849 | 13, 17 | – |
+| `giles1898` | Giles, Herbert A. | Chinese Poetry in English Verse | 1898 | 14 | – |
+| `waley1928` | Sei Šónagon | The Pillow-Book of Sei Shōnagon | 1928 | 14 | – |
+| `pelliot1902` | Pelliot, Paul | Mémoires sur les coutumes du Cambodge par Tcheou Ta-kouan | 1902 | 14 | – |
+| `thatcher1905` | Thatcher, Oliver J. and McNeal, Edgar Holmes (ed.) | A Source Book for Mediæval History | 1905 | 15 | Gregorov list o Canosse (kľúč už existuje; plný text na gutenberg.org/ebooks/42707) |
+| `yule1903` | Marco Polo | The Book of Ser Marco Polo the Venetian | 1903 | 15 | – |
+| `browne1906` | Browne, Edward G. | A Literary History of Persia, Vol. II: From Firdawsí to Sa'di | 1906 | 16 | – |
+| `rockhill1900` | Viliam z Rubruku | The Journey of William of Rubruck to the Eastern Parts of the World, 1253 -- 55 | 1900 | 16 | – |
+| `rigg1903` | Boccaccio, Giovanni | The Decameron | 1903 | 16 | – |
+| `mollay1971` | Mollay, Karl (ed.) | Die Denkwürdigkeiten der Helene Kottannerin (1439 -- 1440) | 1971 | 17 | – |
+| `barrett1931` |  | The Trial of Jeanne d'Arc | 1931 | 18 | – |
+| `riggs1954` | Kritobulos | History of Mehmed the Conqueror | 1954 | 18 | – |
+| `richter1883` | Leonardo da Vinci | The Literary Works of Leonardo da Vinci | 1883 | 18 | – |
+| `maudslay1908` | Díaz del Castillo, Bernal | The True History of the Conquest of New Spain, Vol. II | 1910 | 18 | – |
+| `robertson1906` | Pigafetta, Antonio | Magellan's Voyage around the World | 1906 | 19 | – |
+| `leonportilla1962` | León-Portilla, Miguel (ed.) | The Broken Spears: The Aztec Account of the Conquest of Mexico | 1962 | 19 | – |
+| `luther1521` | Luther, Martin | Luther's Works, Vol. 32: Career of the Reformer II | 1958 | 20 | – |
+| `drake1957` | Galilei, Galileo | Discoveries and Opinions of Galileo | 1957 | 22 | – |
+| `goodrick1912` | Grimmelshausen, Hans Jakob Christoffel von | The Adventurous Simplicissimus | 1912 | 20 | – |
+| `wilson2009` | Wilson, Peter H. | Europe's Tragedy: A History of the Thirty Years War | 2009 | 20 | – |
+| `keatinge1896` | Komenský, Ján Amos | The Great Didactic | 1896 | 21 | – |
+| `blaskovic1989` | Blaskovics, József | Érsekújvár és vidéke a török hódoltság korában | 1989 | 21 | – |
+| `keynes1947` | Keynes, John Maynard | Newton, the Man | 1947 | 22 | – |
+| `stukeley1936` | Stukeley, William | Memoirs of Sir Isaac Newton's Life | 1936 | 22 | – |
+| `charles1649` | Karol I. | King Charls His Speech Made upon the Scaffold at Whitehall-Gate | 1649 | 23 | – |
+| `johnson1724` | Johnson, Charles | A General History of the Robberies and Murders of the Most Notorious Pyrates | 1724 | 23 | – |
+| `goldgar2007` | Goldgar, Anne | Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age | 2007 | 23 | – |
+| `pawson1975` | Pawson, Michael and Buisseret, David | Port Royal, Jamaica | 1975 | 23 | – |
+| `backhouse1914` | Backhouse, Edmund and Bland, J. O. P. | Annals and Memoirs of the Court of Peking | 1914 | 24 | – |
+| `equiano1789` | Equiano, Olaudah | The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African | 1789 | 24 | – |
+| `eltis2010` | Eltis, David and Richardson, David | Atlas of the Transatlantic Slave Trade | 2010 | 24 | – |
+| `maddison2001` | Maddison, Angus | The World Economy: A Millennial Perspective | 2001 | 24, 28 | HDP na obyvateľa: Spojené kráľovstvo 1707 a 4921, Čína 600 a 552 dolárov z roku 1990. (https://www.stat.berkeley.edu/~aldous/157/Papers/world_economy.pdf (Maddison, spoločné vydanie oboch zväzkov), tabuľky HDP na obyvateľa) |
+| `kant1784` | Kant, Immanuel | Beantwortung der Frage: Was ist Aufklärung? | 1784 | 25 | – |
+| `smith1776` | Smith, Adam | An Inquiry into the Nature and Causes of the Wealth of Nations | 1776 | 25 | – |
+| `declaration1776` | Continental Congress | The Unanimous Declaration of the Thirteen United States of America | 1776 | 26 | – |
+| `adams1876` | Adams, John and Adams, Abigail | Familiar Letters of John Adams and His Wife Abigail Adams, during the Revolution | 1876 | 26 | – |
+| `hamilton2006` | Hamilton, Donny L. | Pirates and Merchants: Port Royal, Jamaica | 2006 | 23 | – |
+| `blaskovics1993` | Blaskovics, József | Az újvári ejálet török adóösszeírásai | 1993 | 21 | – |
+| `lascasas1951` | Las Casas, Bartolomé de | Historia de las Indias | 1951 | 19 | – |
+| `luther1545` | Luther, Martin | Preface to the Complete Edition of Luther's Latin Writings | 1960 | 20 | – |
+| `alvarez2009` | Alvarez, Gonzalo and Ceballos, Francisco C. and Quinteiro, Celsa | The Role of Inbreeding in the Extinction of a European Royal Dynasty | 2009 | 23 | – |
+| `harrison2017` | Harrison, Henrietta | The Qianlong Emperor's Letter to George III and the Early-Twentieth-Century Origins of Ideas about Traditional China's Foreign Relations | 2017 | 24 | – |
+| `sieyes1789` | Sieyès, Emmanuel-Joseph | Qu'est-ce que le Tiers-État? | 1789 | 27 | – |
+| `ddhc1789` | Assemblée nationale constituante | Déclaration des droits de l'homme et du citoyen du 26 août 1789 | 1789 | 27 | – |
+| `robespierre1794` | Robespierre, Maximilien | Sur les principes de morale politique qui doivent guider la Convention nationale dans l'administration intérieure de la République | 1794 | 27 | – |
+| `alder2002` | Alder, Ken | The Measure of All Things: The Seven-Year Odyssey and Hidden Error That Transformed the World | 2002 | 27 | – |
+| `raoult2006` | Raoult, Didier and Dutour, Olivier and Houhamdi, Linda and Jankauskas, Rimantas and Fournier, Pierre-Edouard and Ardagna, Yann and Drancourt, Michel and Signoli, Michel and La, Vu Dang and Macia, Yves and Aboudharam, Gérard | Evidence for Louse-Transmitted Diseases in Soldiers of Napoleon's Grand Army in Vilnius | 2006 | 27 | – |
+| `doyle2002` | Doyle, William | The Oxford History of the French Revolution | 2002 | 27 | – |
+| `roberts2014` | Roberts, Andrew | Napoleon the Great | 2014 | 27 | – |
+| `dubois2004` | Dubois, Laurent | Avengers of the New World: The Story of the Haitian Revolution | 2004 | 27 | – |
+| `allen2009` | Allen, Robert C. | The British Industrial Revolution in Global Perspective | 2009 | 28 | – |
+| `sadler1832` | House of Commons | Report from the Committee on the Bill to Regulate the Labour of Children in the Mills and Factories of the United Kingdom | 1832 | 28 | – |
+| `engels1845` | Engels, Friedrich | Die Lage der arbeitenden Klasse in England | 1845 | 28 | – |
+| `floud1990` | Floud, Roderick and Wachter, Kenneth and Gregory, Annabel | Height, Health and History: Nutritional Status in the United Kingdom, 1750 -- 1980 | 1990 | 28 | – |
+| `pomeranz2000` | Pomeranz, Kenneth | The Great Divergence: China, Europe, and the Making of the Modern World Economy | 2000 | 28, 32 | – |
+| `kollar1824` | Kollár, Ján | Slávy dcera ve třech zpěvích | 1824 | 29 | – |
+| `stur1846` | Štúr, Ľudovít | Nárečja slovenskuo alebo potreba písaňja v tomto nárečí | 1846 | 29 | – |
+| `ziadosti1848` |  | Žiadosti slovenského národa | 1848 | 29 | – |
+| `douglass1852` | Douglass, Frederick | Oration, Delivered in Corinthian Hall, Rochester, July 5th, 1852 | 1852 | 30 | – |
+| `lincoln1863` | Lincoln, Abraham | Address Delivered at the Dedication of the Cemetery at Gettysburg | 1863 | 30 | – |
+| `bismarck1862` | Bismarck, Otto von | Rede vor der Budgetkommission des preußischen Abgeordnetenhauses am 30. September 1862 | 1862 | 31 | – |
+| `setonwatson1908` | Seton-Watson, Robert William | Racial Problems in Hungary | 1908 | 31 | priebeh streľby v Černovej, deväť mŕtvych na mieste, spolu pätnásť, vyše päťdesiat ranených (https://archive.org/details/racialproblemsin00setouoft, s. 341 – 342: „without any preliminary warning to the crowd to disperse, the …); Tiszov výrok v sneme (použité v oprave) (https://archive.org/details/racialproblemsin00setouoft, s. 166 – 167) |
+| `bairoch1982` | Bairoch, Paul | International Industrialization Levels from 1750 to 1980 | 1982 | 32 | – |
+| `lin1839` | Lin Ce-sü | Letter to Queen Victoria | 1839 | 32 | – |
+| `teng1954` | Teng, Ssu-yü and Fairbank, John K. | China's Response to the West: A Documentary Survey, 1839 -- 1923 | 1954 | 32 | – |
+| `spence1990` | Spence, Jonathan D. | The Search for Modern China | 1990 | 37 | – |
+| `platt2012` | Platt, Stephen R. | Autumn in the Heavenly Kingdom: China, the West, and the Epic Story of the Taiping Civil War | 2012 | 32 | – |
+| `meidzi1868` | Cisár Meidži | Gokadžó no goseimon (Prísaha piatich článkov) | 1868 | 32 | – |
+| `jansen2000` | Jansen, Marius B. | The Making of Modern Japan | 2000 | 32, 37 | – |
+| `seth2010` | Seth, Michael J. | A History of Korea: From Antiquity to the Present | 2010 | 18, 32, 37 | – |
+| `ledyard1998` | Ledyard, Gari K. | The Korean Language Reform of 1446 | 1998 | 18 | – |
+| `hawley2005` | Hawley, Samuel | The Imjin War: Japan's Sixteenth-Century Invasion of Korea and Attempt to Conquer China | 2005 | 24 | – |
+| `dalrymple2006` | Dalrymple, William | The Last Mughal: The Fall of a Dynasty, Delhi, 1857 | 2006 | 32 | – |
+| `karabell2003` | Karabell, Zachary | Parting the Desert: The Creation of the Suez Canal | 2003 | 32 | – |
+| `headrick1981` | Headrick, Daniel R. | The Tools of Empire: Technology and European Imperialism in the Nineteenth Century | 1981 | 32 | – |
+| `pakenham1991` | Pakenham, Thomas | The Scramble for Africa, 1876 -- 1912 | 1991 | 32 | – |
+| `hochschild1998` | Hochschild, Adam | King Leopold's Ghost: A Story of Greed, Terror, and Heroism in Colonial Africa | 1998 | 32 | – |
+| `jeal2007` | Jeal, Tim | Stanley: The Impossible Life of Africa's Greatest Explorer | 2007 | 32 | – |
+| `belloc1898` | Belloc, Hilaire | The Modern Traveller | 1898 | 32 | – |
+| `darwin1859` | Darwin, Charles | On the Origin of Species by Means of Natural Selection | 1859 | 33 | – |
+| `standage1998` | Standage, Tom | The Victorian Internet: The Remarkable Story of the Telegraph and the Nineteenth Century's On-line Pioneers | 1998 | 33 | – |
+| `kingslake1989` | Kingslake, Rudolf | A History of the Photographic Lens | 1989 | 33 | – |
+| `jonnes2003` | Jonnes, Jill | Empires of Light: Edison, Tesla, Westinghouse, and the Race to Electrify the World | 2003 | 33 | – |
+| `geison1995` | Geison, Gerald L. | The Private Science of Louis Pasteur | 1995 | 33 | – |
+| `kovac1998` | Kováč, Dušan | Dejiny Slovenska | 1998 | 29, 31, 38 | – |
+| `hobsbawm1962` | Hobsbawm, Eric J. | The Age of Revolution: Europe 1789 -- 1848 | 1962 | 29 | – |
+| `deak1979` | Deák, István | The Lawful Revolution: Louis Kossuth and the Hungarians, 1848 -- 1849 | 1979 | 29 | – |
+| `mcpherson1988` | McPherson, James M. | Battle Cry of Freedom: The Civil War Era | 1988 | 30 | – |
+| `hacker2011` | Hacker, J. David | A Census-Based Count of the Civil War Dead | 2011 | 30 | – |
+| `hounshell1984` | Hounshell, David A. | From the American System to Mass Production, 1800 -- 1932 | 1984 | 30 | – |
+| `lynch2006` | Lynch, John | Simón Bolívar: A Life | 2006 | 30 | – |
+| `clark2006` | Clark, Christopher | Iron Kingdom: The Rise and Downfall of Prussia, 1600 -- 1947 | 2006 | 31 | – |
+| `taylor1948` | Taylor, A. J. P. | The Habsburg Monarchy 1809 -- 1918 | 1948 | 31 | – |
+| `owen1920` | Owen, Wilfred | Poems | 1920 | 34 | – |
+| `figes1996` | Figes, Orlando | A People's Tragedy: The Russian Revolution 1891 -- 1924 | 1996 | 35 | – |
+| `keynes1919` | Keynes, John Maynard | The Economic Consequences of the Peace | 1919 | 35 | – |
+| `fergusson1975` | Fergusson, Adam | When Money Dies: The Nightmare of the Weimar Collapse | 1975 | 35 | – |
+| `mango1999` | Mango, Andrew | Atatürk | 1999 | 35 | – |
+| `galbraith1955` | Galbraith, John Kenneth | The Great Crash 1929 | 1955 | 36 | – |
+| `snyder2010` | Snyder, Timothy | Bloodlands: Europe Between Hitler and Stalin | 2010 | – | – |
+| `thomas1961` | Thomas, Hugh | The Spanish Civil War | 1961 | 36 | – |
+| `chamberlain1939` | Chamberlain, Neville | In Search of Peace: Speeches 1937 -- 1938 | 1939 | 36 | – |
+| `taylor1961` | Taylor, A. J. P. | The Origins of the Second World War | 1961 | 36 | – |
+| `brown1989` | Brown, Judith M. | Gandhi: Prisoner of Hope | 1989 | 37 | – |
+| `mckenzie1920` | McKenzie, Frederick Arthur | Korea's Fight for Freedom | 1920 | 37 | – |
+| `rabe1998` | Rabe, John | The Good Man of Nanking: The Diaries of John Rabe | 1998 | 37 | – |
+| `yergin1991` | Yergin, Daniel | The Prize: The Epic Quest for Oil, Money, and Power | 1991 | 37 | – |
+| `hodges1983` | Hodges, Andrew | Alan Turing: The Enigma | 1983 | 38 | – |
+| `rhodes1986` | Rhodes, Richard | The Making of the Atomic Bomb | 1986 | 38 | – |
+| `vrba1963` | Vrba, Rudolf and Bestic, Alan | I Cannot Forgive | 1963 | 38 | – |
+| `hirohito1945` | Hirohito | Imperial Rescript on the Termination of the War (Daitōa sensō shūketsu no shōsho) | 1945 | 38 | – |
+| `gaddis2005` | Gaddis, John Lewis | The Cold War: A New History | 2005 | 39 | – |
+| `london1968` | London, Artur | L'Aveu: Dans l'engrenage du procès de Prague | 1968 | 39 | – |
+| `williams1997` | Williams, Kieran | The Prague Spring and its Aftermath: Czechoslovak Politics, 1968 -- 1970 | 1997 | 39 | Následky invázie a podiel reformátorov na konci reforiem. (Crossref 10.1017/cbo9780511562990: „What was the political outcome of the invasion? What part did the reformers play in ending the …) |
+| `truman1947` | Truman, Harry S. | Address of the President to Congress, Recommending Assistance to Greece and Turkey | 1947 | 39 | – |
+| `nehru1947` | Nehru, Jawaharlal | Tryst with Destiny: Speech to the Constituent Assembly | 1947 | 40 | – |
+| `dikotter2010` | Dikötter, Frank | Mao's Great Famine: The History of China's Most Devastating Catastrophe, 1958 -- 1962 | 2010 | 40 | – |
+| `lee2000` | Lee, Kuan Yew | From Third World to First: The Singapore Story 1965 -- 2000 | 2000 | 40 | – |
+| `cumings1997` | Cumings, Bruce | Korea's Place in the Sun: A Modern History | 1997 | 40 | – |
+| `insag1992` | International Nuclear Safety Advisory Group | The Chernobyl Accident: Updating of INSAG-1 (INSAG-7) | 1992 | 41 | – |
+| `krapfl2013` | Krapfl, James | Revolution with a Human Face: Politics, Culture, and Community in Czechoslovakia, 1989 -- 1992 | 2013 | 41 | – |
+| `deklaracia1918` | Slovenská národná rada | Deklarácia slovenského národa | 1918 | 35 | – |
+| `deklaracia1992` | Slovenská národná rada | Deklarácia Slovenskej národnej rady o zvrchovanosti Slovenskej republiky | 1992 | 41 | – |
+| `bernerslee1991` | Berners-Lee, Tim | WorldWideWeb: Summary | 1991 | 42 | – |
+| `russell2021` | Russell, Stuart and Norvig, Peter | Artificial Intelligence: A Modern Approach | 2021 | 42 | – |
+| `lorimer1908` | Lorimer, John Gordon | Gazetteer of the Persian Gulf, Oman and Central Arabia. Vol. II: Geographical and Statistical | 1908 | 37 | – |
+| `carter2012` | Carter, Robert A. | Sea of Pearls: Seven Thousand Years of the Industry that Shaped the Gulf | 2012 | 37 | – |
+| `kamenec1991` | Kamenec, Ivan | Po stopách tragédie | 1991 | 38 | – |
+| `eurostat2026` | Eurostat | Gross domestic product (GDP) and main components per capita, annual data (nama\_10\_pc); GDP per capita in PPS (tec00114) | 2026 | 42 | – |
+| `nbs2023` | Národná banka Slovenska | Štrukturálne výzvy 2023 | 2023 | 42 | – |
+| `baadsgaard2011` | Baadsgaard, Aubrey and Monge, Janet and Cox, Samantha and Zettler, Richard L. | Human Sacrifice and Intentional Corpse Preservation in the Royal Cemetery of Ur | 2011 | 3 | CT dvoch lebiek z Uru: obete zabil úder ostrým nástrojom, nie jed. (Crossref 10.1017/s0003598x00067417, abstrakt: „The authors investigate two of the original skulls with CT scans … they were felled with a …) |
+| `dalley2013` | Dalley, Stephanie | The Mystery of the Hanging Garden of Babylon: An Elusive World Wonder Traced | 2013 | 3 | Hypotéza, že visuté záhrady boli Sinacheribove v Ninive. (https://blog.oup.com/2013/06/mystery-hanging-garden-babylon/ (článok autorky o knihe): „so many confusions, especially Nebuchadnezzar for …) |
+| `fall2014` | Fall, A. and Weber, B. and Pakpour, M. and Lenoir, N. and Shahidzadeh, N. and Fiscina, J. and Wagner, C. and Bonn, D. | Sliding Friction on Wet and Dry Sand | 2014 | 3 | Trenie na vlhkom piesku klesá vďaka vodným mostíkom, priveľa vody ho opäť zvýši. (Europe PMC, abstrakt 10.1103/PhysRevLett.112.175502: „sliding friction on sand is greatly reduced by the addition of some-but not too …) |
+| `tallet2021` | Tallet, Pierre and Lehner, Mark | The Red Sea Scrolls: How Ancient Papyri Reveal the Secrets of the Pyramids | 2021 | 3 | Mererov denník: štyridsať mužov, vápenec z Tury do Gízy, priebeh ciest po dňoch. (Recenzia knihy s citátmi z denníka, https://www.lrb.co.uk/the-paper/v47/n08/robert-cioffi/in-gold-and-lapis-lazuli: „oversaw a team of …) |
+| `strudwick2005` | Strudwick, Nigel C. | Texts from the Pyramid Age | 2005 | 3 | Mená pracovných čiat písané červenou farbou na blokoch. (plný text, č. 81, s. 154-155) |
+| `sapirhen2015` | Sapir-Hen, Lidar and Meiri, Meirav and Finkelstein, Israel | Iron Age Pigs: New Evidence on Their Origin and Role in Forming Identity Boundaries | 2015 | 3 | Vyhýbanie sa bravčovému bolo rozšírené aj v nížinách mimo Filištínska. (abstrakt na Crossref a cambridge.org) |
+| `mutin2025` | Mutin, Benjamin and Zazzo, Antoine and Bondioli, Luca and Coppa, Alfredo and others | New Radiocarbon Dates of Human Tooth Enamel Reveal a Late Appearance of Farming Life in the Indus Valley | 2025 | 4 | Začiatok neolitu v Mehrgarhu medzi 5200 a 4900 pred n. l. (Europe PMC, abstrakt; Crossref 10.1038/s41598-025-92621-5) |
+| `possehl2006` | Possehl, Gregory L. | Shu-ilishu's Cylinder Seal | 2006 | 4 | Pečať Šu-ilišua, tlmočníka meluhhského jazyka, z akkadského obdobia. (https://www.penn.museum/sites/expedition/shu-ilishus-cylinder-seal/: „a translator of the Meluhhan language“) |
+| `yadav2010` | Yadav, Nisha and Joglekar, Hrishikesh and Rao, Rajesh P. N. and Vahia, Mayank N. and Adhikari, Ronojoy and Mahadevan, Iravatham | Statistical Analysis of the Indus Script Using n-Grams | 2010 | 4 | Asi 400 znakov, krátke texty, nijaký dvojjazyčný nápis, písmo nerozlúštené. (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0009506: „The script is yet to be deciphered … Around 400 distinct signs …) |
+| `narasimhan2019` | Narasimhan, Vagheesh M. and Patterson, Nick and Moorjani, Priya and Rohland, Nadin and others | The Formation of Human Populations in South and Central Asia | 2019 | 4 | Príchod potomkov stepných pastierov do južnej Ázie po roku 2000 pred n. l., stepný podiel dnes prevažne po mužskej línii. (https://pmc.ncbi.nlm.nih.gov/articles/PMC6822619/: „descendants of Steppe pastoralists who, starting around 4000 years ago, spread via …) |
+| `dales1964` | Dales, George F. | The Mythical Massacre at Mohenjo-Daro | 1964 | 4 | Rozbor kostier z Mohendžodara: nijaká vrstva skazy, požiar ani stopy obrany mesta. (https://www.penn.museum/sites/expedition/the-mythical-massacre-at-mohenjo-daro/ (cituje aj Wheelerovo „Indra stands accused“)) |
+| `weber1946` | Weber, Max | From Max Weber: Essays in Sociology | 1946 | 4 | Weberov výrok z prednášky Politika ako povolanie, s. 123-124. (plný text na archive.org (frommaxweberessa00webe): „classically represented in Indian literature, in the Kautaliya Arthasastra … In …) |
+| `calcagnile2019` | Calcagnile, Lucio and D'Elia, Marisa and Maruccio, Lucio and Braione, Eugenia and Celant, Alessandra and Quarta, Gianluca | Solving an Historical Puzzle: Radiocarbon Dating the Capitoline She Wolf | 2019 | 8 | rádiouhlíkové datovanie jadra Kapitolskej vlčice (https://ui.adsabs.harvard.edu/abs/2019NIMPB.455..209C – abstrakt: „The obtained results firmly anchor the statue to the XI-XII centuries …) |
+| `posth2021` | Posth, Cosimo and Zaro, Valentina and Spyrou, Maria A. and Vai, Stefania and others | The Origin and Legacy of the Etruscans through a 2000-Year Archeogenomic Time Transect | 2021 | 8 | genetickú zhodu Etruskov a Latínov a chýbajúci pôvod z Malej Ázie (plný text (Europe PMC, PMC8462907): „complete overlap between Iron Age and Roman Republic individuals from Tuscany and Lazio, including the …) |
+| `mahaney2017` | Mahaney, William C. and Allen, C. C. R. and Pentlavalli, P. and Kulakova, A. and others | Biostratigraphic Evidence Relating to the Age-Old Question of Hannibal's Invasion of Italy, II: Chemical Biomarkers and Microbial Signatures | 2017 | 8 | vrstvu z obdobia okolo roku 218 pred n. l. s baktériami z konského trusu pri Col de la Traversette (https://www.eurekalert.org/news-releases/857488 a abstrakt vo výsledkoch vyhľadávania: „mass animal deposition“, približne 2168 cal yr BP, …) |
+| `ridley1986` | Ridley, R. T. | To Be Taken with a Pinch of Salt: The Destruction of Carthage | 1986 | 8 | soľ v Kartágu nemá oporu v antických prameňoch (plný text https://gwern.net/doc/history/1986-ridley.pdf) |
+| `cadiou2018` | Cadiou, François | L'armée imaginaire: Les soldats prolétaires dans les légions romaines au dernier siècle de la République | 2018 | 8 | spochybnenie „pomariovského“ vojska (recenzia https://bmcr.brynmawr.edu/2021/2021.06.02/) |
+| `seymour2023` | Seymour, Linda M. and Maragh, Janille and Sabatini, Paolo and Di Tommaso, Michel and Weaver, James C. and Masic, Admir | Hot Mixing: Mechanistic Insights into the Durability of Ancient Roman Concrete | 2023 | 9 | hrudky vápna ako zásobu, z ktorej sa zaceľujú trhliny (abstrakt cez Crossref (10.1126/sciadv.add1602): lime clasts „critical sources of reactive calcium for long-term pore and crack-filling“, …) |
+| `losch2014` | Lösch, Sandra and Moghaddam, Negahnaz and Grossschmidt, Karl and Risser, Daniele U. and Kanz, Fabian | Stable Isotope and Trace Element Studies on Gladiators and Contemporary Romans from Ephesus (Turkey, 2nd and 3rd Ct. AD): Implications for Differences in Diet | 2014 | 9 | cintorín v Efeze, stravu z obilnín a strukovín a vysoké stroncium z popolového nápoja (abstrakt (Europe PMC, PMC4198250): „elevated values of the gladiators might suggest a frequent use of a plant ash beverage, as mentioned in …) |
+| `pilli2024` | Pilli, Elena and Vai, Stefania and Moses, Victoria C. and Morelli, Stefania and others | Ancient DNA Challenges Prevailing Interpretations of the Pompeii Plaster Casts | 2024 | 9 | rozbor DNA z odliatkov (abstrakt (Europe PMC, PMC11627482): „often interpreted as mother and child—is genetically an adult male biologically unrelated to the child“) |
+| `rajtar2014` | Rajtár, Ján | Stĺp Marca Aurelia a archeologické doklady o rímskych výpravách proti Kvádom | 2014 | 9 | nápis v Trenčíne, 855 vojakov, zimu 179/180, vzdialenosť 120 km, doplnenie mena legáta podľa nápisu zo Zany (plný text PDF SNM: „nápis na hradnej skale v Trenčíne v údolí Váhu, vzdialenom 120 km na sever od rímskych hraníc na Dunaji… táborilo 855 …); súpis dočasných táborov (kľúč pre obe miesta) (ako vyššie; strany 107 – 140 podľa obsahu zborníka (nasledujúci príspevok sa začína na s. 141)) |
+| `demandt1984` | Demandt, Alexander | Der Fall Roms: Die Auflösung des römischen Reiches im Urteil der Nachwelt | 1984 | 9 | počet 210 príčin (recenzia https://journals.ub.uni-heidelberg.de/index.php/bjb/article/view/64277/57022 („210 Gründe, die den Fall Roms bedingt haben“, …) |
+| `delile2014` | Delile, Hugo and Blichert-Toft, Janne and Goiran, Jean-Philippe and Keay, Simon and Albarède, Francis | Lead in Ancient Rome's City Waters | 2014 | 9 | množstvo olova vo vode Ríma (plný text PMC4020092) |
+| `foss2022` | Foss, Pedar W. | Pliny and the Eruption of Vesuvius | 2022 | 9 | dátum výbuchu Vezuvu (recenzia https://bmcr.brynmawr.edu/?p=73131 ; stránka vydavateľa routledge.com) |
+| `gigante2021` | Gigante, Melania and Nava, Alessia and Paine, Robert R. and Fiore, Ivana and Alhaique, Francesca and Esposito, Carmen Mariarosaria and Sperduti, Alessandra and Bonetto, Jacopo and Cinquantaquattro, Teresa Elena and d'Agostino, Bruno | Who was buried with Nestor's Cup? Macroscopic and microscopic analyses of the cremated remains from Tomb 168 (second half of the 8th century BCE, Pithekoussai, Ischia Island, Italy) | 2021 | 6 | hrob s Nestorovým pohárom, nápis o Afrodite, nijaké detské kosti (https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0257368 (plný text)) |
+| `lord1960` | Lord, Albert B. | The Singer of Tales | 1960 | 6 | spevák formuly nememoruje, skladá pri prednese (https://www-current.chs.harvard.edu/chapter/3-the-formula-pp-30-67 : „He does not “memorize” formulas, any more than we as children …) |
+| `apostol2004` | Apostol, Tom M. | The Tunnel of Samos | 2004 | 6 | obe hypotézy o vytýčení smeru (Hérón a postup cez vrchol), rozmery tunela (https://calteches.library.caltech.edu/689/2/Samos.pdf (plný text)) |
+| `deboer2001` | de Boer, Jelle Z. and Hale, John R. and Chanton, Jeffrey | New evidence for the geological origins of the ancient Delphic oracle (Greece) | 2001 | 6 | zlomy pod chrámom a stopy uhľovodíkov v prameňoch (Crossref (záznam 10.1130/0091-7613(2001)029<0707:NEFTGO>2.0.CO;2; strany 707–710 uvádza aj zoznam literatúry na …) |
+| `foster2007` | Foster, Jay and Lehoux, Daryn | The Delphic oracle and the ethylene-intoxication hypothesis | 2007 | 6 | odmietnutie etylénovej hypotézy (Abstrakt v Europe PMC (DOI 10.1080/15563650601120800): hypotéza „is implausible since it is based on problematic scientific and textual …) |
+| `perrin1914` | Plutarchos | Plutarch's Lives, Vol. II: Themistocles and Camillus, Aristides and Cato Major, Cimon and Lucullus | 1914 | 6 | Aristeidés 7: príhoda s negramotným roľníkom a črepom (http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Aristides*.html (Loeb, zv. II, 1914): „I am tired of hearing him …) |
+| `welles1963` | Diodóros Sicílsky | Library of History, Vol. VIII: Books XVI.66--95 and XVII | 1963 | 7 | XVII, 40: šírka úžiny pri Tyre; XVII, 44 rozžeravený piesok (http://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/17C*.html („Vol. VIII of the Loeb Classical Library edition, 1963“)) |
+| `bartsiokas2015` | Bartsiokas, Antonis and Arsuaga, Juan-Luis and Santos, Elena and Algaba, Milagros and Gómez-Olivencia, Asier | The lameness of King Philip II and Royal Tomb I at Vergina, Macedonia | 2015 | 7 | zranené koleno muža z hrobu I (Abstrakt v Europe PMC (DOI 10.1073/pnas.1510906112): „conspicuous case of knee ankylosis“, „a severe penetrating wound to the knee“) |
+| `sachs1988` | Sachs, Abraham J. and Hunger, Hermann | Astronomical Diaries and Related Texts from Babylonia, Vol. I: Diaries from 652 B.C. to 262 B.C. | 1988 | 7 | denník na rok 331: zatmenie 13. a bitka 24. ulúlu, „Alexander, king of the world, came into Babylon“ (Preklad tabuľky podľa tohto vydania: https://livius.org/sources/content/oriental-varia/a-contemporary-account-of-the-battle-of-gaugamela ; …) |
+| `bagnall2002` | Bagnall, Roger S. | Alexandria: Library of Dreams | 2002 | 7 | vlhké podnebie Alexandrie, zánik bez jediného vinníka, nedôvera k počtom zvitkov (https://www.open.edu/openlearn/pluginfile.php/437863/mod_resource/content/2/Bagnall%20article.pdf (plný text): „It has a Mediterranean …) |
+| `freeth2006` | Freeth, Tony and Bitsakis, Yanis and Moussas, Xenophon and Seiradakis, John H. and Tselikas, Agamemnon and Mangou, Helen and Zafeiropoulou, Mary and Hadland, Roger and Bate, David and Ramsey, Andrew and Allen, Martin and Crawley, Andrew and Hockley, Peter and Malzbender, Tom and Gelb, Dan and Ambrisco, William and Edmunds, Mike G. | Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism | 2006 | 7 | čap a drážka, posun osí 1,1 mm, Hipparchova teória, saros a metónsky ciferník (https://www.cse.buffalo.edu/faculty/rapaport/Papers/Papers.by.Others/ComprHist/freethetal06-antikythera.pdf (plný text)) |
+| `freeth2021` | Freeth, Tony and Higgon, David and Dacanalis, Aris and MacDonald, Lindsay and Georgakopoulou, Myrto and Wojcik, Adam | A Model of the Cosmos in the ancient Greek Antikythera Mechanism | 2021 | 7 | nápisy opisujú pohyby všetkých piatich planét; 30 zachovaných kolies (Europe PMC PMC7955085 (plný text): „inscriptions describing the motions of the Sun, Moon and all five planets known in antiquity“) |
+| `hicks1925` | Diogenes Laertios | Lives of Eminent Philosophers, Vol. II: Books VI--X | 1925 | 7 | X, 11: chlieb, voda a hrniec syra; X, 125: smrť sa nás netýka; VI o Diogenovi (https://en.wikisource.org/wiki/Lives_of_the_Eminent_Philosophers/Book_X (Hicks): „Send me a little pot of cheese, that, when I like, I may …) |
+| `talbot2009` | Talbot, Ian and Singh, Gurharpal | The Partition of India | 2009 | 40 | Rozpätie obetí 200 000 až 2 milióny a spornosť čísla (kniha uvádza asi 15 miliónov vysídlených) (https://assets.cambridge.org/97805216/72566/excerpt/9780521672566_excerpt.pdf – „The death toll remains disputed to this day, with figures …) |
+| `weathersby1993` | Weathersby, Kathryn | Soviet Aims in Korea and the Origins of the Korean War, 1945 -- 1950: New Evidence from Russian Archives | 1993 | 40 | Kim presviedčal Stalina, že vojna bude trvať tri dni a USA nezasiahnu; Stalin súhlasil až potom (https://www.wilsoncenter.org/sites/default/files/media/documents/publication/ACFB76.pdf, s. 30 – „Kim Il Sung made four points to persuade …) |
+| `morris2004` | Morris, Benny | The Birth of the Palestinian Refugee Problem Revisited | 2004 | 40 | Asi 700 000 palestínskych utečencov a kombinácia úteku a vyháňania (https://www.cambridge.org/9780521009676 – anotácia: „how and why 700,000 Palestinians left their homes and became refugees“; úvod uvádza …) |
+| `kiernan2003` | Kiernan, Ben | The Demography of Genocide in Southeast Asia: The Death Tolls in Cambodia, 1975--79, and East Timor, 1975--80 | 2003 | 40 | Počet obetí a podiel na obyvateľstve (https://www.scribd.com/doc/336406/kiernanrevised1 – 1,671 až 1,871 milióna, 21 – 24 % obyvateľov z roku 1975; Crossref …) |
+| `byrne2013` | Byrne, Malcolm | CIA Confirms Role in 1953 Iran Coup | 2013 | 40 | Prvé formálne priznanie CIA, že prevrat pomáhala plánovať a uskutočniť (https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/ – „the CIA's first formal acknowledgement that the agency helped to plan and execute the coup“) |
+| `dilonardo1984` | Di Lonardo, Ana María and Darlu, Pierre and Baur, Max and Orrego, Cristián and King, Mary-Claire | Human Genetics and Human Rights: Identifying the Families of Kidnapped Children | 1984 | 40 | Index starorodičovstva a jeho prvé použitie v Argentíne (abstrakt na https://wimlf.org/hub-items/human-genetics-and-human-rights-identifying-the-families-of-kidnapped-children – index …) |
+| `gorbacov2006` | Gorbachev, Mikhail | Turning Point at Chernobyl | 2006 | 41 | Výrok o Černobyle ako možnej skutočnej príčine rozpadu ZSSR a jeho zdôvodnenie (citácia je už v oprave) (https://www.project-syndicate.org/commentary/turning-point-at-chernobyl a pretlače (Japan Times 21. 4. 2006, The Namibian)) |
+| `jasek2015` | Jašek, Peter and Neupauer, František and Podolec, Ondrej and Jakubčin, Pavol (ed.) | Sviečková manifestácia I: Štúdie, spomienky a svedectvá | 2015 | 41 | Počty podpisov Navrátilovej petície (štúdia Róberta Letza) (https://www.upn.gov.sk/publikacie_web/svieckova-manifestacia-I.pdf – „petíciu podpísalo … 501 590 občanov, z toho 291 284 zo Slovenska“) |
+| `sarotte2014` | Sarotte, Mary Elise | The Collapse: The Accidental Opening of the Berlin Wall | 2014 | 41 | Múr sa otvoril náhodou: zmätená tlačová konferencia Schabowského a rozhodnutie veliteľa na Bornholmer Straße (https://www.kirkusreviews.com/book-reviews/mary-elise-sarotte/the-collapse/print a …) |
+| `komisia1992` | Federální shromáždění ČSFR | Závěrečná zpráva vyšetřovací komise Federálního shromáždění pro objasnění událostí 17. listopadu 1989 | 1992 | 41 | Komisia nedokázala vysvetliť pôvod správy o mŕtvom študentovi ani to, kto prípadne akciu riadil (https://psp.cz/eknih/1990fs/tisky/t1236_01.htm a t1236_06.htm (tisk 1236) – zisťovanie „nevedly zatím k žádoucímu vysvětlení“; vydavateľ a …) |
+| `rychlik2022` | Rychlík, Jan | Rozdělení Československa 1989 -- 1992 | 2022 | 41 | Väčšina obyvateľov si úplné rozdelenie neželala (https://core.palmknihy.cz/api/books/347139/preview.pdf, predhovor – „naprostá většina obyvatel někdejšího Československa si úplné rozdělení …) |
+| `leiner2009` | Leiner, Barry M. and Cerf, Vinton G. and Clark, David D. and Kahn, Robert E. and Kleinrock, Leonard and Lynch, Daniel C. and Postel, Jon and Roberts, Larry G. and Wolff, Stephen | A Brief History of the Internet | 2009 | 42 | Tvorcovia siete sami označujú spojenie ARPANET-u s jadrovou vojnou za nepravdivú povesť (https://www.internetsociety.org/internet/history-internet/brief-history-internet/ – „It was from the RAND study that the false rumor …) |
+| `silver2016` | Silver, David and Huang, Aja and Maddison, Chris J. and others | Mastering the Game of Go with Deep Neural Networks and Tree Search | 2016 | 42 | Víťazstvo nad profesionálom sa čakalo najskôr o desaťročie (https://ideas.repec.org/a/nat/nature/v529y2016i7587d10.1038_nature16961.html – „a feat previously thought to be at least a decade away“) |
+| `ustavnysud2017` | Ústavný súd Slovenskej republiky | Nález PL. ÚS 7/2017 | 2017 | 42 | Zrušenie Mečiarových amnestií je v súlade s ústavou; opisuje aj únos a zmarené referendum (https://www.ustavnysud.sk/documents/20121/78884/PL_7_2017.pdf/795735fa-28e1-9007-7699-ebf16bc04414 – oficiálne zhrnutie nálezu vrátane …) |
+| `msemburi2023` | Msemburi, William and Karlinsky, Ariel and Knutson, Victoria and Aleshin-Guendel, Serge and Chatterji, Somnath and Wakefield, Jon | The WHO Estimates of Excess Mortality Associated with the COVID-19 Pandemic | 2023 | 42 | Odhad 14,83 milióna nadmerných úmrtí v rokoch 2020 – 2021 (https://pmc.ncbi.nlm.nih.gov/articles/PMC9812776 – 14,83 milióna, 2,74-krát viac ako hlásených 5,42 milióna) |
+| `wmo2025` | World Meteorological Organization | State of the Global Climate 2024 | 2025 | 42 | Rok 2024 najteplejší od začiatku meraní, 1,55 °C nad obdobím 1850 – 1900 (https://wmo.int/publication-series/state-of-global-climate-2024 – „1.55 ± 0.13 °C above the 1850-1900 average … the warmest year in the …) |
+| `jones2018` | Jones, Harry W. | The Recent Large Reduction in Space Launch Cost | 2018 | 42 | Náklady na vynesenie kilogramu raketoplánom a Falconom 9 (https://ntrs.nasa.gov/api/citations/20200001093/downloads/20200001093.pdf – „$54,500/kg … $2,720/kg … by a factor of 20“ (autor z NASA Ames)) |
+| `campion2002` | Campion-Vincent, Véronique and Shojaei Kawan, Christine | Marie-Antoinette et son célèbre dire: deux scénographies et deux siècles de désordres, trois niveaux de communication et trois modes accusatoires | 2002 | 27 | Výrok sa s Máriou Antoinettou spája písomne až od roku 1843, predtým sa pripisoval iným ženám. (https://journals.openedition.org/ahrf/551, plný text; Crossref 10.4000/ahrf.551) |
+| `barbieri2025` | Barbieri, Rémi and Fumey, Julien and Kabral, Helja and Scheib, Christiana Lyn and Signoli, Michel and Costedoat, Caroline and Rascovan, Nicolás | Paratyphoid Fever and Relapsing Fever in 1812 Napoleon's Devastated Army | 2025 | 27 | Paratýfus a návratná horúčka u vojakov z Vilniusu; týfus a zákopová horúčka sa nepotvrdili. (Prijatý text na research.pasteur.fr; Crossref 10.1016/j.cub.2025.09.047) |
+| `capo2025` | Čapo, Matej | Udalosti francúzsko-rakúskej vojny roku 1809 vo vzťahu k Prešporku zaznamenané v denníkoch saských dôstojníkov | 2025 | 27 | Pri bombardovaní Bratislavy v júni 1809 zhorelo 123 domov (v poznámke pod čiarou iný prameň: 125) a mnohé ďalšie budovy boli poškodené. (https://www.vhu.sk/data/att/ef2/23233.587362.pdf: „Počas posledného bombardovania zhorelo 123 domov a nespočetné množstvo budov bolo …) |
+| `boswell1791` | Boswell, James | The Life of Samuel Johnson, LL.D. | 1791 | 28 | Boultonov výrok o sile, ktorý Boswell počul v Soho v roku 1776. (https://www.gutenberg.org/cache/epub/9072/pg9072.txt (2. zväzok Hillovho vydania), presné znenie) |
+| `hobsbawm1952` | Hobsbawm, Eric J. | The Machine Breakers | 1952 | 28 | Pôvod výrazu „collective bargaining by riot“ a výklad ludditov. (https://libcom.org/article/machine-breakers-eric-hobsbawm (ukážka textu vo výsledkoch vyhľadávania obsahuje spojenie „collective bargaining …) |
+| `patera2024` | Patera, Lukáš | Vývoj železiarskeho priemyslu v spišsko-gemerskej banskej oblasti v rokoch 1867 -- 1914 | 2024 | 28 | Vysoké pece na drevené uhlie prevládali na Spiši a v Gemeri až do polovice 90. rokov 19. storočia. (https://historickycasopis.sk/12024/patera-….pdf: „Drevouhoľné vysoké pece … prevahu si udržali až do polovice 90. rokov 19. storočia“) |
+| `dangl1998` | Dangl, Vojtech | K vojenským aspektom septembrovej výpravy 1848 | 1998 | 29 | Veliteľ, náčelník štábu, počet mužov a cesta prvej výpravy. (https://www.vhu.sk/data/att/ece/18252.ae8690.pdf, plný text) |
+| `navratil2021` | Navrátil, Martin | Textologické marginálie k Sládkovičovej Maríne | 2021 | 29 | Rukopis mal najprv 219 strof a básnik dopísal ďalších 72, spolu 291. (https://www.sav.sk/journals/uploads/04061859slov_lit_02-21-vnutro-04.pdf, plný text) |
+| `zichy1887` | Zichy, Antal (ed.) | Gróf Széchenyi István beszédei | 1887 | 29 | Széchenyiho snemové reči z roku 1825 vrátane prvej reči v hornej snemovni 12. októbra. (https://www.mek.oszk.hu/16300/16374/16374.pdf, titulný list a s. 20 – 21) |
+| `hess2015` | Hess, Earl J. | Civil War Infantry Tactics: Training, Combat, and Small-Unit Effectiveness | 2015 | 30 | Ďaleký dostrel drážkovaných pušiek sa v boji využíval zriedka. (https://muse.jhu.edu/book/85002, anotácia vydavateľa a obsah) |
+| `stolarik2015` | Stolárik, Marián Mark | Slovenské prisťahovalectvo do Severnej Ameriky (1870 -- 2010) | 2015 | 30 | Počet slovenských vysťahovalcov do roku 1914 a podiel návratov. (https://fhv.uniza.sk/mkd_revue/04_2015/04_2015_stolarik.pdf, plný text) |
+| `frassanito1975` | Frassanito, William A. | Gettysburg: A Journey in Time | 1975 | 30 | Porovnanie Gardnerových snímok s terénom a zistenie, že telo preniesli. (https://prologue.blogs.archives.gov/2013/06/20/the-true-story-behind-the-gettysburg-sharpshooter (Národný archív USA): opisuje Frassanitov …) |
+| `hornaday1889` | Hornaday, William T. | The Extermination of the American Bison | 1889 | 30 | Sčítanie k 1. januáru 1889: v USA voľne 85 bizónov a 200 v Yellowstonskom parku, v celej Severnej Amerike spolu 1091. (https://www.gutenberg.org/cache/epub/17748/pg17748.txt, tabuľka „Number of American bison running wild and unprotected on January 1, 1889“) |
+| `dunant1911` | Dunant, Henri | The Origin of the Red Cross: Un souvenir de Solferino | 1911 | 31 | výrok žien z Castiglione a ošetrovanie bez ohľadu na národnosť (https://www.gutenberg.org/ebooks/50968: „The women of Castiglione, seeing that I make no distinction in nationality, imitate my example… …) |
+| `tombs2012` | Tombs, Robert | How Bloody Was \emphLa Semaine Sanglante of 1871? A Revision | 2012 | 31 | že počet obetí krvavého týždňa je sporný a novší odhad je oveľa nižší než tradičný (Abstrakt (Cambridge): „the death toll has been greatly exaggerated, and a revised estimate is here proposed“; H-France Salon 3/3 (K. …) |
+| `demmel2013` | Demmel, József | Príbeh jedného hlavybôľu: Jozef Justh a martinské memorandum | 2013 | 31 | počet účastníkov a priebeh memorandového zhromaždenia, Daxnerov návrh, predsedníctvo Francisciho (https://forumhistoriae.sk/sites/default/files/demmel1_0.pdf, plný text) |
+| `szabo2006` | Szabó, Viktor | A szlovákkérdés a dualizmus kori magyarországi kormányok politikájában | 2006 | 31 | pozastavenie a rozpustenie Matice, zhabanie majetku a jeho použitie na nový spolok z roku 1885 (https://epa.hu/01000/01019/00005/pdf/155172Szabo.pdf, plný text) |
+| `hugo1861` | Hugo, Victor | Au capitaine Butler | 1861 | 32 | priamy výrok o dvoch zbojníkoch (https://fr.wikisource.org/wiki/Actes_et_paroles/Pendant_l’exil/1861: „Un jour, deux bandits sont entrés dans le Palais d’été. L’un a pillé, …) |
+| `vanheyningen2010` | van Heyningen, Elizabeth | A Tool for Modernisation? The Boer Concentration Camps of the South African War, 1900 -- 1902 | 2010 | 32 | čísla obetí v bielych aj čiernych táboroch a ich neistotu, pôvod vypaľovania fariem (https://sajs.co.za/article/view/10148/15358: „some 14 154 Black people died and the figure may have been at least 20 000“; oficiálny súčet …) |
+| `trotha1904` | Trotha, Lothar von | Proklamation an das Volk der Herero | 1904 | 32 | znenie Trothovho rozkazu (https://germanhistorydocs.org/en/wilhelmine-germany-and-the-first-world-war-1890-1918/lothar-von-trothas-extermination-order-october-2-1904: …) |
+| `belrose1995` | Belrose, John S. | Fessenden and Marconi: Their Differing Technologies and Transatlantic Experiments During the First Decade of This Century | 1995 | 33 | pochybnosti o príjme signálu na Signal Hill (https://ewh.ieee.org/reg/7/millennium/radio/radio_differences.html: „in our view the impossibility of hearing the signal“, „difficult to …) |
+| `murgas1905` | Murgaš, Jozef | The Murgas System of Wireless Telegraphy | 1905 | 33 | podstatu tónovej sústavy a patenty z 10. mája 1904, Murgašovými slovami (https://www.earlyradiohistory.us/1905mur.htm: „In patents Nos. 759,825 and 759,826, granted to me May 10, 1904… tones of different pitch …) |
+| `morse1914` | Morse, Samuel F. B. | Samuel F. B. Morse: His Letters and Journals, Vol. I | 1914 | 33 | otcov list o smrti ženy a Morsove listy z Washingtonu (https://www.gutenberg.org/ebooks/11017) |
+| `vanwyhe2007` | van Wyhe, John | Mind the Gap: Did Darwin Avoid Publishing His Theory for Many Years? | 2007 | 33 | že o Darwinovom strachu z vydania niet jasných dôkazov (https://darwin-online.org.uk/converted/Ancillary/2007_MindtheGap_A544.html, plný text; Crossref 10.1098/rsnr.2006.0171) |
+| `bnfcurie2026` | Bibliothèque nationale de France | Un héritage qui rayonne: Les carnets de Marie Curie | 2026 | 33 | ako sú zápisníky naozaj uložené a sprístupňované (https://www.bnf.fr/fr/un-heritage-qui-rayonne-les-carnets-de-marie-curie) |
+| `ford1922` | Ford, Henry and Crowther, Samuel | My Life and Work | 1922 | 33 | Fordove vlastné vysvetlenie päťdolárového dňa a fluktuácie (https://www.gutenberg.org/ebooks/7213, plný text) |
+| `symons1888` | Symons, G. J. (ed.) | The Eruption of Krakatoa, and Subsequent Phenomena: Report of the Krakatoa Committee of the Royal Society | 1888 | 33 | počuteľnosť na ostrove Rodrigues a sedem prechodov tlakovej vlny (https://archive.org/details/eruptionkrakato00whipgoog, s. 79 – 80 a kapitola o tlakovej vlne: „not fewer than seven times at many of the …) |
+| `miller1937` | Miller, Webb | I Found No Peace: The Journal of a Foreign Correspondent | 1937 | 37 | Priamy svedok: okované lathi, „went down like ten-pins“, 1350 novín. (https://archive.org/details/in.ernet.dli.2015.49643 – plný text, s. 183 – 184: „They went down like ten-pins“; ďalej: „caused a sensation …) |
+| `askew2004` | Askew, David | New Research on the Nanjing Incident | 2004 | 37 | Rozpätie odhadov počtu obetí podľa jednotlivých skupín historikov. (https://apjjf.org/wp-content/uploads/2023/11/article-737.pdf – plný text: Itakura 20 000, Hata 38 000 – 42 000, zástancovia vyšších odhadov …) |
+| `wrb1944` | War Refugee Board | German Extermination Camps -- Auschwitz and Birkenau | 1944 | 38 | Čo v správe je a čo v nej nie je. (https://archive.org/details/WarRefugeeBoardAuschwitzReport – plný text) |
+| `csosz2023` | Csősz, László and Szeghy-Gayer, Veronika | Mapy tragédie Židov v Košiciach (1944) | 2023 | 38 | Približne 2000 ľudí sa do októbra 1945 vrátilo do Košíc. (https://doi.org/10.31577/2023.9788089524853 – plný text na sav.sk, ISBN 978-80-89524-85-3) |
+| `wannsee1942` |  | Protokol z konferencie vo Wannsee | 1942 | 38 | Počet 88 000 a poznámku o Slovensku a Chorvátsku. (https://avalon.law.yale.edu/imt/wannsee.asp: „In Slovakia and Croatia the matter is no longer so difficult, since the most substantial …) |
+| `awf2007` | Asian Women's Fund | Number of Comfort Stations and Comfort Women | 2007 | 38 | Prehľad odhadov: Hata 20 000, Yoshimi 45 000 – 200 000 (čínsky historik Su až 410 000). (https://www.awf.or.jp/e1/facts-07.html – tabuľka odhadov bádateľov. Rok 2007 je rok vzniku digitálneho múzea, na stránke samotnej nie je.) |
+| `hasegawa2005` | Hasegawa, Tsuyoshi | Racing the Enemy: Stalin, Truman, and the Surrender of Japan | 2005 | 38 | Hlavné dielo tejto debaty; zdôrazňuje sovietsky vstup do vojny. (https://news.ucsb.edu/2005/011992/… (predstavenie knihy autorovou univerzitou: „the bombs were not the most decisive factor“); Crossref …) |
+| `kaplan1991` | Kaplan, Karel and Mastny, Vojtech | Stalin, Czechoslovakia, and the Marshall Plan: New Documentation from Czechoslovak Archives | 1991 | 39 | Priebeh od 4. do 10. júla 1947 a Stalinove slová delegácii. (Plný text na bohemia-online.de, DOI 10.18447/BoZ-1991-3501) |
+| `savranskaya2022` | Savranskaya, Svetlana | The Underwater Cuban Missile Crisis at 60 | 2022 | 39 | Archipovovu funkciu a svedectvá o udalosti na ponorke B-59. (https://nsarchive.gwu.edu/node/4005) |
+| `tomek2017` | Tomek, Prokop and Pejčoch, Ivo | Okupace 1968 a její oběti | 2017 | 39 | 137 obetí do konca roka 1968. (Číslo: https://www.ustrcr.cz/wp-content/uploads/2023/09/Sto-tricet-sedm.-Novy-pomnik-obetem-srpnove-okupace.pdf a …) |
+| `mallota2024` | Mallota, Petr (ed.) | Popravení z politických důvodů v komunistickém Československu | 2024 | 39 | 232 popravených z politických dôvodov (prvá časť vety). (https://www.ustrcr.cz/wp-content/uploads/2024/11/TZ-2024_11-USTR-predstavi-monumentalni-ctyrsvazkovou-knihu-Popraveni-z-politickych-duvodu-1 …) |
+| `eichhoff1993` | Eichhoff, Jürgen | „Ich bin ein Berliner“: A History and a Linguistic Clarification | 1993 | 39 | Veta s členom je „not only correct“, ale jediný správny spôsob, ako to povedať. (https://language.mki.wisc.edu/essays/ich-bin-ein-berliner/ (Max Kade Institute, údaje o článku) a výňatky citované vo výsledkoch …) |
+| `fenner1988` | Fenner, Frank and Henderson, Donald A. and Arita, Isao and Ježek, Zdeněk and Ladnyi, Ivan D. | Smallpox and Its Eradication | 1988 | 39 | Ždanovov návrh 1958 a sovietsky dar 25 miliónov dávok ročne. (https://biotech.law.lsu.edu/blaw/bt/smallpox/who/red-book/9241561106_chp9.pdf: „his country would make a contribution of 25 million doses …) |
+| `kramer1998` | Kramer, Mark | Ukraine and the Soviet-Czechoslovak Crisis of 1968 (Part 1): New Evidence from the Diary of Petro Shelest | 1998 | 39 | Odovzdanie listu na verejných toaletách 3. augusta 1968. (https://www.wilsoncenter.org/sites/default/files/media/documents/publication/CWIHPBulletin10_p6.pdf: „at 8:00 p.m. he would go into the …) |
+| `gostner2002` | Gostner, Paul and Egarter Vigl, Eduard | INSIGHT: Report of Radiological-Forensic Findings on the Iceman | 2002 | 1 | hrot šípu v ľavom pleci objavený desať rokov po náleze, strela ako príčina smrti (Crossref 10.1006/jasc.2002.0824 (bibliografia) a abstrakt článku vo výsledku vyhľadávania: desať rokov po objave sa v ľavom pleci múmie …) |
+| `muller2003` | Müller, Wolfgang and Fricke, Henry and Halliday, Alex N. and McCulloch, Malcolm T. and Wartho, Jo-Anne | Origin and Migration of the Alpine Iceman | 2003 | 1 | izotopy v zuboch a kostiach: pôvod v údoliach južne od miesta nálezu (https://api.crossref.org/works/10.1126/science.1089837 – abstrakt: „The Iceman's origin can be restricted to a few valleys within ~60 …) |
+| `king2014` | King, Turi E. and Fortes, Gloria Gonzalez and Balaresque, Patricia and others | Identification of the Remains of King Richard III | 2014 | 1 | mitochondriálna DNA kostry a dvoch príbuzných po ženskej línii (Europe PMC, abstrakt DOI 10.1038/ncomms6631: úplná zhoda s jedným príbuzným, rozdiel v jednej báze pri druhom, dôkazy sú „overwhelming“.) |
+| `damon1989` | Damon, Paul E. and Donahue, Douglas J. and Gore, B. H. and others | Radiocarbon Dating of the Shroud of Turin | 1989 | 1 | tri laboratóriá, roky 1260 – 1390 (Crossref 10.1038/337611a0 (bibliografia); prepis článku https://www.shroud.com/nature.htm: „The age of the shroud is obtained as AD …) |
+| `eisova2019` | Eisová, Stanislava and Velemínský, Petr and Bruner, Emiliano | The Neanderthal Endocast from Gánovce (Poprad, Slovak Republic) | 2019 | 2 | Gánovce: travertínový výliatok, nález 1926, vek 105 000 rokov, neandertálec (Europe PMC, abstrakt: „naturally formed by travertine within the crater of a thermal spring, was found at Gánovce … in 1926, and dated to …) |
+| `fu2025` | Fu, Qiaomei and Bai, Fan and Rao, Huiyun and others | The Proteome of the Late Middle Pleistocene Harbin Individual | 2025 | 2 | lebka z Charbinu patrí denisovanom (Crossref 10.1126/science.adu9677, abstrakt: bielkoviny z „nearly complete cranium from Harbin“, „the Harbin individual belongs to a …) |
+| `bennett2021` | Bennett, Matthew R. and Bustos, David and Pigati, Jeffrey S. and others | Evidence of Humans in North America during the Last Glacial Maximum | 2021 | 2 | ľudské stopy vo White Sands spred 23 – 21 tisíc rokov (Europe PMC, abstrakt DOI 10.1126/science.abg7586: „multiple in situ human footprints … between ~23 and 21 thousand years ago“) |
+| `oktaviana2024` | Oktaviana, Adhi Agus and Joannes-Boyau, Renaud and Hakim, Budianto and others | Narrative Cave Art in Indonesia by 51,200 Years Ago | 2024 | 2 | najstaršie figurálne maľby sú na Sulawesi, vyše 51 200 rokov (Europe PMC, abstrakt DOI 10.1038/s41586-024-07541-7: „human-like figures interacting with a pig, is now the earliest known surviving …) |
+| `clare2020` | Clare, Lee | Göbekli Tepe, Turkey: A Brief Summary of Research at a New World Heritage Site (2015--2019) | 2020 | 2 | obytné domy na Göbekli Tepe a ústup od predstavy čistej svätyne (Plný text https://publications.dainst.org/journals/efb/article/view/2596/7095 (DOI 10.34780/efb.v0i2.1012), § 4 – 8: „existence of domestic …) |
+| `kuijt2024` | Kuijt, Ian and Marciniak, Arkadiusz | How Many People Lived in the World's Earliest Villages? Reconsidering Community Size and Population Pressure at Neolithic Çatalhöyük | 2024 | 2 | odhad 600 – 800 obyvateľov Çatalhöyüku (Crossref (bibliografia: 74, 101573, 2024) a abstrakt vo výsledkoch vyhľadávania; citácia je priamo v oprave r. 128) |
+| `haak2015` | Haak, Wolfgang and Lazaridis, Iosif and Patterson, Nick and others | Massive Migration from the Steppe Was a Source for Indo-European Languages in Europe | 2015 | 2 | ľudia so šnúrovou keramikou: asi 75 % predkov zo stepí (Europe PMC, abstrakt DOI 10.1038/nature14317: „Corded Ware people from Germany traced ~75% of their ancestry to the Yamnaya“) |
+| `jaeger2014` | Jaeger, Mateusz | The Stone Fortifications of the Settlement at Spišský Štvrtok: A Contribution to the Discussion on the Long-Distance Contacts of the Otomani-Füzesabony Culture | 2014 | 2 | spochybnenie mykénskych vplyvov v Spišskom Štvrtku (plný text z repozitára UAM Poznaň; citácia je priamo v oprave r. 200) |
+| `pieta2010` | Pieta, Karol | Die keltische Besiedlung der Slowakei: Jüngere Latènezeit | 2010 | 2 | svätyňa v Liptovskej Mare (Havránok): kosti najmenej 10 ľudí v obetných šachtách (Plný text https://cevnad.sav.sk/aktivita_1_1/Pieta_Karol_-_Die_Keltische_Besiedlung_der_Slowakei.pdf, kap. 10, okolo s. 320: „die Opferung …) |
+| `li2014` | Li, Xiuzhen Janice and Bevan, Andrew and Martinón-Torres, Marcos and others | Crossbows and Imperial Craft Organisation: The Bronze Triggers of China's Terracotta Army | 2014 | 5 | výroba spúští v malých sériách (plný text z Cambridge Core; citácia je priamo v oprave r. 148) |
+| `zhao2020` | Zhao, Guangyu and Zhang, Weixing and Duan, Zheng and others | Mercury as a Geophysical Tracer Gas: Emissions from the Emperor Qin Tomb in Xi'an Studied by Laser Radar | 2020 | 5 | ortuť vo vzduchu nad mohylou (abstrakt v Crossref; citácia je priamo v oprave r. 160) |
+| `hsiao2007` | Hsiao, Kuo-Hung | Systematic Reconstruction Design of the Detecting Mechanism of Zhang Heng's Seismoscope | 2007 | 5 | vnútro prístroja je neznáme, prehľad rekonštrukcií, preklad opisu z kroniky (Plný text https://www.seismoscope.allshookup.org/design-reconstruct-seismoscope.pdf: „the relevant literary description is so brief that it …) |
+| `surovell2026` | Surovell, Todd A. and Méndez, César and García, Juan-Luis and others | A mid-Holocene age for Monte Verde challenges the timeline of human colonization of South America | 2026 | 10 | spor o vek Monte Verde (Crossref, abstrakt k doi 10.1126/science.adw9217) |
+| `kistler2014` | Kistler, Logan and Montenegro, Álvaro and Smith, Bruce D. and others | Transoceanic drift and the domestication of African bottle gourds in the Americas | 2014 | 10 | africký pôvod amerických tykiev a ich preplávanie Atlantiku (Crossref a repository.si.edu, abstrakt) |
+| `cabrera1991` | Cabrera Castro, Rubén and Sugiyama, Saburo and Cowgill, George L. | The Templo de Quetzalcoatl Project at Teotihuacan: A Preliminary Report | 1991 | 10 | obete pod chrámom Opereného hada (cambridge.org, abstrakt) |
+| `rojogaribaldi2021` | Rojo-Garibaldi, Berenice and Rangoni, Costanza and González, Diego L. and Cartwright, Julyan H. E. | Non-power positional number representation systems, bijective numeration, and the Mesoamerican discovery of zero | 2021 | 10 | prvý doložený znak nuly v roku 357 (arxiv.org/pdf/2005.10207, plný text; údaje z Crossref) |
+| `pigati2023` | Pigati, Jeffrey S. and Springer, Kathleen B. and Honke, Jeffrey S. and others | Independent age estimates resolve the controversy of ancient human footprints at White Sands | 2023 | 10 | nezávislé datovanie stôp vo White Sands peľom a luminiscenciou (Crossref, abstrakt k doi 10.1126/science.adh5007) |
+| `shady2001` | Shady Solis, Ruth and Haas, Jonathan and Creamer, Winifred | Dating Caral, a Preceramic Site in the Supe Valley on the Central Coast of Peru | 2001 | 10 | vek Caralu (2627 pred n. l.) (Crossref, abstrakt k doi 10.1126/science.1059519) |
+| `nickell1983` | Nickell, Joe | The Nazca Drawings Revisited: Creation of a Full-Sized Duplicate | 1983 | 10 | pokus s kondorom (440 stôp, deň vytyčovania a deň značenia) (centerforinquiry.s3.amazonaws.com … p38.pdf, plný text) |
+| `kuitems2022` | Kuitems, Margot and Wallace, Birgitta L. and Lindsay, Charles and others | Evidence for European presence in the Americas in AD 1021 | 2022 | 10 | rok 1021 v L'Anse aux Meadows (Crossref, abstrakt k doi 10.1038/s41586-021-03972-8) |
+| `dewing1916` | Prokopios z Kaisareie | History of the Wars, Books III and IV | 1916 | 11 | Belisariov triumf po asi 600 rokoch (gutenberg.org/ebooks/16765, plný text aj titulný list (First Printed 1916)) |
+| `birmingham2015` | University of Birmingham | Birmingham Qur'an manuscript dated among the oldest in the world | 2015 | 11 | datovanie pergamenu (birmingham.ac.uk/news/2015/birmingham-quran-manuscript-dated-among-the-oldest-in-the-world) |
+| `haldon2006` | Haldon, John | `Greek fire' revisited: recent and current research | 2006 | 11 | názvy tekutého ohňa, ropa ako základ (medievalists.net (úvod štúdie), recenzia v The Medieval Review, obsah zväzku na assets.cambridge.org (s. 290, ďalšia štúdia od s. 326)) |
+| `harbeck2013` | Harbeck, Michaela and Seifert, Lisa and Hänsch, Stephanie and others | Yersinia pestis DNA from Skeletal Remains from the 6th Century AD Reveals Insights into Justinianic Plague | 2013 | 11 | DNA moru v bavorských hroboch zo 6. storočia (journals.plos.org, abstrakt a plný text) |
+| `mordechai2019` | Mordechai, Lee and Eisenberg, Merle and Newfield, Timothy P. and others | The Justinianic Plague: An inconsequential pandemic? | 2019 | 11 | spochybnenie masových strát (Crossref, abstrakt k doi 10.1073/pnas.1903797116) |
+| `crone2007` | Crone, Patricia | Quraysh and the Roman army: Making sense of the Meccan leather trade | 2007 | 11 | spor o obchod Mekky (kože namiesto korenín) (ias.edu, plný text: obchod s koreninami „has turned out to be what is nowadays called an Orientalist myth“) |
+| `bulliet1973` | Bulliet, Richard W. | Why They Lost the Wheel | 1973 | 11 | zánik vozov a cenový rozdiel asi 20 % podľa Diokleciánovho ediktu (archive.aramcoworld.com/issue/197303, plný text od samého autora) |
+| `gutas1998` | Gutas, Dimitri | Greek Thought, Arabic Culture: The Graeco-Arabic Translation Movement in Baghdad and Early `Abbāsid Society | 1998 | 11 | Dom múdrosti ako knižnica, prekladateľské hnutie (historyofinformation.com/detail.php?entryid=1905, dlhý úryvok zo s. 58 – 60) |
+| `hardy2017` | Béda Ctihodný | Historia Ecclesiastica Selections | 2017 | 12 | skutočné znenie Gregorovho výroku (dcc.dickinson.edu/bede-historia-ecclesiastica/book-2/chapter-2-1, latinský text aj odporúčaná citácia) |
+| `gnecchi2022` | Gnecchi-Ruscone, Guido Alberto and Szécsényi-Nagy, Anna and Koncz, István and others | Ancient genomes reveal origin and rapid trans-Eurasian migration of 7th century Avar elites | 2022 | 12 | pôvod avarskej elity (PubMed 35366416, abstrakt) |
+| `symeon1885` | Symeon z Durhamu | Symeonis monachi opera omnia. Vol. II: Historia regum | 1885 | 12 | pätnásť vozov avarského pokladu (archive.org/details/symeonismonachiopera2, k roku 795) |
+| `williams2009` | Williams, Alan | A Metallurgical Study of Some Viking Swords | 2009 | 12 | téglikovú oceľ v mečoch Ulfberht a jej cestu po Volge (gladius.revistas.csic.es, plný text: „ingots of crucible steel imported from the Middle East via the River Volga“; skupina C s chybnými …) |
+| `reynolds1994` | Reynolds, Susan | Fiefs and Vassals: The Medieval Evidence Reinterpreted | 1994 | 12 | feudálny systém ako konštrukcia neskorších učencov (Crossref, abstrakt k doi 10.1093/oso/9780198204589.001.0001) |
+| `curta2001` | Curta, Florin | The Making of the Slavs: History and Archaeology of the Lower Danube Region, c. 500--700 | 2001 | 12 | Curtova téza o vzniku Slovanov na byzantskej hranici (Crossref, abstrakt k doi 10.1017/cbo9780511496295) |
+| `martinez2016` | Martinez, Alberto A. | Giordano Bruno and the Heresy of Many Worlds | 2016 | 22 | že viera v mnohé svety patrila medzi kacírstva, pre ktoré Bruna súdili (Crossref a abstrakt (OpenAlex) k DOI 10.1080/00033790.2016.1193627) |
+| `finocchiaro2008` | Galilei, Galileo | The Essential Galileo | 2008 | 22 | správa komisie z roku 1632 o pápežovom argumente v ústach „hlupáka“ (plný text knihy, § 9.1, s. 272–275, aj tiráž) |
+| `crew1914` | Galilei, Galileo | Dialogues Concerning Two New Sciences | 1914 | 22 | opis pokusu so žľabom: sto opakovaní, odchýlka do desatiny pulzu (https://archive.org/details/dialoguesconcern00galiuoft, s. 178–179: „the deviation between two observations never exceeded one-tenth of a …) |
+| `spiers1937` | Pascal, Blaise | The Physical Treatises of Pascal | 1937 | 22 | anglický preklad Torricelliho listu Riccimu z roku 1644 v prílohe knihy (https://archive.org/details/the-physical-treatises-of-pascal: „We live submerged at the bottom of an ocean of the element air“) |
+| `dobell1932` | Dobell, Clifford | Antony van Leeuwenhoek and His „Little Animals“ | 1932 | 22 | Leeuwenhoekov výrok o zvieratkách v zubnom povlaku (https://archive.org/details/antonyvanleeuwen00dobe, s. 243: „there are more animals living in the scum on the teeth in a man’s mouth, than …) |
+| `willis1847` | Harvey, William | The Works of William Harvey | 1847 | 22 | Harveyho výpočet: tisíc úderov za pol hodiny, pol unce na úder (https://archive.org/details/worksofwilliamha01harv, s. 48–49: „more than one thousand beats … one thousand half ounces … a larger quantity …) |
+| `gajewski1990` | Gajewski, Jerzy W. | Robert Townson -- The Great Explorer of the Tatra | 1990 | 22 | Frölichov výstup v roku 1615 a spor o to, ktorý vrchol to bol (https://www.alpinejournal.org.uk/Contents/Contents_1990-91.html (PDF článku, ročník 1990/91): „In 1615 the ‘highest peak’ was climbed by …) |
+| `snyder1985` | Snyder, Joel | Las Meninas and the Mirror of the Prince | 1985 | 23 | výklad, že zrkadlo odráža plátno (Crossref a úryvok na https://www.journals.uchicago.edu/doi/reader/10.1086/448307 (len ukážka, nie celý článok)) |
+| `renes1998` | Renes, Hans | Op het water herwonnen: het droogmakerijenlandschap van de Beemster | 1998 | 23 | skutočná úloha Leeghwatera pri Beemsteri a jeho posmrtná sláva (plný text článku v archíve AUP, s. 166 a 170) |
+| `wormeley1902` | de Motteville, Françoise | Memoirs of Madame de Motteville on Anne of Austria and Her Court, Vol. II | 1902 | 23 | nocľah kráľovskej rodiny v Saint-Germain v januári 1649 (plný text na archive.org, s. 47) |
+| `dhont2023` | Dhont, Frank | Genocide in the Spice Islands: The Dutch East India Company and the Destruction of the Banda Archipelago Civilisation in 1621 | 2023 | 23 | pätnásťtisíc obyvateľov, Coenov rozkaz a zánik bandskej spoločnosti (počet tých, čo zostali, abstrakt neuvádza) (https://doi.org/10.1017/9781108765480.009, abstrakt: „the Banda civilization of free traders consisting of 15,000 people … caused a …) |
+| `petram2014` | Petram, Lodewijk | The World's First Stock Exchange | 2014 | 23 | termínové obchody a špekulácie na pokles v Amsterdame (Crossref 10.7312/petr16378 a opis knihy na https://www.letterenfonds.nl/en/books/the-worlds-first-stock-exchange: „forwards, futures, …) |
+| `nosco1993` | Nosco, Peter | Secrecy and the Transmission of Tradition: Issues in the Study of the „Underground“ Christians | 1993 | 24 | počet skrytých kresťanov a ich vytrvalosť (plný text, Nanzan University, a Crossref 10.18874/jjrs.20.1.1993.3-29) |
+| `kim2015` | Kim, Hyun-Jong | A Study on the Tidal Current State of Myeongnyang Strait on the Date of Myeongnyang Sea Battle, by Orbital Period of Celestial Body | 2015 | 24 | časy obratu a rýchlosť prúdu v deň bitky (plný text PDF na koreascience.kr) |
+| `ball1889` | Tavernier, Jean-Baptiste | Travels in India, Vol. I | 1889 | 24 | Tavernierova správa o druhej hrobke za riekou (o čiernom mramore sám nepíše); na tej istej strane aj 20 000 robotníkov (https://archive.org/details/in.ernet.dli.2015.208414, s. 110–111: „Shah Jahan began to build his own tomb on the other side of the river, …) |
+| `nunn2008` | Nunn, Nathan | The Long-Term Effects of Africa's Slave Trades | 2008 | 24 | súvislosť vývozu otrokov s dnešnou chudobou (https://www.nber.org/papers/w13367, abstrakt: „a robust negative relationship between the number of slaves exported from a country and …) |
+| `nunn2011` | Nunn, Nathan and Wantchekon, Leonard | The Slave Trade and the Origins of Mistrust in Africa | 2011 | 24 | súvislosť s dnešnou nedôverou (Crossref a abstrakt k DOI 10.1257/aer.101.7.3221: „current differences in trust levels within Africa can be traced back to the …) |
+| `tricoire2018` | Tricoire, Damien | Beňovský on Madagascar: The Self-Fashioning, Career and Knowledge Production of a Central European Actor in the French Colonial Empire | 2018 | 24 | Beňovského vymyslené správy o Madagaskare a ich ohlas v Európe (https://doi.org/10.1017/S1062798718000170, abstrakt: „Beňovský chose to fictionalise his life and to conjure lies about his experiences on …) |
+| `garbelli1771` | Garbelli, Scipione | Le rovine di Brescia per lo scoppio della polvere | 1771 | 26 | miesto výbuchu, zničené domy a počet mŕtvych (plný text na archive.org vrátane titulného listu) |
+| `oberg1992` | Franklin, Benjamin | The Papers of Benjamin Franklin, Vol. 29: March 1 through June 30, 1779 | 1992 | 26 | list dcére Sarah Bacheovej z 3. júna 1779 (https://founders.archives.gov/documents/Franklin/01-29-02-0496 (výňatok): „have made your father’s face as well known as that of the moon“; …) |
+| `jasanoff2008` | Jasanoff, Maya | The Other Side of Revolution: Loyalists in the British Empire | 2008 | 26 | odhad asi 60 000 odídených lojalistov (Crossref 10.2307/25096784 a výňatok na Project MUSE (vo vyhľadávaní): „a conservative total figure of about 60,000 white and black …) |
+| `klinghoffer1992` | Klinghoffer, Judith Apter and Elkis, Lois | „The Petticoat Electors“: Women's Suffrage in New Jersey, 1776--1807 | 1992 | 26 | volebné právo žien v New Jersey; autorky tvrdia, že formulácia bola zámerná (Crossref 10.2307/3124150 a podrobný výťah s citátmi na https://daily.jstor.org/new-jersey-let-some-women-vote-from-1776-to-1807) |
+| `bilder2015` | Bilder, Mary Sarah | Madison's Hand: Revising the Constitutional Convention | 2015 | 26 | Madisonove neskoršie úpravy zápiskov (Crossref 10.4159/9780674089006; výklad autorky v …) |
+| `farrand1911` | Farrand, Max | The Records of the Federal Convention of 1787, Vol. II | 1911 | 26 | Franklinove slová o slnku na Washingtonovom kresle podľa Madisonových zápiskov (https://archive.org/details/nislu.342.7302.far-ii.32659 (17. september 1787): „now at length I have the happiness to know that it is a …) |
+| `sasaki2015` | Sasaki, Randall J. | The Origins of the Lost Fleet of the Mongol Empire | 2015 | 14 | pôvod a kvalita lodí mongolského loďstva (recenzia H-Net na https://china.usc.edu/node/21715 s citátom zo s. 144 – 146; údaje o knihe https://muse.jhu.edu/book/38210 (kniha samotná …) |
+| `jackson1999` | Jackson, Peter | The Delhi Sultanate: A Political and Military History | 1999 | 14 | Ajbak vládol z Láhauru, Dillí až za Iltutmiša (plný text knihy (kap. 1 a 2), pasáž citovaná pri oprave) |
+| `evans2007` | Evans, Damian and Pottier, Christophe and Fletcher, Roland and Hensley, Scott and Tapley, Ian and Milne, Anthony and Barbetti, Michael | A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia | 2007 | 14 | rozloha vodnej siete a mesta vyše 1000 km² (plný text na PMC1964867) |
+| `buckley2010` | Buckley, Brendan M. and Anchukaitis, Kevin J. and Penny, Daniel and Fletcher, Roland and others | Climate as a contributing factor in the demise of Angkor, Cambodia | 2010 | 14 | suchá a povodne v 14. a 15. storočí (abstrakt v Europe PMC) |
+| `balasubramaniam2000` | Balasubramaniam, R. | On the corrosion resistance of the Delhi iron pillar | 2000 | 14 | ochranná vrstva a fosfor v železe stĺpa (plný text na home.iitk.ac.in (journalpaper_17.pdf)) |
+| `ritti2007` | Ritti, Tullia and Grewe, Klaus and Kessener, Paul | A relief of a water-powered stone saw mill on a sarcophagus at Hierapolis and its implications | 2007 | 15 | rímska vodná píla v Hierapolise, 3. storočie (záznam a zhrnutie článku na cambridge.org a Crossref; opis reliéfu v druhotných zdrojoch (plný text nevidený)) |
+| `daftary1994` | Daftary, Farhad | The Assassin Legends: Myths of the Isma'ilis | 1994 | 15 | vznik legendy o hašiši a omamnom nápoji u Európanov (úvod knihy (s. 1 – 7) v PDF na iis.ac.uk: „soon attributed by their occidental observers to the influence of an intoxicating drug like …) |
+| `glaber1989` | Rodulfus Glaber | Historiarum libri quinque: The Five Books of the Histories | 1989 | 15 | Glaberov výrok o bielom plášti kostolov (III, 4) (anglický preklad s poznámkami edície na projects.mcah.columbia.edu: „shaking itself free, shrugging off the burden of the past, and …) |
+| `boyle1958` | Džuvejní | The History of the World-Conqueror | 1958 | 16 | výrok o žene so zlatou nádobou (plný text 1. zväzku na archive.org, s. 272) |
+| `buntgen2016` | Büntgen, Ulf and Di Cosmo, Nicola | Climatic and environmental aspects of the Mongol withdrawal from Hungary in 1242 CE | 2016 | 16 | chladná a vlhká jar 1242, močiare v uhorskej nížine (plný text PMC4881396) |
+| `vogel2013` | Vogel, Hans Ulrich | Marco Polo Was in China: New Evidence from Currencies, Salts and Revenues | 2013 | 16 | zhoda Polových údajov o soli, peniazoch a daniach s čínskymi prameňmi (tlačová správa Univerzity v Tübingene k publikácii (uni-tuebingen.de/uploads/media/12-04-16MarcoPoloengl.pdf): „This information is …) |
+| `barker2021` | Barker, Hannah | Laying the Corpses to Rest: Grain, Embargoes, and Yersinia pestis in the Black Sea, 1346--48 | 2021 | 16 | obnovený obchod s obilím ako cesta moru v roku 1347 (abstrakt na Crossref a údaje časopisu Speculum) |
+| `bauch2025` | Bauch, Martin and Büntgen, Ulf | Climate-driven changes in Mediterranean grain trade mitigated famine but introduced the Black Death to medieval Europe | 2025 | 16 | hlad v Taliansku a dovoz obilia od Čierneho mora (správa Univerzity v Cambridgei o štúdii a údaje Crossref) |
+| `spyrou2022` | Spyrou, Maria A. and Musralina, Lyazzat and Gnecchi Ruscone, Guido A. and others | The source of the Black Death in fourteenth-century central Eurasia | 2022 | 16 | pôvod kmeňa v Ťan-šane, neznáma cesta na západ (plný text PMC9217749) |
+| `dean2018` | Dean, Katharine R. and Krauer, Fabienne and Walløe, Lars and others | Human ectoparasites and the spread of plague in Europe during the Second Pandemic | 2018 | 16 | model šírenia ľudskými blchami a všami (plný text PMC5819418) |
+| `agueray2001` | Agüera y Arcas, Blaise and Fairhall, Adrienne | Archaeology of Type | 2001 | 18 | spor o to, či Gutenberg odlieval litery z trvalých matríc (https://www.nature.com/articles/35082698 (záver článku videný vo výpise z PDF vo vyhľadávači, stránka priamo neodpovedala); bibliografia …) |
+| `boon2009` | Boon, B. | Leonardo da Vinci on Atherosclerosis and the Function of the Sinuses of Valsalva | 2009 | 18 | Leonardov opis vírov v aortálnej chlopni a jeho znovuobjavenie po vyše 450 rokoch (plný text https://pmc.ncbi.nlm.nih.gov/articles/PMC2804084) |
+| `burger2021` | Burger, Richard L. and Salazar, Lucy C. and Nesbitt, Jason and Washburn, Eden and Fehren-Schmitz, Lars | New AMS Dates for Machu Picchu: Results and Implications | 2021 | 18 | osídlenie Machu Picchu asi od roku 1420 (abstrakt v Crossref, DOI 10.15184/aqy.2021.99; tlačová správa Tulane University) |
+| `russell1991` | Russell, Jeffrey Burton | Inventing the Flat Earth: Columbus and Modern Historians | 1991 | 18 | predstava o stredovekej plochej Zemi je výmysel 19. storočia, najmä Irvinga (recenzia https://firstthings.com/the-pizza-theory/ (Russellova téza, Irving, spor o veľkosť, nie o tvar); vydavateľ a rok v Open Library) |
+| `mccaa2004` | McCaa, Robert and Nimlos, Aleta and Hampe-Martínez, Teodoro | Why Blame Smallpox? The Death of the Inca Huayna Capac and the Demographic Destruction of Ancient Peru (Tawantinsuyu) | 2004 | 19 | že smrť Huaynu Cápaca na kiahne je neistá (plný text https://users.pop.umn.edu/~rmccaa/aha2004/whypox.htm) |
+| `markham1872` | Markham, Clements R. (ed.) | Reports on the Discovery of Peru | 1872 | 19 | rozmery miestnosti s výkupným (Xerezova správa, s. 65) (plný text https://archive.org/details/reportsondiscove00markrich) |
+| `ravenstein1898` | Ravenstein, Ernst Georg (ed.) | A Journal of the First Voyage of Vasco da Gama, 1497--1499 | 1898 | 19 | zoznam darov a posmech zamorinových úradníkov (plný text https://archive.org/details/ajournalfirstvo00ravegoog: „they laughed at it, saying that … the poorest merchant from Mecca, or any …) |
+| `townsend2003` | Townsend, Camilla | Burying the White Gods: New Perspectives on the Conquest of Mexico | 2003 | 19 | že Cortésa nepokladali za Quetzalcoatla a príbeh vznikol až po dobytí (text na https://historycooperative.org/journal/burying-the-white-gods-new-perspectives-on-the-conquest-of-mexico/: „there is no meaningful …) |
+| `koch2019` | Koch, Alexander and Brierley, Chris and Maslin, Mark M. and Lewis, Simon L. | Earth System Impacts of the European Arrival and Great Dying in the Americas after 1492 | 2019 | 19 | hypotézu o vplyve vyľudnenia Ameriky na oxid uhličitý a ochladenie (abstrakt (Semantic Scholar, DOI 10.1016/j.quascirev.2018.12.004): 60,5 milióna ľudí pred rokom 1492, úbytok 90 %, pokles CO2, ochladenie o …) |
+| `vagene2018` | Vågene, Åshild J. and Herbig, Alexander and Campana, Michael G. and others | Salmonella enterica Genomes from Victims of a Major Sixteenth-Century Epidemic in Mexico | 2018 | 19 | nález Paratyphi C v hroboch z epidémie cocoliztli 1545 – 1550 (abstrakt, DOI 10.1038/s41559-017-0446-6) |
+| `gotthard2017` | Gotthard, Axel | Schlaglicht 1517: der sogenannte Thesenanschlag | 2017 | 20 | Rörerova poznámka je zrejme staršia než Melanchthonov text, no Rörer nebol očitým svedkom (plný text https://www.bpb.de/themen/zeit-kulturgeschichte/reformation/234689/schlaglicht-1517-der-sogenannte-thesenanschlag/ (autor je …) |
+| `edwards1994` | Edwards, Mark U. | Printing, Propaganda, and Martin Luther | 1994 | 20 | podiel Lutherových spisov na letákoch a cenu letákov (plný text https://publishing.cdlib.org/ucpressebooks/public/book/printing-propaganda-and-martin-luther.html) |
+| `westfalsky1648` |  | Peace Treaties of Westphalia (October 14/24, 1648) | 1648 | 20 | čl. V mieru z Osnabrücku: norma 1. január 1624, koniec nútenia poddaných, uznanie reformovaných (https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi:document-5460, úvod a text čl. V) |
+| `csepregi2003` | Csepregi, Zoltán | Konfessionsbildung und Einheitsbestrebungen im Königreich Ungarn zur Regierungszeit Ferdinands I. | 2003 | 20 | spochybnenie Stöckelovho autorstva (abstrakt v Crossref, DOI 10.14315/arg-2003-0107; jeho závery preberá Guitman 2010, s. 114 – 115) |
+| `krahling2020` | Krähling, János and Danielisz, Dóra | Sacred Buildings out of Necessity: Articular Churches in Historic Western Hungary (1681--1781) | 2020 | 20 | obmedzenia artikulárnych kostolov (plný text na sav.sk, DOI 10.31577/histcaso.2020.68.1.2) |
+| `dash2011` | Dash, Mike | The Origin of the Tale that Gavrilo Princip Was Eating a Sandwich When He Assassinated Franz Ferdinand | 2011 | 34 | Dashovo pátranie po pôvode príbehu (článok je sám prameňom vety): Soaresov román, dokument z roku 2003, mlčanie súdnych výpovedí (smithsonianmag.com: najstaršia verzia je v románe Jô Soaresa, dokument Days That Shook the World 2003; Princip podľa prepisu procesu …) |
+| `falkenhayn1920` | Falkenhayn, Erich von | Die Oberste Heeresleitung 1914 -- 1916 in ihren wichtigsten Entschließungen | 1920 | 34 | Priamo Falkenhaynove „neskoršie slová“: Francúzsko by pri obrane týchto cieľov vykrvácalo. Pôvodný dokument z roku 1915 sa nenašiel, kniha to správne podáva ako jeho … (germanhistorydocs.org (Christmas Memorandum, zdroj: Die Oberste Heeresleitung…, Berlin 1920, s. 176 n.): „then France would bleed to death… …) |
+| `fitzgerald2008` | Fitzgerald, Gerard J. | Chemical Warfare and Medical Response During World War I | 2008 | 34 | asi 90 000 mŕtvych po plyne a vyše 1,3 milióna zasiahnutých (pmc.ncbi.nlm.nih.gov/articles/PMC2376985: „more than 1.3 million casualties and approximately 90 000 deaths“; Ypres: „more than 6000 steel …) |
+| `hronsky1997` | Hronský, Marián | Pohyb východného frontu (august 1914 -- máj 1915) a jeho dosah a ohlas na Slovensku | 1997 | 34 | dva ruské vpády na územie Slovenska, vyše sto obsadených obcí v Šariši a severovýchod Zemplína, zimné boje v Karpatoch, pád Przemyślu (https://www.vhu.sk/8223-sk/… (plný text): „Do mája 1915 jednotky 8. armády generála A. Brusilova dva razy prenikli na územie Slovenska a …) |
+| `vavrus2019` | Vavruš, Ján | Kragujevac -- nové pohľady na známe dokumenty | 2019 | 34 | vzbura náhradného práporu 71. pluku, 44 popravených, okolnosti súdu (https://www.vhu.sk/8759-sk/kragujevac-nove-pohlady-na-zname-dokumenty/ (plný text): „priviedla 44 vojakov až na popravisko“; telegram z 3. …) |
+| `spreeuwenberg2018` | Spreeuwenberg, Peter and Kroneman, Madelon and Paget, John | Reassessing the Global Mortality Burden of the 1918 Influenza Pandemic | 2018 | 34 | dolná hranica 17,4 milióna aj staršie odhady 50 až 100 miliónov (pmc.ncbi.nlm.nih.gov/articles/PMC7314216: „recent estimates… 50 million to 100 million deaths worldwide“, vlastný odhad „n = 17.4 million“; …) |
+| `seglova2018` | Segľová, Lucia | Ako sa z národovcov stávala elita? Martinskí deklaranti po roku 1918 | 2018 | 34 | zhromaždenie v budove Tatra banky, vyše 200 prítomných, z nich vyše sto zapísaných, prijatie deklarácie (forumhistoriae.sk (plný text): „30. októbra o druhej hodine popoludní sa v budove Tatra banky uskutočnilo deklaračné zhromaždenie“; „sa… …) |
+| `ksinan2006` | Kšiňan, Michal | Milan Rastislav Štefánik a francúzska letecká misia v Srbsku | 2006 | 34 | meteorologická služba vo Francúzsku, zostrelenie a núdzové pristátie v Srbsku (https://www.vhu.sk/8508-sk/… (plný text)) |
+| `arns2017` | Arns, Inke and Chubarov, Igor and Sasse, Sylvia (ed.) | Nikolai Evreinov: „The Storming of the Winter Palace“ | 2017 | 35 | Jevreinovova inscenácia z roku 1920 s asi 10 000 účinkujúcimi a to, ako sa z divadla stal „historický“ obraz (diaphanes.com/titel/nikolai-evreinov-the-storming-of-the-winter-palace-4175 (anotácia: „a cast of 10,000… as a reenactment this mass …) |
+| `bugge2004` | Bugge, Peter | The Making of a Slovak City: The Czechoslovak Renaming of Pressburg/Pozsony/Prešporok, 1918--19 | 2004 | 35 | premenovanie mesta 1918 – 1919, Wilsonovo mesto, Bratislav a Bratislava (cambridge.org (doi 10.1017/S0067237800020993, abstrakt a poznámky): premenovanie v marci 1919, Šrobárov list, že správne je Bratislava, nie …) |
+| `zatkova2025` | Zaťková, Jana and Čaplovič, Miloslav (ed.) | Pramene k vojenským dejinám Slovenska IV/3: Boje o Slovensko 1918 -- 1919 | 2025 | 35 | straty československej strany a priebeh bojov 1919 (www.vhu.sk/data/att/2a4/23158.1f4802.pdf (plný text): „straty na československej strane takmer 1 000 padlých a 3 700 ranených“) |
+| `balaban2023` | Balaban, Milan and Perutka, Lukáš and Paye, Simon and Savić, Dalibor and Herman, Jan | The Social Welfare System in Bata Company Towns (1920s--1950s): Between Transnational Vision and Local Settings | 2023 | 35 | firma nahrádzala štát (nemocnica, školy, bývanie), domčeky so záhradkami, zásahy do rodinného života, škola práce 1925, podiel na zisku (cambridge.org (doi 10.1017/S0020859022000402, plný text): „a place where capitalists could control the social protection system at their …) |
+| `rudnytskyi2015` | Rudnytskyi, Omelian and Levchuk, Nataliia and Wolowyna, Oleh and Shevchuk, Pavlo and Kovbasiuk, Alla | Demography of a Man-Made Human Catastrophe: The Case of Massive Famine in Ukraine 1932--1933 | 2015 | 36 | demografický odhad 3,9 milióna nadmerných úmrtí na Ukrajine (v rámci rozpätia knihy) (journals.library.ualberta.ca/csp/…/21772 (abstrakt): „3.9 million excess deaths and 0.6 million lost births“; bibliografia Crossref a …) |
+| `getty1993` | Getty, J. Arch and Rittersporn, Gábor T. and Zemskov, Viktor N. | Victims of the Soviet Penal System in the Pre-War Years: A First Approach on the Basis of Archival Evidence | 1993 | 36 | zatknutí 1 575 259 a zastrelení 681 692 v rokoch 1937 – 1938 podľa archívov tajnej polície; aj 1 802 392 vyvezených kulakov (prepis článku (permanentred.blogspot.com/2014/02/…): „1,575,259 people were arrested by the security police in the course of 1937-1938“, …) |
+| `dvorsky2025` | Dvorský, Štefan | Verbovanie a cesty slovenských dobrovoľníkov do Španielska (1936 -- 1939) | 2025 | 36 | 2171 československých dobrovoľníkov, z toho 421 Slovákov, mnohí prichádzali z Francúzska a iných krajín; Májek (www.vhu.sk/data/att/7d3/23229.90ecaf.pdf (plný text): „z celkového počtu 2171 československých dobrovoľníkov… tvorili Slováci 421 osôb“; …) |
+| `shirer1960` | Shirer, William L. | The Rise and Fall of the Third Reich: A History of Nazi Germany | 1960 | 36 | Masaříkova správa o noci v Mníchove: 1.30, „rozsudok“, Chamberlainovo zívanie, mlčiaci Daladier, Légerova odpoveď (erenow.org/ww/risefallthirdreich/66.php (text knihy s citáciou správy): „sentence was about to be passed… Mr. Chamberlain was yawning …) |
+| `frankl2019` | Frankl, Michal | Země nikoho 1938. Deportace za hranice občanství | 2019 | 36 | deportácie tisícov Židov v novembri 1938 do územia nikoho pri novej hranici (forumhistoriae.sk/en/node/1091 (abstrakt): „the leadership of the autonomous Slovakia triggered the deportations of thousands of Jews… into …) |
+| `lacko2010` | Lacko, Martin (ed.) | Zrod Slovenského štátu v kronikách slovenskej armády | 2010 | 36 | nálet na Spišskú Novú Ves 24. marca 1939 o 17.15 a jeho obete (upn.gov.sk (plný text, kronika veliteľstva 3. divízie, s. 30 – 32)) |
+| `vanco2008` | Vančo, Martin | The Ninth Century Great Moravian Figural Motifs of Orantes | 2008 | 13 | plakety z Bojnej kúpilo múzeum od súkromného majiteľa v roku 2003 (https://hrcak.srce.hr/file/120961 – plný text štúdie, s. 43–44) |
+| `zigo2014` | Žigo, Pavol | Neznámy text na plakete z Bojnej | 2014 | 13 | spor o písmo nápisu na plakete č. 1 (hlaholika a jeden znak latinskej tradície) (https://ceeol.com/search/article-detail?id=263437 – abstrakt a bibliografické údaje) |
+| `povinec2025` | Povinec, Pavel P. and Kontuľ, Ivan and Cherkinsky, Alexander and Hajdas, Irka and Gu, Yao and Jull, A. J. Timothy and Lupták, Tomáš and Molnár, Mihály and others | Radiocarbon Dating of the Church of St. Margaret of Antioch in Kopčany (Slovakia): International Consortium Results | 2025 | 13 | datovanie kostola pri Kopčanoch do rokov 837 – 884 (https://www.cambridge.org/core/product/59700823543387B8C008AEFB838FA15A/core-reader – abstrakt; údaje aj v Crossref) |
+| `povinec2021` | Povinec, Pavel P. and Cherkinsky, Alexander and Dorica, Jozef and Hajdas, Irka and Jull, A. J. Timothy and Kontuľ, Ivan and Molnár, Mihály and Svetlik, Ivo and others | Radiocarbon Dating of St. George's Rotunda in Nitrianska Blatnica (Slovakia): International Consortium Results | 2021 | 13 | datovanie rotundy v Nitrianskej Blatnici do 9. storočia (fmph.uniba.sk (správa univerzity o oboch štúdiách) a odkaz v štúdii z roku 2025; údaje v Crossref) |
+| `ulicny2004` | Uličný, Ferdinand | Vpády Mongolov na Slovensko v roku 1241 | 2004 | 17 | hrady, ktoré Mongoli obliehali, a menší rozsah plienenia na Slovensku (https://www.vhu.sk/8438-sk/vpady-mongolov-na-slovensko-v-roku-1241/ (abstrakt) a plný text PDF. Webová stránka VHÚ uvádza omylom meno …); Mongoli na Slovensku plienili menšie územie, než sa predpokladalo (abstrakt na vhu.sk: „from geographic range they plundered smaller regions of Slovakia than was so far assumed“) |
+| `lukacka2017` | Lukačka, Ján | Matúš Čák Trenčiansky: Pán Váhu a Tatier | 2017 | 17 | rozsah Matúšovej domény (plný text na sav.sk (História 2017, č. 3, s. 9–13)) |
+| `klaniczay1990` | Klaniczay, Tibor | Egyetem Magyarországon Mátyás korában | 1990 | 17 | Regiomontanus a Bylica medzi profesormi bratislavskej univerzity (https://real.mtak.hu/168888/ – plný text a bibliografické údaje) |
+| `ulicny2018` | Uličný, Ferdinand | Obyčajové právo mešťanov do 13. storočia | 2018 | 17 | najstaršie zachované mestské privilégium má Trnava z roku 1238, potom Tekov 1240, Zvolen 1243, Krupina 1244, Nitra 1248, Banská Bystrica 1255 (https://historickycasopis.sk/pdf/historickycasopis22018/ulicny-obycajove-pravo-mestanov-do-13-storocia.pdf – plný text) |
+| `aspaas2020` | Aspaas, Per Pippin and Kontler, László | Maximilian Hell (1720--92) and the Ends of Jesuit Science in Enlightenment Europe | 2020 | 17, 25 | odhad 80 % európskej a tretiny svetovej ťažby zlata (s. 39) (https://austria-forum.org/web-books/maximilianhell00en2020isds/000053: „supplied eighty percent of the European output and one-third of the …); Littrowovo obvinenie a Newcombovo vyvrátenie z roku 1883 (s. 301–303) (https://austria-forum.org/web-books/maximilianhell00en2020isds/000317: Newcomb „published his remarkable demonstration that von Littrow was …) |
+| `misikova2022` | Mišíková, Alena | Čachtická pani -- Alžbeta Báthoryová | 2022 | 21 | zatknutie v kaštieli 29. 12. 1610, popravy pomocníkov, väzenie na hrade (PDF Štátneho archívu v Prešove na minv.sk; rok 2022 je podľa dátumu vytvorenia PDF) |
+| `michels2024` | Michels, Georg B. | Rebels and Turcophiles? The Hungarian Protestant Clergy's Resistance against the Habsburg Counter Reformation | 2024 | 21 | asi 730 predvolaných, 336 sa dostavilo (plný text na cambridge.org, pozn. 122; Crossref) |
+| `pierre2021` | Pierre, Francis | Le Thillot 1616/17: Die Schießarbeit mit Schwarzpulver als bahnbrechende Innovation in den Bergwerken der Vogesen | 2021 | 21 | odstrely v Le Thillot od roku 1617 podľa účtov a stôp v štôlňach (plný text na bergbaumuseum.de) |
+| `wild2004` | Wild, Heinz Walter | Der Beitrag österreichischer Montanisten zur Entwicklung der Sprengtechnik | 2004 | 21 | Schio 1573, Le Thillot 1617, zápis zo Štiavnice 1627 a šírenie techniky odtiaľ (plný text na opac.geologie.ac.at) |
+| `nemec2022` | Nemec, Miroslav | Bol Jánošík väznený v kaštieli Vranovo? | 2022 | 21 | Jánošíkova služba v Bytči, vykúpenie z vojska, vstup k Uhorčíkovi (plný text na historickycasopis.sk; Crossref) |
+| `pitonakova2019` | Pitoňáková, Slavka | Prezentácia Tranoscia v metamorfózach vývinu masovokomunikačných prostriedkov | 2019 | 21 | najvydávanejšia kniha na Slovensku, najmenej 215 vydaní podľa bibliografie E. Augustínovej (https://fhv.uniza.sk/mkd_revue/02_2019/02_2019_pitonakova.pdf: „sa stal najvydávanejšou knihou na Slovensku“, „vydaná minimálne 215-krát“) |
+| `subaric2022` | Šubarić, Lav | The Merits and Dangers of Latin: An Early Nineteenth-Century Hungarian Debate | 2022 | 25 | nariadenie o nemčine z roku 1784 pre Uhorsko (https://journals.uu.se/Eranos/article/view/12 – plný text a metadáta) |
+| `vozar1998` | Vozár, Jozef | Das Schemnitzer Bergwesen und die Gründung der Bergakademie | 1998 | 25 | rekordná ťažba striebra a zlata v roku 1744 (https://www.bergbaumuseum.de/…/anschnitt-1-1998-vozar-schemnitzer-bergwesen.pdf – plný text); povýšenie školy na akadémiu v roku 1770, tri ročníky, Jacquin (https://www.bergbaumuseum.de/…/anschnitt-1-1998-vozar-schemnitzer-bergwesen.pdf – plný text) |
+| `hall1906` | Tallentyre, S. G. | The Friends of Voltaire | 1906 | 25 | pôvod vety „I disapprove of what you say…“ (https://www.gutenberg.org/ebooks/56618 – plný text, kapitola o Helvétiovi: „was his attitude now“) |
+| `fettweis1997` | Fettweis, Günter B. L. | Darlegungen zur ersten international organisierten wissenschaftlichen Gesellschaft der Erde (1786--1791) | 1997 | 25 | stretnutie 27 odborníkov v Sklených Tepliciach 1786 a založenie Spoločnosti pre banské vedy (https://opac.geologie.ac.at/ais312/dokumente/res-montanarum-Band-16_43_47.pdf – plný text; ročník 1997 treba potvrdiť podľa obálky zväzku 16) |

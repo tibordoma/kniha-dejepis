@@ -16,7 +16,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
   - úryvok: „Nasledovali ďalšie, napríklad Krupina, Zvolen, Nitra, Banská Štiavnica a Banská Bystrica.“
 - [[kapitoly/kap-19-zamorske-objavy]] (1×) – Potosí: striebro, ktoré zmenilo svet
   - úryvok: „Postup, ktorý sa zrodil v Amerike, sa po dvoch storočiach dostal do Európy a zastavil sa aj na Slovensku: v roku 1786 ho v Sklených Tepliciach pri Banskej Štiavnici predviedol odborníkom z celej Európy v zdokonalenej podobe viedenský mineralóg Ignác …“
-- [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (3×) – Strelný prach v bani: prvý doložený odstrel na svete; Jánošík: kuruc, zbojník, legenda
+- [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (3×) – Strelný prach v bani: pokus v Banskej Štiavnici; Jánošík: kuruc, zbojník, legenda
   - úryvok: „V Hornej Bieberovej štôlni v Banskej Štiavnici urobil 8. februára 1627 tirolský banský majster Kašpar Weindl pred komisiou banských úradníkov pokus, ktorý zmenil baníctvo na celom svete.“
 - [[kapitoly/kap-25-osvietenstvo]] (13×) – Banská Štiavnica: striebro, voda a stroje; Venuša a hodinky: ako sa zmeral svet; Vynálezcovia a vzdelanci: od Kempelena po Bernoláka
   - úryvok: „V 18. storočí boli stredoslovenské banské mestá Banská Štiavnica, Kremnica a Banská Bystrica pokladnicou monarchie.“

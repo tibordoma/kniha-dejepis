@@ -13,9 +13,9 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-02-pravek]] (1×) – Doby kovov: meď a bronz
   - úryvok: „Jedna z najvýznamnejších z nich stála okolo roku 1600 pred n. l. na skalnom ostrohu nad Hornádom pri Spišskom Štvrtku.“
 - [[kapitoly/kap-17-slovensko-v-uhorsku]] (24×) – úvod; Vpád Tatárov: spúšť a obnova krajiny; Hostia a šoltýsi: nové mestá a dediny; Matúš Čák a Anjouovci: boj o trón po Arpádovcoch; Zlato a striebro z hôr: banské mestá; Matej Korvín: renesančný kráľ a Čierny pluk
-  - úryvok: „Koncom roku 1241 sa na Spiši zišli na jednom mieste stovky ľudí z okolitých dedín.“
+  - úryvok: „Keď v roku 1241 dorazili na Spiš prvé zvesti o Tatároch, zišli sa podľa tradície na jednom mieste stovky ľudí z okolitých dedín.“
 - [[kapitoly/kap-20-reformacia]] (6×) – Reformácia na Slovensku: mestá a Pentapolitana
-  - úryvok: „Päť východoslovenských slobodných kráľovských miest, Košice, Prešov, Bardejov, Levoča a Sabinov, prijalo v roku 1549 spoločné vyznanie viery, Confessio Pentapolitana, ktoré zostavil bardejovský rektor Leonard Stöckel.“
+  - úryvok: „Päť východoslovenských slobodných kráľovských miest, Košice, Prešov, Bardejov, Levoča a Sabinov, prijalo v roku 1549 spoločné vyznanie viery, Confessio Pentapolitana, ktoré tradícia pripisuje bardejovskému rektorovi Leonardovi Stöckelovi, no bádatelia o jeho autorstve pochybujú.“
 - [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (5×) – Stavovské povstania: od Bocskaya po Thökölyho; Univerzita, Komenský a lýceá: súťaž o vzdelanie; Jánošík: kuruc, zbojník, legenda
   - úryvok: „V roku 1678 začal povstanie mladý šľachtic Imrich Thököly, ktorého hlavné sídlo bolo na hrade v Kežmarku.“
 - [[kapitoly/kap-22-vedecka-revolucia]] (1×) – Bacon a Descartes: nová metóda a vedecké spoločnosti

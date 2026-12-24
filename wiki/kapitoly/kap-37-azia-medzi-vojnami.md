@@ -59,21 +59,38 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `spence1990` – Dlhý pochod sa stal zakladateľským mýtom čínskeho komunizmu a Mao jeho hrdinom
-- `jansen2000` – Jej velitelia odvtedy rozhodovali o tom, kto bude ministrom, a Japonsko sa krok za krokom zmenilo na vojenskú diktatúru, hoci parlament zasadal ďalej a politické strany sa rozpustili až v roku 1940
-- `seth2010` – Kórejci ju dodnes uctievajú ako svoju Johanku z Arku
-- `brown1989` – Na čaj do Buckinghamského paláca prišiel v bedrovom rúšku a novinárom vraj povedal, že kráľ mal na sebe dosť šiat pre oboch
-- `mckenzie1920` – ukážka: Vyhlásenie nezávislosti Kórey, 1. marca 1919, vlastný preklad
-- `rabe1998` – Rabe si viedol podrobný denník a poslal Hitlerovi správu o tom, čo videl
-- `yergin1991` – Dnes vieme, že pod Perzským zálivom leží najväčšie bohatstvo ropy na svete, ktoré o niekoľko desaťročí zmenilo chudobné púštne kráľovstvá na najbohatšie krajiny planéty, no v tých rokoch to ešte nikto nevedel
-- `lorimer1908` – Britský úradník John Gordon Lorimer napočítal v Dubaji okolo roku 1906 asi desaťtisíc obyvateľov a 335 lodí na lov perál
-- `carter2012` – Historici však za hlavnú príčinu pokladajú krízu, kultivované perly podľa nich pád len dovŕšili
+- `spence1990` – pôvodná citácia knihy
+- `jansen2000` – pôvodná citácia knihy
+- `seth2010` – pôvodná citácia knihy
+- `brown1989` – pôvodná citácia knihy
+- `mckenzie1920` – pôvodná citácia knihy
+- `rabe1998` – pôvodná citácia knihy
+- `yergin1991` – pôvodná citácia knihy
+- `lorimer1908` – pôvodná citácia knihy
+- `carter2012` – pôvodná citácia knihy
+- `miller1937` – Priamy svedok: okované lathi, „went down like ten-pins“, 1350 novín.
+- `askew2004` – Rozpätie odhadov počtu obetí podľa jednotlivých skupín historikov.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-37]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Tridsaťtri predstaviteľov vyhlásenie podpísalo, text napísal historik Choe Nam-seon. Zdroj: https://en.wikipedia.org/wiki/KoreanDeclarationofIndependence a https://www.monash.edu/arts/languages-literatures-cultures-linguistics/korean-studies-research-hub/research/on-this-day-in-korean-history/2-3.1-movement (výsledky …
+- Čísla platia pre celý Katar, nie pre mesto Dauha; to malo na vrchole asi 12-tisíc obyvateľov. Zdroj: R. Carter, Mapping Doha (UCL), https://discovery.ucl.ac.uk/id/eprint/10039439/1/CarterMappingDohaaccepted.pdf: „the population of the entire country dropped from ca. 27,000 … to as little as 16,000 or even 10,000 (Crystal 1990: 117)“, …
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Obete zaplavenia Žltej rieky 1938 („najmenej štyristotisíc“): odhady sú veľmi rozdielne (len utopených 30 – 89-tisíc, spolu s hladom a chorobami 400 – 900-tisíc). Údaj je v bežnom rozpätí, ale spodná hranica nie je istá.
+- Kniha Jocelyna a McEwena (2006) by sa hodila ako citácia k 6000 km Dlhého pochodu, jej text som však nevidel; číslo potvrdzuje článok Taipei Times zo 6. 11. 2003.
+- Kapitola už deväť citácií má, preto navrhujem len dve nové.
 
 ## Otvorené otázky
 

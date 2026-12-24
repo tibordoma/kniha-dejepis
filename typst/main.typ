@@ -128,6 +128,7 @@
 #show bibliography: it => {
   show "..)": ".)"
   show "?.": "?"
+  show regex(" a OTHERS\\.?"): " a kol."   // v literatura.bib „and others“
   it
 }
 #bibliography(

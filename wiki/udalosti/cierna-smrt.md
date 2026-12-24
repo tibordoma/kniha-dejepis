@@ -19,7 +19,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-10-staroveka-amerika]] (1×) – Prví Američania: cez Beringiu a pozdĺž pobrežia
   - úryvok: „Ich stopy sa však ťažko hľadajú, pretože vtedajšie pobrežie dnes leží pod morom.“
 - [[kapitoly/kap-11-byzancia-a-islam]] (5×) – Späť k Rímu: Belisarius a vojny na Západe; Zákonník, mor a hodvábne húsenice; Ríše padajú: arabská expanzia; Al-Chvárizmí: algebra a algoritmus
-  - úryvok: „Justinián tak na konci vlády ovládal takmer celé pobrežie Stredozemného mora, ktoré Rimania kedysi nazývali naším morom.“
+  - úryvok: „Justinián tak na konci vlády ovládal väčšinu pobrežia Stredozemného mora, ktoré Rimania kedysi nazývali naším morom.“
 - [[kapitoly/kap-16-mongoli-a-cierna-smrt]] (30×) – úvod; Čierna smrť: mor, ktorý zabil tretinu Európy
   - úryvok: „Cez tie isté cesty sa však šírilo aj niečo iné: mor, ktorý v polovici 14. storočia zabil tretinu až polovicu obyvateľov Európy.“
 - [[kapitoly/kap-17-slovensko-v-uhorsku]] (1×) – Matej Korvín: renesančný kráľ a Čierny pluk

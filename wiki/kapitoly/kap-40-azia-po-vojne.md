@@ -68,16 +68,45 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `nehru1947` – ukážka: Džaváharlál Néhrú, prejav v ústavodarnom zhromaždení, 14. augusta 1947 o polnoci, vlastný preklad
-- `dikotter2010` – Holandský historik Frank Dikötter, ktorý pracoval s miestnymi archívmi strany, dospel až k štyridsiatim piatim miliónom
-- `lee2000` – Premiérom zostal až do roku 1990 a za tridsať rokov sa z chudobného prístavu stal jeden z najbohatších štátov sveta
-- `cumings1997` – Južná Kórea sa stala demokraciou
+- `nehru1947` – pôvodná citácia knihy
+- `dikotter2010` – pôvodná citácia knihy
+- `lee2000` – pôvodná citácia knihy
+- `cumings1997` – pôvodná citácia knihy
+- `talbot2009` – Rozpätie obetí 200 000 až 2 milióny a spornosť čísla (kniha uvádza asi 15 miliónov vysídlených)
+- `weathersby1993` – Kim presviedčal Stalina, že vojna bude trvať tri dni a USA nezasiahnu; Stalin súhlasil až potom
+- `morris2004` – Asi 700 000 palestínskych utečencov a kombinácia úteku a vyháňania
+- `kiernan2003` – Počet obetí a podiel na obyvateľstve
+- `byrne2013` – Prvé formálne priznanie CIA, že prevrat pomáhala plánovať a uskutočniť
+- `dilonardo1984` – Index starorodičovstva a jeho prvé použitie v Argentíne
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-40]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Pol hodiny sa v literatúre bežne opakuje, no v Ruskovom vlastnom svedectve z roku 1950 ani v citovaných úryvkoch z jeho pamätí nie je; priznanie o nezmyselnosti čiary jeho je. Ostatné zmienky o pol hodine v kapitole (úvod, Na zamyslenie) môžu zostať. (pravdepodobné) Zdroj: https://history.state.gov/historicaldocuments/frus1945v06/d771 – Rusk: „McCloy asked Col. C. H. Bonesteel, III, and me … to retire to an adjoining room and come up with a proposal“, čas neuvádza; …
+- Medzi západnou a východnou časťou bolo asi 1500 – 1600 km indického územia; dvetisíc kilometrov je vzdialenosť Karáči – Dháka, nie medzera medzi časťami. Zdroj: https://www.cambridge.org/core/books/history-of-bangladesh/pakistan-experiment/FCE19EC189223931DDB3BB1ED0C111C6 – van Schendel: asi 1500 km indického územia; dobový Time: „1,000-mile-wide“ koridor
+- Prvá čínska ofenzíva sa začala 25. októbra 1950. Tak to má aj mapa tejto kapitoly (šípka 25. 10.), text ju posúva do novembra. Zdroj: https://anzacportal.dva.gov.au/wars-and-missions/korean-war-1950-1953/events/china-intervenes-korean-war – prechod rieky 19. 10., prvé boje 25. 10. 1950; mapa 40-01
+- Pony nebolo kórejskej konštrukcie: navrhol ho Giorgetto Giugiaro a motor, prevodovku a nápravu malo z Mitsubishi. Skutočnosť sa hodí k príbehu o krajine, ktorá sa učí od iných. Zdroj: https://www.hyundai.com/worldwide/en/footer/corporate/vehicle-history/1970/pony – „first independent model … designed by Italian designer Giorgetto Giugiaro … released in December 1975“; …
+- Druhé miesto v roku 1968 platí len pre trhové ekonomiky, väčší bol ešte Sovietsky zväz. Nadpis podkapitoly môže zostať, na konci opisovaného obdobia platí. Zdroj: https://content.time.com/time/subscriber/article/0,33009,904215-1,00.html – v roku 1968 predbehlo západné Nemecko; https://people.willamette.edu/ rloftus/H445PostwarEconMiracle.html – v roku 1970 tretia priemyselná krajina po USA a ZSSR
+- Tá istá vec v prehľadovej tabuľke. Zdroj: ako pri predchádzajúcom náleze
+- Embargo vyhlásili 17. – 20. októbra 1973, boje sa skončili až 25. – 26. októbra. Zdroj: https://www.federalreservehistory.org/essays/oil-shock-of-1973-74 – „On October 19, 1973 … [OAPEC] instituted an oil embargo“ v reakcii na pomoc USA Izraelu počas vojny; cena z 2,90 na 11,65 dolára
+- Číslo 69 je z policajnej správy; nový výskum z lekárskych a policajných záznamov našiel najmenej 91 mŕtvych. Zdroj: https://www.eurekalert.org/news-releases/1008983 – Clark a Worger, Voices of Sharpeville (Routledge 2024): „at least 91 people“
+- Text kapitoly správne hovorí, že štvrtina obyvateľov zahynula od hladu, vyčerpania a pri popravách. Zhrnutie z toho robí samé vraždy. Zdroj: text kapitoly; Kiernan 2003 (1,671 – 1,871 milióna, 21 – 24 % obyvateľov)
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Presné trvanie „asi pol hodiny“ priamo v Ruskových pamätiach As I Saw It (plný text sa nepodarilo otvoriť).
+- Ghana ako „prvá nezávislá kolónia v subsaharskej Afrike“ je ustálený zvrat; Sudán (1956, britsko-egyptské kondomínium, na mape kapitoly ho vidno) sa do neho nepočíta. Zmenu nenavrhujem.
+- Sčasti overené: československí zdravotníci v Kórei do roku 1956. Poľná nemocnica pracovala od apríla 1952, od októbra 1953 liečili civilistov v Čchongdžine; koniec v roku 1956 uvádza len Wikipédia, iné práce spomínajú odchod druhej skupiny v apríli 1954.
+- Výcvik pilotov v Českých Budějoviciach a dobrovoľníkov pri Olomouci som našiel len v sekundárnych zdrojoch (asi 1300 dobrovoľníkov, august – november 1948).
 
 ## Otvorené otázky
 

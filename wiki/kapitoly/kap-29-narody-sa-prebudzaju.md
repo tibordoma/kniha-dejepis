@@ -61,18 +61,40 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `kollar1824` – ukážka: Ján Kollár, Slávy dcera, Předzpěv, 1824, v pôvodnom znení
-- `stur1846` – Štúr svoj výber zdôvodnil v roku 1846 v knihe Nárečja slovenskuo alebo potreba písaňja v tomto nárečí
-- `ziadosti1848` – ukážka: Žiadosti slovenského národa, Liptovský Mikuláš, 10. mája 1848, druhý bod, v dnešnom pravopise
-- `kovac1998` – Slovenskí vlastenci preto zvolali na 10. a 11. mája 1848 zhromaždenie do Liptovského Mikuláša, ktoré schválilo Žiadosti slovenského národa, prvý slovenský politický program
-- `hobsbawm1962` – Medzitým vypukli revolúcie aj v Berlíne, Miláne a Benátkach
-- `deak1979` – Uhorsko podľa nej malo byť jednotným maďarským národným štátom, hoci Maďari tvorili menej ako polovicu jeho obyvateľov
+- `kollar1824` – pôvodná citácia knihy
+- `stur1846` – pôvodná citácia knihy
+- `ziadosti1848` – pôvodná citácia knihy
+- `kovac1998` – pôvodná citácia knihy
+- `hobsbawm1962` – pôvodná citácia knihy
+- `deak1979` – pôvodná citácia knihy
+- `dangl1998` – Veliteľ, náčelník štábu, počet mužov a cesta prvej výpravy.
+- `navratil2021` – Rukopis mal najprv 219 strof a básnik dopísal ďalších 72, spolu 291.
+- `zichy1887` – Széchenyiho snemové reči z roku 1825 vrátane prvej reči v hornej snemovni 12. októbra.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-29]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Széchenyi svoju prvú snemovú reč povedal už 12. októbra 1825 v hornej snemovni, a to po maďarsky; ponuku na akadémiu predniesol až 3. novembra. Zdroj: Zichy (ed.), Gróf Széchenyi István beszédei, 1887, https://www.mek.oszk.hu/16300/16374/16374.pdf: 12. októbra „tartá Széchenyi az ő szűzbeszédét“, v poznámke jeho denník „12-ten Landtags-Sitzung in der oberen Tafel. Ich habe ungarisch …
+- Hlavným veliteľom bol Bloudek, Zach bol náčelníkom štábu. Pri vstupe na Slovensko mal zbor 400 až 700 mužov, väčšina správ hovorí o 500; tisíce sa pridali až potom. Zdroj: Dangl, Vojenská história 3/1998, https://www.vhu.sk/data/att/ece/18252.ae8690.pdf: „B. Bloudek ako hlavný veliteľ a F. Zach ako náčelník štábu“; „V prevažnej väčšine dobových správ a hlásení sa hovorí o počte asi 500 dobrovoľníkov“
+- Holuby sa narodil v roku 1826 a popravili ho 26. októbra 1848, mal teda 22 rokov. Šulek (1825) mal 23. Zdroj: Autoritné údaje SNK (katalog.snk.sk/vufind/Record/2092616): „Holuby, Karol, 1826-1848; Šulek, Viliam, 1825-1848“; https://sk.wikipedia.org/wiki/KarolHoluby: 14. február 1826 – † 26. október 1848
+- Od 26. decembra 1805 do 11. apríla 1848 uplynulo 42 rokov a tri a pol mesiaca. Zdroj: výpočet z dátumov v kapitolách 27 a 29
+- Niekoľko strof (vložená pieseň na začiatku) má len osem veršov, takže 291 × 10 neplatí. A rekord zapísala v roku 2017 World Record Academy, preto neobstojí ani „nikto neoveril“. Zdroj: https://www.startitup.sk/?p=496403: „tvorí 2 900 veršov a od roku 2017 je dokonca zapísaná aj ako oficiálny svetový rekord vo World Record Academy“; text na https://sk.wikisource.org/wiki/Marína: strofy 14 až 17 majú po osem veršov
+- Štúr v Modre vlastný dom nemal; pamätná izba je v meštianskom dome, kde býval a zomrel. Zdroj: https://www.teraz.sk/bratislavsky-kraj/izba-v-modranskom-dome-kde-zomrel-l-/125765-clanok.html (Múzeum Ľ. Štúra): „Izba v Tremlovie meštianskom dome …, kde Ľudovít Štúr býval a zomrel, je uchovaná v pôvodnom stave“
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Že o výlete na Devín nenapísali vtedajšie noviny ani riadok a nezachovala sa zápisnica. Nenašiel som opak, ale ani odborný zdroj, ktorý by to takto kategoricky tvrdil. Overiť by sa to dalo u V. Matulu (2008).
+- Presné znenie Hurbanovej vety „Bratia! Akúže pamiatku si odnesieme odtiaľto?“ (Zlatý fond bol nedostupný).
+- Že po boku maďarskej revolúcie bojovali „desaťtisíce“ Slovákov (bežne sa uvádza asi 40 000, odborný zdroj som nevidel).
 
 ## Otvorené otázky
 

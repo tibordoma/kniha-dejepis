@@ -17,7 +17,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-06-grecko-a-perzia]] (2×) – Bohovia Olympu: náboženstvo bez posvätnej knihy; Periklovské Atény: zlatý vek a peloponézska vojna
   - úryvok: „Nájdeme ju na budove parlamentu vo Viedni aj na Bielom dome vo Washingtone.“
 - [[kapitoly/kap-09-rimska-risa]] (4×) – úvod; Gladiátori a vozatajské preteky; Rimania na Dunaji: limes, Kvádi a Laugaricio
-  - úryvok: „… prežil na hraniciach ríše veľkú časť posledného desaťročia svojho života a zomrel v roku 180 vo vojenskom tábore, zrejme vo Vindobone, dnešnej Viedni, alebo v Sirmiu v dnešnom Srbsku.“
+  - úryvok: „Cisár, ktorého neskorší ľudia považovali za stelesnenie múdreho vládcu, prežil na hraniciach ríše veľkú časť posledného desaťročia svojho života a zomrel v roku 180 vo vojenskom tábore, zrejme vo Vindobone, dnešnej Viedni, alebo v Sirmiu v dnešnom Srbsku.“
 - [[kapitoly/kap-11-byzancia-a-islam]] (1×) – Al-Chvárizmí: algebra a algoritmus
   - úryvok: „Istanbul patrí k najkrajším mestám sveta a z Viedne sa doň dá doletieť za necelé dve a pol hodiny.“
 - [[kapitoly/kap-13-velka-morava-a-uhorsko]] (1×) – Príchod Maďarov: koniec Veľkej Moravy

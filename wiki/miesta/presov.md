@@ -13,7 +13,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-17-slovensko-v-uhorsku]] (1×) – Hostia a šoltýsi: nové mestá a dediny
   - úryvok: „K najvýznamnejším patrili Bratislava, ktorá dostala výsady v roku 1291, Trnava, Košice, Levoča, Bardejov, Prešov a Sabinov.“
 - [[kapitoly/kap-20-reformacia]] (1×) – Reformácia na Slovensku: mestá a Pentapolitana
-  - úryvok: „Päť východoslovenských slobodných kráľovských miest, Košice, Prešov, Bardejov, Levoča a Sabinov, prijalo v roku 1549 spoločné vyznanie viery, Confessio Pentapolitana, ktoré zostavil bardejovský rektor Leonard Stöckel.“
+  - úryvok: „Päť východoslovenských slobodných kráľovských miest, Košice, Prešov, Bardejov, Levoča a Sabinov, prijalo v roku 1549 spoločné vyznanie viery, Confessio Pentapolitana, ktoré tradícia pripisuje bardejovskému rektorovi Leonardovi Stöckelovi, no bádatelia o jeho autorstve pochybujú.“
 - [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (7×) – Stavovské povstania: od Bocskaya po Thökölyho; Univerzita, Komenský a lýceá: súťaž o vzdelanie; Od Viedne po Satmár: koniec osmanskej nadvlády a posledné povstanie; Jánošík: kuruc, zbojník, legenda
   - úryvok: „Najslávnejšie boli v Kežmarku, Prešove, Levoči a Bratislave.“
 - [[kapitoly/kap-22-vedecka-revolucia]] (1×) – Bacon a Descartes: nová metóda a vedecké spoločnosti

@@ -19,7 +19,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 - [[kapitoly/kap-09-rimska-risa]] (2×) – Huni, Góti a rok 476
   - úryvok: „Nemecký historik Alexander Demandt v roku 1984 zozbieral odpovede, ktoré na túto otázku dali učenci od antiky po súčasnosť, a napočítal ich dvestodesať – od kresťanstva a barbarov cez dane, otroctvo, úpadok mravov a otravu olovom až po vyčerpanie …“
 - [[kapitoly/kap-18-na-prahu-novoveku]] (1×) – Portugalci a Kolumbus: na oceán za korením
-  - úryvok: „Potom osídlili Madeiru, Azory a Kapverdské ostrovy, kde zakladali plantáže cukrovej trstiny a začali obchodovať s otrokmi z Afriky.“
+  - úryvok: „Cestou osídlili Madeiru, Azory a Kapverdské ostrovy, kde zakladali plantáže cukrovej trstiny a začali obchodovať s otrokmi z Afriky.“
 - [[kapitoly/kap-19-zamorske-objavy]] (3×) – Cortés a Montezuma: pád Tenochtitlanu; Las Casas a Sepúlveda: spor o práva Indiánov; Kolumbovská výmena: zemiaky, kone a kiahne
   - úryvok: „V praxi sa však od otroctva často líšila len tým, že encomendero nemohol svojich Indiánov predať.“
 - [[kapitoly/kap-23-velmoci-17-storocia]] (1×) – Karibik: cukor a piráti

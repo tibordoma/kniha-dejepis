@@ -39,7 +39,7 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 - [[kapitoly/kap-17-slovensko-v-uhorsku]] (časť „Zlato a striebro z hôr: banské mestá“)
 - [[kapitoly/kap-19-zamorske-objavy]] (časť „Tordesillas a Magellan: svet rozdelený a oboplávaný“, „Potosí: striebro, ktoré zmenilo svet“)
-- [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (časť „Strelný prach v bani: prvý doložený odstrel na svete“, „Jánošík: kuruc, zbojník, legenda“)
+- [[kapitoly/kap-21-slovensko-habsburgovci-osmani]] (časť „Strelný prach v bani: pokus v Banskej Štiavnici“, „Jánošík: kuruc, zbojník, legenda“)
 - [[kapitoly/kap-22-vedecka-revolucia]] (časť „Huygens: kyvadlo a presný čas“)
 - [[kapitoly/kap-26-americka-revolucia]] (časť „Cesta k vzbure: žiadne dane bez zastúpenia“)
 - [[kapitoly/kap-27-francuzska-revolucia-a-napoleon]] (časť „Starý režim: tri stavy a prázdna pokladnica“)
@@ -63,14 +63,40 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `kant1784` – ukážka: Immanuel Kant, Odpoveď na otázku: Čo je osvietenstvo?, 1784, vlastný preklad
-- `smith1776` – Desať ľudí tak urobilo za deň vyše 48 000 špendlíkov, na každého 4800
+- `kant1784` – pôvodná citácia knihy
+- `smith1776` – pôvodná citácia knihy
+- `aspaas2020` – Littrowovo obvinenie a Newcombovo vyvrátenie z roku 1883 (s. 301–303)
+- `subaric2022` – nariadenie o nemčine z roku 1784 pre Uhorsko
+- `vozar1998` – rekordná ťažba striebra a zlata v roku 1744 · povýšenie školy na akadémiu v roku 1770, tri ročníky, Jacquin
+- `hall1906` – pôvod vety „I disapprove of what you say…“
+- `fettweis1997` – stretnutie 27 odborníkov v Sklených Tepliciach 1786 a založenie Spoločnosti pre banské vedy
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-25]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Nariadenie platilo pre Uhorsko, v rakúskych krajinách bola nemčina úradným jazykom už predtým. Zdroj: https://journals.uu.se/Eranos/article/download/12/7/8 (L. Šubarić): „In 1784, he issued a decree replacing Latin in the administration and the judiciary of Hungary with German, the official language of his Austrian territories“; v úvode …
+- Číslo platí pre rekordný rok 1744 (92 260 hrivien striebra, asi 26 ton, a 2 429 hrivien zlata, asi 680 kg). Priemer druhej polovice storočia bol v štátnych baniach asi 10 ton. Zdroj: https://www.bergbaumuseum.de/fileadmin/forschung/zeitschriften/der-anschnitt/1998/1998-01/anschnitt-1-1998-vozar-schemnitzer-bergwesen.pdf: „im Jahre 1744 … 92 260 Mark Silber und 2429 Mark Gold … die höchste Jahresproduktion während des …
+- Staršia literatúra uvádza Ábelovú, Biografický lexikón Slovenska Turíčky pri Cinobani. Obe obce ležia v Novohrade. (pravdepodobné) Zdroj: https://sk.wikipedia.org/wiki/SamuelMikovíni (podľa Biografického lexikónu Slovenska VI, 2017): Cinobaňa-Turíčky; J. Purgina, Geografický časopis 1958 (sav.sk): „pôvodom Slovák z Ábelovej“
+- Vodostĺpcový stroj navrhli už v roku 1731 vo Francúzsku Denisard a de la Deuille a v Harzi ho v 40. rokoch 18. storočia staval Georg Winterschmidt, ktorému ho nemecká literatúra pripisuje. Hell bol medzi prvými, nie bezpečne prvý. Zdroj: https://de.wikipedia.org/wiki/Wassersäulenmaschine: „Im Jahr 1731 wurde die erste Wassersäulenmaschine von … de la Deuille und Denisart entworfen“, o Winterschmidtovi v Clausthale; Der Anschnitt 1/1974 (Beißner): „die Erfindung der …
+- Zladenie s predchádzajúcou opravou. Zdroj: ako pri predchádzajúcej oprave
+- Zladenie zhrnutia s textom. Zdroj: ako pri predchádzajúcej oprave
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Bez dohľadania, len podľa všeobecných znalostí som ako správne posúdil: Calasov prípad, Encyklopédiu, Fridricha II. a Katarínu II., urbár a školské reformy, kiahne, Harrisona a Cooka, Segnera, Kempelena, Bela a Bernoláka. Existujúce citácie kant1784 a smith1776 zodpovedajú textu.
+- Vyše sto nových evanjelických kostolov na Slovensku po tolerančnom patente: presný počet som v dostupných zdrojoch nenašiel, rád sedí.
+- Dvadsaťtri dukátov za koč v Bratislave: potvrdzuje ich sekundárny zdroj (Bibliolore, „nur 23 duccatten“), list Leopolda Mozarta som v origináli nevidel.
+- Povesť, že sa z Hellových strojov niektoré používali do 20. storočia: platí pre vodostĺpcové stroje všeobecne (Harz do roku 1924), pre štiavnické som to neoveroval.
+- Zaujímavosť na zváženie, nie chyba: Newcomb zistil, že Hellov žalobca Littrow bol farboslepý, a preto videl na rukopise „inú farbu atramentu“ (Aspaas – Kontler, s. 303). Do rámčeka o Venuši by sa hodila ako pointa.
 
 ## Otvorené otázky
 

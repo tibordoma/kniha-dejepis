@@ -60,17 +60,31 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `spindler1993` – Pri tele ležala sekera s čepeľou z takmer čistej medi a Spindler odhadol, že jej majiteľ musí byť starý najmenej štyritisíc rokov
-- `godley1920` – ukážka: Herodotos, Dejiny I, úvod, vlastný preklad
-- `carr1961` – Už samotný výber toho, čo považujeme za dôležité, je rozhodnutie a každý historik ho robí zo svojej doby a so svojimi otázkami
-- `valla1440` – V roku 1440 taliansky humanista Lorenzo Valla podľa jej latinčiny dokázal, že ide o falzifikát
-- `watson1993` – S'-ma Čchien (司馬遷) zdedil po otcovi úrad dvorného astrológa a archivára dynastie Chan (v pinyine Han) a s ním aj nedokončené dejiny celého známeho sveta, Záznamy historika (Š'-ťi, v pinyine Shiji), ktoré sa stali vzorom …
+- `spindler1993` – pôvodná citácia knihy
+- `godley1920` – pôvodná citácia knihy
+- `carr1961` – pôvodná citácia knihy
+- `valla1440` – pôvodná citácia knihy
+- `watson1993` – pôvodná citácia knihy
+- `gostner2002` – hrot šípu v ľavom pleci objavený desať rokov po náleze, strela ako príčina smrti
+- `muller2003` – izotopy v zuboch a kostiach: pôvod v údoliach južne od miesta nálezu
+- `king2014` – mitochondriálna DNA kostry a dvoch príbuzných po ženskej línii
+- `damon1989` – tri laboratóriá, roky 1260 – 1390
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-01]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+Bez opráv.
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Presné okolnosti zlomenia Ötziho ruky: časť zdrojov ju kladie k vyťahovaniu z ľadu, časť až k ukladaniu do rakvy vo Vente. Text („pri vyťahovaní“) netreba meniť.
 
 ## Otvorené otázky
 

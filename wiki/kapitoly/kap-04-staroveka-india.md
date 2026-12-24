@@ -57,16 +57,40 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `doniger1981` – ukážka: Rigvéda X, 129, hymnus o stvorení, vlastný preklad
-- `miller1986` – ukážka: Bhagavadgíta II, 22 a 47, vlastný preklad
-- `rhysdavids1881` – ukážka: Budhova prvá kázeň v Sárnáthe, vlastný preklad
-- `thapar1961` – ukážka: Ašoka, 12. skalný edikt, vlastný preklad
+- `doniger1981` – pôvodná citácia knihy
+- `miller1986` – pôvodná citácia knihy
+- `rhysdavids1881` – pôvodná citácia knihy
+- `thapar1961` – pôvodná citácia knihy
+- `mutin2025` – Začiatok neolitu v Mehrgarhu medzi 5200 a 4900 pred n. l.
+- `possehl2006` – Pečať Šu-ilišua, tlmočníka meluhhského jazyka, z akkadského obdobia.
+- `yadav2010` – Asi 400 znakov, krátke texty, nijaký dvojjazyčný nápis, písmo nerozlúštené.
+- `narasimhan2019` – Príchod potomkov stepných pastierov do južnej Ázie po roku 2000 pred n. l., stepný podiel dnes prevažne po mužskej línii.
+- `dales1964` – Rozbor kostier z Mohendžodara: nijaká vrstva skazy, požiar ani stopy obrany mesta.
+- `weber1946` – Weberov výrok z prednášky Politika ako povolanie, s. 123-124.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-04]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Harappa a Mohendžodaro rozkvitli okolo roku 2600 pred n. l., Uruk bol veľkomestom už o viac než pol tisícročia skôr. Zdroj: ch04.typ, riadok 81 (rozkvet 2600 až 1900) a ch03.typ, riadok 40 (Uruk okolo 3000 pred n. l. s desiatkami tisíc obyvateľov)
+- Hinduistov je takmer 1,2 miliardy a budhistov 324 miliónov, s džinistami a sikhmi asi 1,55 miliardy. Zdroj: https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/: Buddhists „declining to 324 million“, Hindus „nearly 1.2 billion“
+- Nové rádiouhlíkové datovanie zubov z Mehrgarhu posunulo začiatok osady o dve tisícročia bližšie k nám. (pravdepodobné) Zdroj: Mutin a kol. 2025, abstrakt (PMC12000376): „the aceramic Neolithic cemetery at Mehrgarh started between 5200 and 4900 BCE … in stark contrast with the previously proposed chronology“
+- Úplne bez stôp násilia kostry nie sú, Dales pripúšťa pri pár z nich zabitie; o hromadný masaker nejde. Zdroj: https://www.penn.museum/sites/expedition/the-mythical-massacre-at-mohenjo-daro/: len niekoľko pozostatkov „definitely seem to represent a slaughter“
+- 2. skalný edikt hovorí o dvoch druhoch liečenia a o liečivých rastlinách, nie o budovách; nemocnice sú neskorší výklad. Zdroj: https://www.accesstoinsight.org/lib/authors/dhammika/wheel386.html, 2. edikt: „made provision for two types of medical treatment: medical treatment for humans and medical treatment for animals“
+- Text kapitoly (riadok 224) hovorí, že ho nasledovníci pokladali za posledného z dvadsiatich štyroch učiteľov, nie za zakladateľa. Zdroj: ch04.typ, riadok 224
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Prepočet nákladu lode Hermapollón na takmer tisíc hektárov pôdy: našiel som ho len z druhej ruky (New York Review of Books podľa W. Balla, 2 400 akrov); samotná hodnota asi 7 miliónov sesterciov je doložená. „Podľa odhadov“ v texte stačí.
+- Najdlhší nápis so 17 znakmi: Yadav a kol. uvádzajú najviac 14 znakov v jednom riadku, čo knihe neodporuje, no samotných 17 som priamo nevidel.
 
 ## Otvorené otázky
 

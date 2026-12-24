@@ -60,17 +60,42 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `figes1996` – Vojna, teror, epidémie a hladomor v rokoch 1921 – 1922, pri ktorom zomrelo okolo piatich miliónov ľudí, stáli životy sedem až dvanásť miliónov obyvateľov
-- `keynes1919` – Britský ekonóm John Maynard Keynes, ktorý na protest odišiel z britskej delegácie, v roku 1919 napísal, že takto ťažký mier zničí nemecké hospodárstvo a prinesie ďalšiu vojnu
-- `fergusson1975` – Jedna rentová marka sa rovnala jednému biliónu starých mariek
-- `mango1999` – Súčasťou mieru bola aj výmena obyvateľstva, pri ktorej z Turecka museli odísť asi milión dvestotisíc pravoslávnych Grékov a z Grécka asi štyristotisíc moslimov, rodiny, ktoré žili na svojich miestach stáročia
-- `deklaracia1918` – ukážka: Deklarácia slovenského národa, Martin, 30. októbra 1918, v pôvodnom znení
+- `figes1996` – pôvodná citácia knihy
+- `keynes1919` – pôvodná citácia knihy
+- `fergusson1975` – pôvodná citácia knihy
+- `mango1999` – pôvodná citácia knihy
+- `deklaracia1918` – pôvodná citácia knihy
+- `arns2017` – Jevreinovova inscenácia z roku 1920 s asi 10 000 účinkujúcimi a to, ako sa z divadla stal „historický“ obraz
+- `bugge2004` – premenovanie mesta 1918 – 1919, Wilsonovo mesto, Bratislav a Bratislava
+- `zatkova2025` – straty československej strany a priebeh bojov 1919
+- `balaban2023` – firma nahrádzala štát (nemocnica, školy, bývanie), domčeky so záhradkami, zásahy do rodinného života, škola práce 1925, podiel na zisku
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-35]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Rasputin nikdy nebol mníchom, bol to sedliak, pútnik a samozvaný svätý muž. „Šialený mních“ je rozšírený omyl. Zdroj: https://www.history.co.uk/articles/6-rasputin-myths-debunked – „was never ordained as a monk and never held any official position in the Russian Orthodox Church“.
+- Nadväzuje na predchádzajúcu opravu. Zdroj: ako vyššie
+- Prvé zasadnutie Rady bolo 16. januára 1920 v Paríži, úrad pôsobil v Londýne a do Ženevy sa presťahoval až 1. novembra 1920. Zdroj: https://www.ungeneva.org/sites/default/files/2022-01/sdnchronology0.pdf – prvé zasadnutie Rady v Paríži 16. 1. 1920; 1. 11. 1920 „the seat of the League of Nations is transferred from London to Geneva“.
+- Letisko bolo v Otrokoviciach. Náraz do komína je prvá správa z dňa nešťastia, ktorú vyvrátil už dobový TIME; letecké databázy uvádzajú stratu orientácie v hmle. Niektorí autori komín dodnes opakujú, preto SPORNE. (pravdepodobné) Zdroj: https://content.time.com/time/subscriber/article/0,33009,744019-1,00.html (1932) – „It was said at first that… plane had collided with a chimney of his plant, but when the mist cleared the chimney was seen to be unscarred“; …
+- Kniha vydáva jednu z verzií za záver slovenských historikov. Peter Šumichrast z VHÚ, ktorý vyšetrovací spis študoval, hovorí o skúsenej posádke, ktorá typ poznala, aj o spoľahlivom lietadle; za možnú príčinu pokladá nečakaný náraz vetra tesne pred pristátím. (pravdepodobné) Zdroj: https://www.teraz.sk/import/sumichrast-venujeme-vacsiu-pozornos/385765-clanok.html – „Posádka bola veľmi skúsená… poznali daný typ lietadla“; „Vietor silnel a nie je možné vylúčiť, že mohol letcov prekvapiť pri záverečnej fáze …
+- Úryvok je uvedený ako „v pôvodnom znení“ a deklarácia píše „česko-slovenského“ so spojovníkom, rovnako ako v druhej časti toho istého úryvku. (pravdepodobné) Zdroj: https://www.teraz.sk/slovensko/v-turcianskom-sv-martine-pred-100-rokm/357391-clanok.html – doslovný text: „…slovenskej vetvy jednotného česko-slovenského národa, trvajú na zásade samourčovacieho práva národov prijatej celým svetom“; …
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- figes1996 pri obetiach „sedem až dvanásť miliónov“: rozpätie je v literatúre bežné, no nepodarilo sa mi vidieť, či ho uvádza práve Figes (pripisuje sa mu skôr odhad okolo desiatich miliónov). Odporúčam overiť v knihe.
+- KDKA 2. novembra 1920 ako začiatok „pravidelného“ vysielania: obvyklé tvrdenie, prvenstvo si nárokujú aj iné stanice. Nemením.
+- Druhú vetu úryvku z Martinskej deklarácie („Slovenský národ je čiastka…“) som overil len čiastočne (Segľová cituje jej jadro), sken Národných novín som nevidel.
+- Závery talianskej vyšetrovacej komisie (anténa v riadení) uvádza len denník Právo, nie odborná práca.
+- Slovenské národné divadlo 1. 3. 1920, Hlinkova internácia a Tukov proces: sedia s tým, čo viem, na sieti neoverované.
 
 ## Otvorené otázky
 

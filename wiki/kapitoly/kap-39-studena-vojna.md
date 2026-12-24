@@ -65,16 +65,39 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `gaddis2005` – Superveľmoci sa zároveň dohodli, že prestanú skúšať jadrové zbrane v ovzduší
-- `london1968` – Bývalý námestník ministra zahraničia Artur London po prepustení opísal vo svojej knihe, ako ho vyšetrovatelia mesiace nenechali spať, nútili ho celé dni chodiť, bili ho, hrozili mu, že ublížia jeho rodine, a ako sa …
-- `williams1997` – Na Slovensku sa odpor sústredil najmä okolo tajnej cirkvi
-- `truman1947` – ukážka: Harry S. Truman, prejav v Kongrese Spojených štátov, 12. marca 1947, vlastný preklad
+- `gaddis2005` – pôvodná citácia knihy
+- `london1968` – pôvodná citácia knihy
+- `williams1997` – Následky invázie a podiel reformátorov na konci reforiem.
+- `truman1947` – pôvodná citácia knihy
+- `kaplan1991` – Priebeh od 4. do 10. júla 1947 a Stalinove slová delegácii.
+- `savranskaya2022` – Archipovovu funkciu a svedectvá o udalosti na ponorke B-59.
+- `tomek2017` – 137 obetí do konca roka 1968.
+- `mallota2024` – 232 popravených z politických dôvodov (prvá časť vety).
+- `eichhoff1993` – Veta s členom je „not only correct“, ale jediný správny spôsob, ako to povedať.
+- `fenner1988` – Ždanovov návrh 1958 a sovietsky dar 25 miliónov dávok ročne.
+- `kramer1998` – Odovzdanie listu na verejných toaletách 3. augusta 1968.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-39]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Vláda rozhodla jednomyseľne 4. júla (7. júla to len potvrdilo jej predsedníctvo) a v ten istý deň sama rozhodla, že vyšle delegáciu do Moskvy. So Stalinom sa stretla 9. júla večer. Zdroj: https://www.bohemia-online.de/index.php/bohemia/article/download/5924/9132/9126: „The cabinet … approved the recommendation unanimously on July 4“; Kaplan: „further decided to send a government delegation to Moscow“; odmietnutie 10. júla: …
+- Archipov bol náčelníkom štábu 69. brigády ponoriek, nie flotily. Zdroj: https://nsarchive.gwu.edu/node/4005: „Chief of Staff of the 69th Submarine Brigade Captain Second Class Vasily Arkhipov“
+- Williamsova kniha sa venuje rokom 1968 – 1970, tajnú cirkev 70. a 80. rokov nedokladá. Citáciu presúvam k Moskovskému protokolu (pozri citacie). Zdroj: Názov a anotácia knihy: Crossref 10.1017/cbo9780511562990
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Prevod košických železiarní na Nippon Steel Slovakia k 1. októbru 2026 (popis obrázka) bol ohlásený, potvrdenie po tomto dátume som nehľadal osobitne a nenašiel.
+- Podiel Slovenska na priemyselnej výrobe (necelá dvanástina 1937, takmer štvrtina 1972) som neoveroval v štatistikách.
+- Vzdialenosť tankov pri Checkpoint Charlie sa uvádza rôzne (asi 50 – 100 m).
 
 ## Otvorené otázky
 

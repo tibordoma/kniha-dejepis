@@ -11,7 +11,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 ## V knihe
 
 - [[kapitoly/kap-12-frankovia-a-slovania]] (1×) – Príchod Slovanov: Avari a Samova ríša
-  - úryvok: „Na južnom Slovensku sa našli veľké avarské pohrebiská, napríklad v Devínskej Novej Vsi s vyše osemsto hrobmi alebo v Želovciach pri Veľkom Krtíši s približne tisíckou hrobov.“
+  - úryvok: „Na južnom Slovensku sa našli veľké avarské pohrebiská, napríklad v Devínskej Novej Vsi alebo v Želovciach pri Veľkom Krtíši, každé s vyše osemsto hrobmi.“
 - [[kapitoly/kap-13-velka-morava-a-uhorsko]] (5×) – Slovania na strednom Dunaji: Mojmír, Pribina a hradiská; Gejza a Štefan: vznik Uhorského kráľovstva
   - úryvok: „Výskumy v Mikulčiciach, Starom Měste, Nitre, Bojnej, Pobedime či na Devíne odkryli opevnenia, kostoly, dvorce, dielne a tisíce hrobov a ukázali krajinu oveľa bohatšiu, než by sa dalo čakať z niekoľkých strohých viet kronikárov. ]“
 - [[kapitoly/kap-27-francuzska-revolucia-a-napoleon]] (3×) – Slavkov a Bratislava: bitka troch cisárov a mier v Zrkadlovej sieni; Od Moskvy po Svätú Helenu: pád cisára

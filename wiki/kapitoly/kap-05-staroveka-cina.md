@@ -62,16 +62,36 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `watson1993` – S'-ma Čchien ho rozdelil na kroniky panovníkov, chronologické tabuľky, pojednania o kalendári, hudbe či vodných stavbách, dejiny šľachtických rodov a životopisy, v ktorých vedľa generálov a ministrov vystupujú aj …
-- `legge1861` – ukážka: Konfucius, Rozhovory (I, 1; II, 3; II, 15; XV, 24), vlastný preklad
-- `legge1891` – ukážka: Tao te ťing, kapitoly 1 a 78, vlastný preklad
-- `tsunoda1951` – ukážka: Kniha Wej, kapitola o ľude Wa (3. storočie), vlastný preklad
+- `watson1993` – pôvodná citácia knihy
+- `legge1861` – pôvodná citácia knihy
+- `legge1891` – pôvodná citácia knihy
+- `tsunoda1951` – pôvodná citácia knihy
+- `li2014` – výroba spúští v malých sériách
+- `zhao2020` – ortuť vo vzduchu nad mohylou
+- `hsiao2007` – vnútro prístroja je neznáme, prehľad rekonštrukcií, preklad opisu z kroniky
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-05]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Autori meraní hovoria opak: úplná zameniteľnosť dielov je nepravdepodobná, spúšte sa dolaďovali pilníkom a diely sa značili, aby sa nepomiešali. Zdroj: Li a kol., Antiquity 88 (2014), s. 134, plný text: „It is difficult to know whether all the various parts were totally interchangeable … indicate that this was probably not the case.“
+- Meranie zverejnené v roku 2020 sa robilo laserom vo vzduchu nad mohylou, nie v pôde. Zdroj: Zhao a kol. 2020, https://doi.org/10.1038/s41598-020-67305-x: „atmospheric contents of atomic mercury above the tomb mound performed with a mobile differential absorption lidar“, zvýšené miesta „correlate with previous in situ soil …
+- Dnes už stavidlá má: na vonkajšom prúde ich postavili v 70. rokoch 20. storočia. V minulom čase prvá časť vety platí a tvrdenie, že sústava slúži dodnes, tým neutrpí. Zdroj: https://www.chinatravel.com/chengdu/attraction/dujiangyan-irrigation-project: „When building the sluice gate of the outer river in 1974…“; https://chinamiddlekingdom.siue.edu/omeka-s/s/missionaryphases/item/1313: „the Outer River Sluice … …
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Fu Chao a trinásťtisíc mužov: číslo je vo veštbe, no podľa časti bádateľov hovorí o odvode vojska, nie o velení v boji. Odborný text som nedohľadal, preto to nie je nález.
+- Šang Jang: S'-ma Čchien píše, že ho vojsko zabilo a až mŕtveho roztrhali vozmi; Pines (2024) stručne „summarily executed“ a podrobnosti pokladá za legendu. Text „chytili a popravili“ je prijateľné zjednodušenie.
+- Číslovanie a znenie ukážok z Rozhovorov, Tao te ťingu a Knihy Wej som s vydaniami Legge a Tsunoda nanovo neporovnával; diela sú skutočné a zväzky sedia.
+- Zákon o meškaní sa týka pracovnej povinnosti; či rovnako platil pre vojakov cestou na hranicu, je sporné. Veta v knihe je opatrná, ostáva.
 
 ## Otvorené otázky
 

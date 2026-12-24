@@ -63,18 +63,43 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `douglass1852` – ukážka: Frederick Douglass, prejav v Rochesteri 5. júla 1852, vlastný preklad
-- `lincoln1863` – ukážka: Abraham Lincoln, prejav v Gettysburgu 19. novembra 1863, vlastný preklad
-- `mcpherson1988` – Juh bol zničený
-- `hacker2011` – Občianska vojna stála život asi šesťstodvadsaťtisíc vojakov, ako sa dlho uvádzalo, podľa novších výpočtov až sedemstopäťdesiattisíc
-- `hounshell1984` – Svet začal hovoriť o americkom systéme výroby
-- `lynch2006` – Veľká Kolumbia sa rozpadla a Bolívar, chorý na tuberkulózu, krátko pred smrťou v roku 1830 trpko napísal, že tí, ktorí slúžili revolúcii, orali more
+- `douglass1852` – pôvodná citácia knihy
+- `lincoln1863` – pôvodná citácia knihy
+- `mcpherson1988` – pôvodná citácia knihy
+- `hacker2011` – pôvodná citácia knihy
+- `hounshell1984` – pôvodná citácia knihy
+- `lynch2006` – pôvodná citácia knihy
+- `hess2015` – Ďaleký dostrel drážkovaných pušiek sa v boji využíval zriedka.
+- `stolarik2015` – Počet slovenských vysťahovalcov do roku 1914 a podiel návratov.
+- `frassanito1975` – Porovnanie Gardnerových snímok s terénom a zistenie, že telo preniesli.
+- `hornaday1889` – Sčítanie k 1. januáru 1889: v USA voľne 85 bizónov a 200 v Yellowstonskom parku, v celej Severnej Amerike spolu 1091.
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-30]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Bolívar dal o rozhovore napísať správu (podpísal ju jeho tajomník Pérez 29. júla 1822), takže „nikto nezaznamenal“ neplatí. Sporný je obsah. Zdroj: Encyclopedia of Latin American History (encyclopedia.com, Guayaquil Conference): „the details of their conversations remain obscure… has generated much heat and little light“, odkazuje na Masur, HAHR 31, 1951
+- Maximilián výpravu okolo sveta len zorganizoval (viedol ju Wüllerstorf-Urbair), sám svet neoboplával. Na Novare však v roku 1864 odplával do Mexika. Zdroj: https://en.wikipedia.org/wiki/SMSNovara(1850): „In April 1864, Novara carried the Archduke Maximilian and his wife Charlotte to Veracruz“, telo v nej priviezol Tegetthoff; Project Gutenberg 38456 (titulný list výpravy): velil …
+- V Texase bolo v roku 1836 asi päťtisíc otrokov; väčšina osadníkov teda otrokov nemala. (pravdepodobné) Zdroj: https://www.tsl.texas.gov/treasures/earlystate/slavery-01.html (Texaský štátny archív): „there were 5000 slaves in Texas by the time of the Texas Revolution in 1836“
+- Pôvod slova je sporný a látka z Nîmes bola z vlny a hodvábu, nie bavlnený denim. Zdroj: Lynn Downey (historička firmy Levi Strauss), A Short History of Denim (levistrauss.com, úryvok vo výsledkoch vyhľadávania): „some scholars have begun to question this tradition“; štúdie P. Gorguet-Ballesteros
+- Tvrdenie, že nové pušky kosili šíky už z diaľky a že práve to spôsobilo obrovské straty, novší výskum vyvracia: strieľalo sa bežne asi na sto yardov, tak ako z muškiet. Zdroj: https://muse.jhu.edu/book/85002 (Hess 2015): „long-range rifle fire did not dominate Civil War battlefields… soldiers had neither the training nor the desire to take advantage of the musket rifle's increased range“; recenzia Hess 2008, …
+- Najcitovanejší odborník na tému uvádza vyšší počet a asi tretinu návratov; okolo pol milióna ich v Amerike zostalo. (pravdepodobné) Zdroj: https://fhv.uniza.sk/mkdrevue/042015/042015stolarik.pdf: „Do začiatku prvej svetovej vojny odišlo do Ameriky vyše 600-tisíc Slovákov“; „Jedna tretina sa však vrátila domov“
+- Nadväzuje na predchádzajúcu opravu, aby sa návraty nespomínali dva razy. (pravdepodobné) Zdroj: ako vyššie
+- To isté číslo v zhrnutí. (pravdepodobné) Zdroj: ako vyššie
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Že fotograf v Gettysburgu nestihol Lincolna odfotiť, lebo si práve pripravoval aparát: bežne tradovaná historka, prameň som nehľadal.
+- Že medzi 19 mŕtvymi v Lattimeri boli „prevažne Slováci a Poliaci“: národnostné zloženie samotných mŕtvych som v odbornom zdroji nenašiel (medzi mŕtvymi a ranenými spolu prevažovali Poliaci, Slováci a Litovčania).
+- Gardnerovo „asi štyridsať metrov“: Frassanito uvádzal najprv 40 yardov, neskôr 72 yardov.
 
 ## Otvorené otázky
 

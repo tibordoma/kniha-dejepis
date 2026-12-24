@@ -11,7 +11,7 @@ Zatiaľ žiadne. Keď sa údaj overí v prameni, zapíše sa sem so zdrojom a zn
 ## V knihe
 
 - [[kapitoly/kap-02-pravek]] (1×) – Neolitická revolúcia: prví roľníci a chovatelia
-  - úryvok: „… priekopami a vyrábali krásnu maľovanú keramiku; jednu z ich dedín, Pan-pcho pri dnešnom meste Si-an (v pinyine Xi'an), si možno prezrieť v múzeu priamo na mieste vykopávok.“
+  - úryvok: „Ľudia kultúry Jang-šao (v pinyine Yangshao) na strednom toku Žltej rieky (asi 5000 – 3000 pred n. l.) žili v osadách obohnaných priekopami a vyrábali krásnu maľovanú keramiku; jednu z ich dedín, Pan-pcho pri dnešnom meste Si-an (v pinyine Xi'an), si možno prezrieť v múzeu priamo na mieste vykopávok.“
 - [[kapitoly/kap-05-staroveka-cina]] (7×) – úvod; Dynastia Chan: zlatý vek a Hodvábna cesta; Susedia Číny: Kórea a Japonsko
   - úryvok: „Dynastia Čchin je teda v pinyine Qin, cisár Čchin Š'-chuang-ti je Qin Shi Huangdi, mesto Si-an je Xi'an a filozof Lao-c' je Laozi.“
 - [[kapitoly/kap-11-byzancia-a-islam]] (1×) – Abbásovský Bagdad: zlatý vek islamskej vedy

@@ -59,15 +59,40 @@ Na túto kapitolu odkazujú – pri zmene obsahu skontrolovať:
 
 ## Pramene
 
-- `drake1957` – ukážka: Galileo Galilei, Hviezdny posol, 1610, vlastný preklad
-- `keynes1947` – Keynes napísal, že Newton nebol prvým mužom veku rozumu, ale posledným z mágov
-- `stukeley1936` – Stukeley to zapísal vo svojich spomienkach
+- `drake1957` – pôvodná citácia knihy
+- `keynes1947` – pôvodná citácia knihy
+- `stukeley1936` – pôvodná citácia knihy
+- `martinez2016` – že viera v mnohé svety patrila medzi kacírstva, pre ktoré Bruna súdili
+- `finocchiaro2008` – správa komisie z roku 1632 o pápežovom argumente v ústach „hlupáka“
+- `crew1914` – opis pokusu so žľabom: sto opakovaní, odchýlka do desatiny pulzu
+- `spiers1937` – anglický preklad Torricelliho listu Riccimu z roku 1644 v prílohe knihy
+- `dobell1932` – Leeuwenhoekov výrok o zvieratkách v zubnom povlaku
+- `willis1847` – Harveyho výpočet: tisíc úderov za pol hodiny, pol unce na úder
+- `gajewski1990` – Frölichov výstup v roku 1615 a spor o to, ktorý vrchol to bol
 
 Podrobnosti: [[pramene/prehlad]]
 
 ## Obrázky
 
 [[obrazky/kap-22]]
+
+## Overenie faktov (24. 12. 2026)
+
+Celá kapitola prečítaná, rizikové tvrdenia overené. Opravené údaje v tomto zozname sú ISTÉ, ak nie je uvedené inak.
+
+**Opravené**
+
+- Zákon našiel v máji 1618, v roku 1619 vyšiel v knihe Harmonices mundi. Zdroj: https://www.aps.org/apsnews/2019/05/this-month-in-physics-history – tretí zákon sformuloval 15. mája 1618, kniha vyšla v Linzi 1619
+- Rozsudok sa zachoval len čiastočne a novší výskum ukazuje opak kategorického „nie pre astronómiu“: viera v mnohé svety bola formálne kacírska a v procese dôležitá. (Kopernikovo učenie samo príčinou nebolo.) Zdroj: https://doi.org/10.1080/00033790.2016.1193627 (abstrakt): „Bruno's belief in many worlds was, surprisingly, of primary importance in his trial and execution.“
+- Že sa pápež v Simpliciovi spoznal, je len neskoršie tvrdenie. Doložené je to, čo mu vyčítala jeho vlastná komisia: pápežov argument zaznel „z úst hlupáka“. Zdroj: The Essential Galileo, § 9.1 (správa osobitnej komisie, september 1632), s. 275: „he put the ‘medicine of the end’ in the mouth of a fool“; rovnako Museo Galileo, https://brunelleschi.imss.fi.it/itineraries/itinerary/IrateTheologians.html
+- Leeuwenhoek písal len po holandsky (hovorí to aj kniha o pár viet vyššie). Latinské animalcula je slovo prekladateľov. Zdroj: Dobell 1932, s. 194 (pozn.): „The MS. says Dierkens“; https://www.lensonleeuwenhoek.net/content/animalcules – používal dierken, diertgens, „animalcules“ zaviedol prekladateľ Oldenburg
+- Voltairova účasť na pohrebe sa často opakuje, doklad o nej však nie je. Zdroj: N. Cronk (Voltaire Foundation, Oxford), Voltaire FRS, 2024, https://doi.org/10.1088/1742-6596/2877/1/012012: „there is no evidence that he actually attended … he was living in London at that time“
+- Časopis bol spočiatku súkromným podnikom tajomníka Oldenburga, spoločnosť ho prevzala až v roku 1752. Zdroj: https://royalsociety.org/journals/publishing-activities/publishing350/history-philosophical-transactions/ – „launched in March 1665 by Henry Oldenburg, … who acted as publisher and editor“; prevzatie 1752
+
+**Ostalo NEOVERENÉ alebo SPORNÉ**
+
+- Stevin: že dve gule púšťal z kostolnej veže v Delfte, sa bežne uvádza, on sám píše len o výške 30 stôp a doske dole (nemal som v ruke pôvodný text).
+- Presné roky Frölichových štúdií (jeden nemecký zdroj kladie Frankfurt až od roku 1620, teda po výstupe; vtedy bol zrejme ešte žiakom v Kežmarku).
 
 ## Otvorené otázky
 
